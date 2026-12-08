@@ -131,7 +131,7 @@ export default function Header() {
             aria-label={`Read our ${RATING_VALUE}-star Google reviews (opens in a new tab)`}
           >
             <span className="text-yellow-400 tracking-tight" aria-hidden>★★★★★</span>
-            <span className="font-semibold">5.0</span>
+            <span className="font-semibold">{RATING_VALUE}</span>
             <span className="hidden sm:inline text-white/70">· Read our Google reviews</span>
           </a>
           <div className="flex items-center gap-3 sm:gap-4">

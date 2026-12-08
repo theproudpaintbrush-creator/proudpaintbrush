@@ -8,7 +8,7 @@ import CostTable from "@/components/CostTable";
 import PriceSummary from "@/components/PriceSummary";
 import MechanismSection from "@/components/MechanismSection";
 import FaqSection from "@/components/FaqSection";
-import { BOOKING_URL, REVIEW_COUNT } from "@/lib/site";
+import { BOOKING_URL, RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
 const PHONE = "(832) 605-0493";
 const PHONE_TEL = "+18326050493";
 
@@ -75,7 +75,7 @@ export default function ContentPage({ page }: { page: PageContent }) {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-gray-600">
             <span className="flex items-center gap-1.5">
               <span className="text-yellow-400 tracking-tight" aria-hidden>★★★★★</span>
-              <strong className="text-[#1a2e44]">5.0</strong>
+              <strong className="text-[#1a2e44]">{RATING_VALUE}</strong>
             </span>
             <span className="hidden sm:inline text-gray-300" aria-hidden>·</span>
             <span>{REVIEW_COUNT} Google reviews</span>

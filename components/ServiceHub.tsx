@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { HubContent, ServiceParent } from "@/lib/services";
-import { REVIEW_COUNT } from "@/lib/site";
+import { RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
 import TrustBar from "@/components/TrustBar";
 import ProjectGallery from "@/components/ProjectGallery";
 import PricingBand from "@/components/PricingBand";
@@ -86,7 +86,7 @@ export default function ServiceHub({
           <div className="mt-7 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-white/90">
             <span className="flex items-center gap-1.5">
               <span className="text-yellow-400" aria-hidden>★★★★★</span>
-              <span className="font-semibold">5.0</span>
+              <span className="font-semibold">{RATING_VALUE}</span>
               <span className="text-white/70">· {REVIEW_COUNT} Google reviews</span>
             </span>
             <span className="text-white/40" aria-hidden>•</span>

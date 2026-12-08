@@ -39,6 +39,34 @@ const DEFAULT_BIO = {
   bio: "The Proud Paintbrush is Fort Bend County's trusted painting contractor — serving Sugar Land, Richmond, Katy, and surrounding communities with residential and commercial painting.",
 };
 
+const stripTags = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, "")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&mdash;/g, "—")
+    .replace(/&ndash;/g, "–")
+    .replace(/\s+/g, " ")
+    .trim();
+
+// Questions in a post's "Frequently Asked Questions" (or "FAQ") section.
+function extractFaqs(html: string): { q: string; a: string }[] {
+  const start = html.search(/<h2[^>]*>[^<]*(Frequently Asked Questions|FAQ)/i);
+  if (start === -1) return [];
+  const section = html.slice(start).replace(/^<h2[^>]*>.*?<\/h2>/i, "");
+  const end = section.search(/<h2[\s>]/i);
+  const body = end === -1 ? section : section.slice(0, end);
+  const faqs: { q: string; a: string }[] = [];
+  for (const m of body.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>\s*<p[^>]*>([\s\S]*?)<\/p>/gi)) {
+    const q = stripTags(m[1]);
+    const a = stripTags(m[2]);
+    if (q && a) faqs.push({ q, a });
+  }
+  return faqs;
+}
+
 export async function generateStaticParams() {
   const slugs = getAllSlugs();
   return slugs.map((slug) => ({ slug }));
@@ -143,6 +171,21 @@ export default async function BlogPostPage({ params }: PageProps) {
     ],
   };
 
+  // FAQPage schema from the post's own "Frequently Asked Questions" section:
+  // each <h3> question after that <h2>, paired with the first <p> that follows it.
+  const faqs = extractFaqs(post.content);
+  const faqSchema = faqs.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map(({ q, a }) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: a },
+        })),
+      }
+    : null;
+
   return (
     <>
       <script
@@ -153,6 +196,12 @@ export default async function BlogPostPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
 
       {/* Hero */}
       <section className="bg-[#1a2e44] text-white py-16">
