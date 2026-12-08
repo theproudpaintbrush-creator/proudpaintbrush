@@ -26,17 +26,10 @@ const SERVICES = [
   },
   {
     name: "Drywall Repair",
-    range: "$95 – $259",
-    rangeLabel: "per repair",
-    details: ["Nail pops & cracks: $95 – $160", "Holes 4–8 sq ft: $25 – $32 / sq ft", "$650 job minimum"],
+    range: "$1,950+",
+    rangeLabel: "standalone projects",
+    details: ["Water-damaged ceilings, texture matching, whole-house repairs", "Smaller repairs: added to an interior repaint", "Per-repair rates on the pricing page"],
     href: "/pricing/drywall-prices",
-  },
-  {
-    name: "Fence Staining",
-    range: "$650 – $1,100+",
-    rangeLabel: "standard 6 ft fence",
-    details: ["About $4 – $7 / linear ft", "Average fence (100–200 ft): $670 – $880", "$650 job minimum"],
-    href: "/pricing/fence-staining-prices",
   },
 ];
 
@@ -48,7 +41,7 @@ export default function PriceSummary({ heading = "What Painting Costs" }: { head
         Typical price ranges for each service we offer. Tap any card for the full rate sheet, warranty
         options, and what moves a project to the low or high end.
       </p>
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {SERVICES.map((s) => (
           <Link
             key={s.href}

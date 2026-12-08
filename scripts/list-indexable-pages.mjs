@@ -56,7 +56,6 @@ const groups = [
   ["Exterior — city pages", citySlugs.map((c) => `/exterior-painting/${c}`), 0.95],
   ["Interior — city pages", citySlugs.map((c) => `/interior-painting/${c}`), 0.95],
   ["Cabinet — city pages", citySlugs.map((c) => `/cabinet-painting/${c}`), 0.9],
-  ["Fence staining — city pages", citySlugs.map((c) => `/exterior-painting/fence-staining/${c}`), 0.9],
   ["Interior — service detail pages", serviceSlugs("interior").map((s) => `/interior-painting/${s}`), 0.85],
   ["Exterior — service detail pages", serviceSlugs("exterior").map((s) => `/exterior-painting/${s}`), 0.85],
   ["Content pages", pageKeys.map((k) => `/${k}`), 0.7],

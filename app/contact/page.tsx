@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CITIES } from "@/lib/cities";
-import { BOOKING_EMBED_URL, REVIEW_URL, BOOKING_URL, WEB3FORMS_ACCESS_KEY } from "@/lib/site";
+import { BOOKING_EMBED_URL, REVIEW_URL, BOOKING_URL, WEB3FORMS_ACCESS_KEY, PROJECT_MINIMUM_NOTE } from "@/lib/site";
 import LeadForm from "@/components/LeadForm";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
@@ -114,6 +114,7 @@ export default function ContactPage() {
             Open the scheduler &rarr;
           </a>
         </p>
+        <p className="max-w-2xl mx-auto text-center text-sm text-gray-500 mt-6 leading-relaxed">{PROJECT_MINIMUM_NOTE}</p>
       </section>
 
       {/* LEAD FORM (secondary — only when configured) */}

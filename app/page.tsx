@@ -27,11 +27,11 @@ const HOMEPAGE_REVIEW_AUTHORS = [
 const HOMEPAGE_FAQS = [
   {
     q: "What painting services do you offer?",
-    a: "Interior painting, exterior painting, cabinet painting, drywall repair, and fence staining — for whole-home repaints, single rooms, or a specific problem area. Every project starts with the same prep-first process regardless of size.",
+    a: "Interior painting, exterior painting, cabinet painting, and drywall repair — from whole-home repaints to water-damaged ceilings. Front door refinishing and fence staining are available as add-ons to an exterior repaint. Every project starts with the same prep-first process.",
   },
   {
     q: "How much does painting cost in Fort Bend County?",
-    a: "It depends on the service: a full interior typically runs $3,000–$20,000+, a whole-home exterior $2,500–$16,000+ (about $5,000–$8,000 for a typical 2,000 sq ft home), cabinet painting $2,000–$10,000+ (about $4,100–$5,000 for a typical kitchen), drywall repair $95–$259 per repair with a $650 minimum, and fence staining about $4–$7 per linear foot with a $650 minimum. Every project gets its own written quote after a free on-site walkthrough — see our pricing pages for full rate sheets.",
+    a: "It depends on the service: a full interior typically runs $3,000–$20,000+, a whole-home exterior $2,500–$16,000+ (about $5,000–$8,000 for a typical 2,000 sq ft home), cabinet painting $2,000–$10,000+ (about $4,100–$5,000 for a typical kitchen), and standalone drywall, door, fence, and smaller exterior projects start at a $1,950 minimum (smaller repairs, your front door, or your fence cost a fraction of that when added to a repaint). Every project gets its own written quote after a free on-site walkthrough — see our pricing pages for full rate sheets.",
   },
   {
     q: "Do you offer a warranty?",
@@ -101,16 +101,17 @@ function WaveUp({ from, to }: { from: string; to: string }) {
   );
 }
 
-// The 3 money services get the prominent grid; drywall/fence are real
-// services but shown as a smaller secondary strip beneath them.
+// The money services get the prominent grid (drywall is a priority service);
+// front doors and fences are add-ons to an exterior repaint, linked in the
+// smaller strip beneath.
 const coreServices = [
   { title: "Interior Painting", description: "Interior painting for walls, ceilings, trim, doors, and whole-home repaints.", href: "/interior-painting", img: "/images/crew/lead-painter-cutting-in-wall-corner-by-window-katy-tx-the-proud-paintbrush.webp", alt: "Proud Paintbrush lead painter cutting in a wall corner by a window during an interior repaint in Katy, TX" },
   { title: "Exterior Painting", description: "Exterior painting built for Texas weather with proper washing, prep, caulking, priming, and durable coatings.", href: "/exterior-painting", img: "/images/service-exterior.jpg", alt: "Spanish-style exterior house painting in Richmond, TX" },
   { title: "Cabinet Painting", description: "Factory-style cabinet finishes for kitchens, bathrooms, built-ins, and storage spaces.", href: "/cabinet-painting", img: "/images/service-cabinet.jpg", alt: "Kitchen cabinet painting in Missouri City, TX" },
+  { title: "Drywall Repair", description: "Water-damaged ceilings, texture matching, and new-build cracks — patched, matched, and painted by one crew.", href: "/interior-painting/drywall-repair", img: "/images/dry-professional.jpg", alt: "Water-damaged drywall cut out for replacement in Sugar Land, TX" },
 ];
 const secondaryServices = [
-  { title: "Drywall Repair", href: "/interior-painting/drywall-repair" },
-  { title: "Fence Staining", href: "/exterior-painting/fence-staining" },
+  { title: "Front Door & Fence Add-Ons for Exterior Repaints", href: "/exterior-painting#add-ons" },
 ];
 
 // Fulshear intentionally stays a plain (non-linked) badge here — it's a
@@ -246,7 +247,7 @@ export default function HomePage() {
           <p className="text-white/60 text-center max-w-2xl mx-auto mb-14 text-lg">
             Interior painting that actually lasts — and exterior work built for Texas.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
             {coreServices.map((s) => (
               <Link key={s.href} href={s.href} className="group flex flex-col hover:opacity-90 transition-opacity">
                 <div className="relative w-full h-56 overflow-hidden mb-5">

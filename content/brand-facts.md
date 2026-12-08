@@ -13,10 +13,12 @@ file wins.
 - **Warranty phrase (ONLY approved version):** "2 & 5-Year Written Warranty"
 - **Insurance phrase:** "Fully Insured · $1M Liability"
 - **NEVER** use the word "licensed" anywhere — Texas does not license residential painters.
-- **Services:** Interior Painting, Exterior Painting, Cabinet Painting, Drywall Repair, Fence Staining
+- **Services:** Interior Painting, Exterior Painting, Cabinet Painting, Drywall Repair (priority service)
+- **Add-ons (never promote as standalone services):** Front door refinishing and fence staining, offered as upgrades to an exterior repaint "for a fraction of the standalone cost"
+- **Project minimum:** $1,950 for standalone drywall repair, door refinishing, fence staining, and smaller exterior projects. Never use "no job too small" or similar language.
 - **Service areas:** Sugar Land, Richmond, Katy, Missouri City, Fulshear, Rosenberg, West Houston, Southwest Houston
 - **Paint partner:** Sherwin-Williams
-- **Reviews:** pull count dynamically where possible; otherwise "4.9★ Google rating"
+- **Reviews:** never type the numbers. In content JSON write `{{RATING}}★` and `{{REVIEW_COUNT}} Google reviews`; in code use `RATING_VALUE` / `REVIEW_COUNT` from `lib/site.ts`. Update those two constants when the Google profile changes (also update `public/llms.txt`, which is a static file).
 - **Community program:** Paint It Forward
 
 ## Approved short forms

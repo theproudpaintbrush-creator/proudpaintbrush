@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { fillSiteTokens } from "@/lib/site";
 
 export type PageFaq = { q: string; a: string };
 
@@ -62,9 +63,6 @@ export type PageContent = {
   relatedLinks?: PageRelatedLinks;
   cityCards?: PageCityCards;
   priceTeaser?: PagePriceTeaser;
-  // Opt-in interactive calculator rendered after the body (currently only the
-  // fence-staining cost page uses "fence").
-  calculator?: "fence";
   serviceSchema?: PageServiceSchema;
   // Optional custom call-to-action that REPLACES the default estimate CTA at the
   // bottom of the page (e.g. a prominent "Apply" button on the careers page).
@@ -113,5 +111,5 @@ export function getAllPageKeys(): string[] {
 export function getPage(key: string): PageContent | null {
   const file = path.join(pagesDir, `${key}.json`);
   if (!fs.existsSync(file) || !path.resolve(file).startsWith(path.resolve(pagesDir))) return null;
-  return JSON.parse(fs.readFileSync(file, "utf-8")) as PageContent;
+  return JSON.parse(fillSiteTokens(fs.readFileSync(file, "utf-8"))) as PageContent;
 }

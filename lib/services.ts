@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { fillSiteTokens } from "@/lib/site";
 
 export type ServiceFaq = { q: string; a: string };
 export type ServiceParent = "interior" | "exterior" | "cabinet";
@@ -17,8 +18,21 @@ export type ServiceContent = {
   faqs: ServiceFaq[];
   wordCount: number;
   // Optional interactive before/after comparison shown in place of the feature
-  // image (used on the door-refinishing page).
+  // image.
   beforeAfter?: { before: { src: string; alt: string }; after: { src: string; alt: string } };
+  // Cities listed as areaServed on the Service JSON-LD (default: Sugar Land only).
+  areaServed?: string[];
+  // Show the "Text us a photo for a fast quote" CTA (repair-style pages).
+  photoQuote?: boolean;
+  // Optional project-photo section. Any photo/pair whose src contains "TODO_" is
+  // a placeholder: it is not rendered as an image, and a clearly marked
+  // "photos coming soon" note is shown in its place.
+  photos?: {
+    heading: string;
+    intro?: string;
+    items: { src: string; alt: string }[];
+    beforeAfterPairs?: { before: { src: string; alt: string }; after: { src: string; alt: string } }[];
+  };
 };
 
 const servicesDir = path.join(process.cwd(), "content", "services");
@@ -32,7 +46,7 @@ export function getServiceSlugs(parent: ServiceParent): string[] {
 export function getService(parent: ServiceParent, slug: string): ServiceContent | null {
   const file = path.join(servicesDir, parent, `${slug}.json`);
   if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf-8")) as ServiceContent;
+  return JSON.parse(fillSiteTokens(fs.readFileSync(file, "utf-8"))) as ServiceContent;
 }
 
 export function getServicesByParent(parent: ServiceParent): ServiceContent[] {
@@ -66,11 +80,21 @@ export type HubContent = {
   priceTeaser?: { heading: string; range: string; note: string; href: string; linkLabel: string };
   // Optional extra prose section rendered after the intro (used by the cabinet
   // hub to expand thin content with spray-vs-brush / repaint-vs-replace copy).
-  sections?: { heading: string; body: string[] }[];
+  sections?: { heading: string; body: string[]; link?: { href: string; label: string } }[];
+  // Optional add-on upsell section (exterior: front door + fence). Rendered with
+  // an anchor id so other pages and redirects can deep-link to it.
+  addOns?: {
+    id: string;
+    heading: string;
+    intro: string;
+    items: { title: string; desc: string }[];
+    beforeAfter?: { before: { src: string; alt: string }; after: { src: string; alt: string } };
+    note?: string;
+  };
 };
 
 export function getHub(parent: ServiceParent): HubContent | null {
   const file = path.join(process.cwd(), "content", "hubs", `${parent}.json`);
   if (!fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf-8")) as HubContent;
+  return JSON.parse(fillSiteTokens(fs.readFileSync(file, "utf-8"))) as HubContent;
 }

@@ -9,6 +9,8 @@ import ReviewCards from "@/components/ReviewCards";
 import type { Review } from "@/lib/reviews";
 import EstimatePrompt from "@/components/EstimatePrompt";
 import BookingButton from "@/components/BookingButton";
+import BeforeAfterSlider from "@/components/BeforeAfterSlider";
+import { PHONE_DISPLAY as PHONE, PHONE_TEL } from "@/lib/site";
 
 // Pick a simple line-icon for a "why choose us" card based on its title.
 function CardIcon({ title }: { title: string }) {
@@ -31,9 +33,6 @@ function CardIcon({ title }: { title: string }) {
     </svg>
   );
 }
-const PHONE = "(832) 605-0493";
-const PHONE_TEL = "+18326050493";
-
 const PARENT_LABEL: Record<ServiceParent, string> = {
   interior: "Interior Painting",
   exterior: "Exterior Painting",
@@ -126,6 +125,11 @@ export default function ServiceHub({
                 {s.body.map((p, i) => (
                   <p key={i} className="text-gray-700 leading-relaxed mb-4 text-lg">{p}</p>
                 ))}
+                {s.link && (
+                  <Link href={s.link.href} className="text-[#3A6A96] font-semibold hover:underline">
+                    {s.link.label} &rarr;
+                  </Link>
+                )}
               </div>
             ))}
           </div>
@@ -158,6 +162,30 @@ export default function ServiceHub({
                   <span className="text-[#3A6A96] ml-2">&rarr;</span>
                 </Link>
               ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ADD-ONS (e.g. exterior: front door + fence as upgrades to a repaint) */}
+      {hub.addOns && (
+        <section id={hub.addOns.id} className="bg-white py-20 scroll-mt-24">
+          <div className="max-w-5xl mx-auto px-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#111111] text-center mb-4">{hub.addOns.heading}</h2>
+            <p className="text-gray-600 text-lg text-center max-w-2xl mx-auto mb-12">{hub.addOns.intro}</p>
+            <div className={`grid grid-cols-1 gap-10 items-center ${hub.addOns.beforeAfter ? "lg:grid-cols-2" : ""}`}>
+              {hub.addOns.beforeAfter && (
+                <BeforeAfterSlider before={hub.addOns.beforeAfter.before} after={hub.addOns.beforeAfter.after} />
+              )}
+              <div className="space-y-6">
+                {hub.addOns.items.map((item) => (
+                  <div key={item.title} className="border border-gray-200 p-6 hover:border-[#3A6A96] transition-colors">
+                    <h3 className="font-bold text-[#111111] mb-2 text-lg">{item.title}</h3>
+                    <p className="text-gray-600 leading-relaxed">{item.desc}</p>
+                  </div>
+                ))}
+                {hub.addOns.note && <p className="text-sm text-gray-500 leading-relaxed">{hub.addOns.note}</p>}
+              </div>
             </div>
           </div>
         </section>

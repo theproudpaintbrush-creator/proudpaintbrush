@@ -26,18 +26,17 @@ export function buildServiceSchemas(
   service: ServiceContent,
   opts?: {
     areaServedCity?: string;
-    // Override the canonical path (default `${parentPath}/${slug}`). Used by
-    // nested pages like fence-staining city pages at /exterior-painting/fence-staining/<city>.
-    urlPath?: string;
-    // Insert an extra breadcrumb level between the parent hub and this page
-    // (e.g. "Fence Staining" → /exterior-painting/fence-staining).
-    breadcrumbParent?: { name: string; path: string };
   }
 ) {
   const parentPath = PARENT_PATH[service.parent];
   const parentLabel = PARENT_LABEL[service.parent];
-  const url = opts?.urlPath ? `${BASE_URL}${opts.urlPath}` : `${BASE_URL}${parentPath}/${service.slug}`;
-  const areaCity = opts?.areaServedCity ?? "Sugar Land";
+  const url = `${BASE_URL}${parentPath}/${service.slug}`;
+  const areaCities = opts?.areaServedCity ? [opts.areaServedCity] : service.areaServed?.length ? service.areaServed : ["Sugar Land"];
+  const areaServed = areaCities.map((name) => ({
+    "@type": "City",
+    name,
+    address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" },
+  }));
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -45,7 +44,8 @@ export function buildServiceSchemas(
     name: service.name,
     serviceType: parentLabel,
     provider: { "@id": BUSINESS_ID },
-    areaServed: { "@type": "City", name: areaCity, address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" } },
+    url,
+    areaServed: areaServed.length === 1 ? areaServed[0] : areaServed,
     description: service.metaDescription,
   };
 
@@ -61,18 +61,14 @@ export function buildServiceSchemas(
       }
     : null;
 
-  const crumbs = [
-    { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
-    { "@type": "ListItem", position: 2, name: parentLabel, item: `${BASE_URL}${parentPath}` },
-  ];
-  if (opts?.breadcrumbParent) {
-    crumbs.push({ "@type": "ListItem", position: 3, name: opts.breadcrumbParent.name, item: `${BASE_URL}${opts.breadcrumbParent.path}` });
-  }
-  crumbs.push({ "@type": "ListItem", position: crumbs.length + 1, name: service.name, item: url });
   const breadcrumb = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: crumbs,
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: BASE_URL },
+      { "@type": "ListItem", position: 2, name: parentLabel, item: `${BASE_URL}${parentPath}` },
+      { "@type": "ListItem", position: 3, name: service.name, item: url },
+    ],
   };
 
   return [serviceSchema, faqSchema, breadcrumb].filter(Boolean);

@@ -3,7 +3,6 @@ import type { PageContent } from "@/lib/pages";
 import { getReviewsForPage } from "@/lib/reviews";
 import ReviewCards from "@/components/ReviewCards";
 import PricingBand from "@/components/PricingBand";
-import FenceEstimator from "@/components/FenceEstimator";
 import BookingButton from "@/components/BookingButton";
 import CostTable from "@/components/CostTable";
 import PriceSummary from "@/components/PriceSummary";
@@ -87,9 +86,6 @@ export default function ContentPage({ page }: { page: PageContent }) {
           </div>
         </div>
       )}
-
-      {/* INTERACTIVE CALCULATOR (opt-in) — sits right under the hero */}
-      {page.calculator === "fence" && <FenceEstimator />}
 
       {/* BODY */}
       <article className="py-14">

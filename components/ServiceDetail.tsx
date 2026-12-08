@@ -6,8 +6,20 @@ import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import type { Review } from "@/lib/reviews";
 import EstimatePrompt from "@/components/EstimatePrompt";
 import BookingButton from "@/components/BookingButton";
-const PHONE = "(832) 605-0493";
-const PHONE_TEL = "+18326050493";
+import CustomerPhotoGrid, { BeforeAfterGrid } from "@/components/CustomerPhotoGrid";
+import { PHONE_DISPLAY as PHONE, PHONE_TEL } from "@/lib/site";
+
+const isPlaceholder = (src: string) => src.includes("TODO_");
+
+// "Text us a photo" CTA. sms: opens the visitor's messaging app pre-addressed
+// to the business line — the fastest path to a repair quote on a phone.
+function PhotoQuoteLink({ className }: { className: string }) {
+  return (
+    <a href={`sms:${PHONE_TEL}`} className={className}>
+      Text Us a Photo for a Fast Quote
+    </a>
+  );
+}
 
 const PARENT_LABEL: Record<ServiceParent, string> = {
   interior: "Interior Painting",
@@ -35,7 +47,7 @@ export default function ServiceDetail({
   // /service-areas/<city> pages with keyword-rich anchors.
   areaLinks?: { href: string; label: string }[];
   // Optional same-city sibling-service links (e.g. on a cabinet city page,
-  // link to interior/exterior/fence painting in that same city) so every city
+  // link to interior/exterior painting in that same city) so every city
   // page connects to its siblings instead of sitting in a single-service silo.
   crossLinks?: { heading: string; links: { href: string; label: string }[] };
 }) {
@@ -62,13 +74,22 @@ export default function ServiceDetail({
               label={<>Book My Free Estimate &rarr;</>}
               className="inline-block bg-[#3A6A96] hover:bg-[#2D5479] text-white font-semibold px-7 py-3 rounded-lg transition-colors"
             />
-            <a
-              href={`tel:${PHONE_TEL}`}
-              className="inline-block border-2 border-white/70 text-white hover:bg-white hover:text-[#1a2e44] font-semibold px-7 py-3 rounded-lg transition-colors"
-            >
-              Call {PHONE}
-            </a>
+            {service.photoQuote ? (
+              <PhotoQuoteLink className="inline-block border-2 border-white/70 text-white hover:bg-white hover:text-[#1a2e44] font-semibold px-7 py-3 rounded-lg transition-colors" />
+            ) : (
+              <a
+                href={`tel:${PHONE_TEL}`}
+                className="inline-block border-2 border-white/70 text-white hover:bg-white hover:text-[#1a2e44] font-semibold px-7 py-3 rounded-lg transition-colors"
+              >
+                Call {PHONE}
+              </a>
+            )}
           </div>
+          {service.photoQuote && (
+            <p className="mt-4 text-sm text-white/70">
+              Snap the damage, text it to {PHONE}, and we&apos;ll reply with a ballpark range.
+            </p>
+          )}
         </div>
       </section>
 
@@ -107,6 +128,33 @@ export default function ServiceDetail({
           />
         </div>
       </article>
+
+      {/* PROJECT PHOTOS (opt-in) — real photos render; TODO_ placeholders show a marked note */}
+      {service.photos && (
+        <section className="bg-white pb-14">
+          <CustomerPhotoGrid
+            photos={service.photos.items}
+            heading={service.photos.heading}
+            subheading={service.photos.intro}
+          />
+          {service.photos.beforeAfterPairs && (
+            <div className="mt-10">
+              <BeforeAfterGrid pairs={service.photos.beforeAfterPairs} />
+            </div>
+          )}
+          {service.photos.beforeAfterPairs?.some((p) => isPlaceholder(p.before.src) || isPlaceholder(p.after.src)) && (
+            <div className="max-w-2xl mx-auto mt-10 px-4 sm:px-6 lg:px-8">
+              <div className="border border-dashed border-gray-300 bg-gray-50 py-10 px-6 text-center">
+                <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Coming Soon</p>
+                <p className="text-xl font-bold text-[#1a2e44] mb-2">Before &amp; After Gallery</p>
+                <p className="text-gray-600 leading-relaxed">
+                  Finished before-and-after photos from recent repairs are on the way.
+                </p>
+              </div>
+            </div>
+          )}
+        </section>
+      )}
 
       {/* FAQs */}
       {service.faqs.length > 0 && (
@@ -223,6 +271,9 @@ export default function ServiceDetail({
               label="Request a Free Estimate"
               className="inline-block bg-white text-[#3A6A96] hover:bg-[#1a2e44] hover:text-white font-semibold px-8 py-3 rounded-lg transition-colors"
             />
+            {service.photoQuote && (
+              <PhotoQuoteLink className="inline-block border-2 border-white text-white hover:bg-white hover:text-[#3A6A96] font-semibold px-8 py-3 rounded-lg transition-colors" />
+            )}
             <a
               href={`tel:${PHONE_TEL}`}
               className="inline-block border-2 border-white text-white hover:bg-white hover:text-[#3A6A96] font-semibold px-8 py-3 rounded-lg transition-colors"

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BOOKING_EMBED_URL, BOOKING_URL, PHONE_DISPLAY, PHONE_TEL } from "@/lib/site";
+import { BOOKING_EMBED_URL, BOOKING_URL, PHONE_DISPLAY, PHONE_TEL, PROJECT_MINIMUM_NOTE } from "@/lib/site";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 const BASE_URL = "https://www.theproudpaintbrush.com";
@@ -66,6 +66,7 @@ export default function BookPage() {
             Contact us &rarr;
           </Link>
         </p>
+        <p className="max-w-2xl mx-auto text-center text-sm text-gray-500 mt-6 leading-relaxed">{PROJECT_MINIMUM_NOTE}</p>
       </section>
     </>
   );

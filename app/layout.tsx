@@ -78,6 +78,22 @@ const localBusinessSchema = {
     name,
     address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" },
   })),
+  // Core services only. Front door refinishing and fence staining are add-ons
+  // to an exterior repaint, not standalone services, so they are not listed.
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Painting Services",
+    itemListElement: [
+      ["Interior Painting", "/interior-painting"],
+      ["Exterior Painting", "/exterior-painting"],
+      ["Cabinet Painting", "/cabinet-painting"],
+      ["Drywall Repair", "/interior-painting/drywall-repair"],
+      ["Commercial Painting", "/commercial-painting"],
+    ].map(([name, path]) => ({
+      "@type": "Offer",
+      itemOffered: { "@type": "Service", name, url: `https://www.theproudpaintbrush.com${path}` },
+    })),
+  },
   priceRange: "$$",
   foundingDate: "2020",
   founder: { "@type": "Person", "@id": FOUNDER_ID, name: "Chris Petkau" },

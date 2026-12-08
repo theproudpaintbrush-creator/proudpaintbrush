@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { fillSiteTokens } from "@/lib/site";
 
 export interface BlogPost {
   slug: string;
@@ -43,7 +44,7 @@ export function getAllPosts(): BlogPostMeta[] {
   const files = fs.readdirSync(blogDir).filter((f) => f.endsWith(".json"));
   const posts: BlogPostMeta[] = files.map((file) => {
     const raw = fs.readFileSync(path.join(blogDir, file), "utf-8");
-    const data = JSON.parse(raw) as BlogPost;
+    const data = JSON.parse(fillSiteTokens(raw)) as BlogPost;
     return {
       slug: data.slug,
       title: data.title,
@@ -68,7 +69,7 @@ export function getPostBySlug(slug: string): BlogPost | null {
   if (!fs.existsSync(filePath)) return null;
 
   const raw = fs.readFileSync(filePath, "utf-8");
-  return JSON.parse(raw) as BlogPost;
+  return JSON.parse(fillSiteTokens(raw)) as BlogPost;
 }
 
 export function getAllSlugs(): string[] {

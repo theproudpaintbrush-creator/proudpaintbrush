@@ -45,7 +45,7 @@ const faqGroups: FaqGroup[] = [
     faqs: [
       {
         q: "What types of painting services do you offer?",
-        a: 'We offer <a href="/interior-painting">interior painting</a>, <a href="/exterior-painting">exterior painting</a>, <a href="/cabinet-painting">cabinet painting</a>, <a href="/interior-painting/drywall-repair">drywall repair</a>, <a href="/exterior-painting/fence-staining">fence staining</a>, surface preparation, and related residential painting services.',
+        a: 'We offer <a href="/interior-painting">interior painting</a>, <a href="/exterior-painting">exterior painting</a>, <a href="/cabinet-painting">cabinet painting</a>, <a href="/interior-painting/drywall-repair">drywall repair</a>, surface preparation, and related residential painting services. Front door refinishing and fence staining are available as <a href="/exterior-painting#add-ons">add-ons to an exterior repaint</a>.',
       },
       {
         q: "What areas do you serve?",
@@ -109,6 +109,10 @@ const faqGroups: FaqGroup[] = [
       {
         q: "How much does it cost to paint kitchen cabinets?",
         a: "Cabinet painting typically ranges from $2,000 to $10,000+ based on size, prep, and finish quality.",
+      },
+      {
+        q: "Do you have a project minimum?",
+        a: 'Most of our projects are full interior or exterior repaints. For standalone <a href="/interior-painting/drywall-repair">drywall repair</a>, door refinishing, fence staining, and smaller exterior projects, our minimum is $1,950. Already planning a repaint? We\'ll add drywall repairs, your front door, or your fence for a fraction of the standalone cost.',
       },
       {
         q: "What affects the cost of a painting job?",

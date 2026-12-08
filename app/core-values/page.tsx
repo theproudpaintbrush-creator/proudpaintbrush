@@ -160,7 +160,7 @@ const faqs = [
   {
     question: "What types of painting services do you offer?",
     answer:
-      'We offer <a href="/interior-painting">interior painting</a>, <a href="/exterior-painting">exterior painting</a>, <a href="/cabinet-painting">cabinet painting</a>, <a href="/interior-painting/drywall-repair">drywall repair</a>, <a href="/exterior-painting/fence-staining">fence staining</a>, surface preparation, and related residential painting services.',
+      'We offer <a href="/interior-painting">interior painting</a>, <a href="/exterior-painting">exterior painting</a>, <a href="/cabinet-painting">cabinet painting</a>, <a href="/interior-painting/drywall-repair">drywall repair</a>, surface preparation, and related residential painting services, plus front door refinishing and fence staining as <a href="/exterior-painting#add-ons">exterior repaint add-ons</a>.',
   },
 ];
 

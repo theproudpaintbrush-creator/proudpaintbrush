@@ -103,7 +103,7 @@ const nextConfig: NextConfig = {
       { source: "/painting-services/exterior-painting", destination: "/exterior-painting", permanent: true },
       { source: "/painting-services/cabinet-painting", destination: "/cabinet-painting", permanent: true },
       { source: "/drywall-repair", destination: "/interior-painting/drywall-repair", permanent: true },
-      { source: "/fence-staining", destination: "/exterior-painting/fence-staining", permanent: true },
+      { source: "/fence-staining", destination: "/exterior-painting#add-ons", permanent: true },
       { source: "/the-proud-paintbrush", destination: "/", permanent: true },
       { source: "/painting-services", destination: "/services", permanent: true },
       { source: "/sitemap", destination: "/", permanent: true },
@@ -166,7 +166,7 @@ const nextConfig: NextConfig = {
       { source: "/stucco-painting", destination: "/exterior-painting/stucco-painting", permanent: true },
       { source: "/stucco-repairs", destination: "/exterior-painting/stucco-repairs", permanent: true },
       { source: "/garage-door-painting", destination: "/exterior-painting/garage-door-painting", permanent: true },
-      { source: "/door-refinishing", destination: "/exterior-painting/door-refinishing", permanent: true },
+      { source: "/door-refinishing", destination: "/exterior-painting#add-ons", permanent: true },
       { source: "/fiber-cement-siding-painting", destination: "/exterior-painting/fiber-cement-siding-painting", permanent: true },
       { source: "/vinyl-siding-painting", destination: "/exterior-painting/vinyl-siding-painting", permanent: true },
       { source: "/exterior-prices", destination: "/pricing/exterior-prices", permanent: true },
@@ -176,8 +176,8 @@ const nextConfig: NextConfig = {
       // /blog/tag/* is handled as a 410 in middleware.ts, not redirected — a
       // zero-value taxonomy URL shouldn't 301 into an unrelated page.
       // ---- Sprint 1, Task 3: typo/duplicate/alias cleanup ----
-      { source: "/fence-staini", destination: "/exterior-painting/fence-staining", permanent: true },
-      { source: "/frence-paint", destination: "/exterior-painting/fence-staining", permanent: true },
+      { source: "/fence-staini", destination: "/exterior-painting#add-ons", permanent: true },
+      { source: "/frence-paint", destination: "/exterior-painting#add-ons", permanent: true },
       { source: "/service-areas/null", destination: "/service-areas", permanent: true },
       { source: "/service-areas/richmond-tx", destination: "/service-areas/richmond", permanent: true },
       // NOTE: a "/Testimonials" -> "/testimonials" rule used to live here. Next's
@@ -200,6 +200,14 @@ const nextConfig: NextConfig = {
       { source: "/blog/warning-not-all-quotes-are-created-equal", destination: "/blog/why-painting-quotes-are-so-different", permanent: true },
       { source: "/blog/how-often-should-i-pay-my-interior", destination: "/blog/how-long-a-professional-paint-job-should-actually-last", permanent: true },
       { source: "/blog/this-is-why-you-cant-trust-your-painting-contractor", destination: "/blog/5-red-flags-when-comparing-painting-companies-in-sugar-land", permanent: true },
+
+      // ---- Oct 2026: front doors and fences are now add-ons to an exterior repaint ----
+      // The standalone service, city, and pricing pages were removed; send them to
+      // the Exterior Add-Ons section on the exterior hub.
+      { source: "/exterior-painting/door-refinishing", destination: "/exterior-painting#add-ons", permanent: true },
+      { source: "/exterior-painting/fence-staining", destination: "/exterior-painting#add-ons", permanent: true },
+      { source: "/exterior-painting/fence-staining/:city", destination: "/exterior-painting#add-ons", permanent: true },
+      { source: "/pricing/fence-staining-prices", destination: "/exterior-painting#add-ons", permanent: true },
     ];
   },
 };

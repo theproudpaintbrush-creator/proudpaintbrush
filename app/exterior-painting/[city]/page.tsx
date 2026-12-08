@@ -418,7 +418,7 @@ export default async function ExteriorCityPage({
             More in {city.name}:{" "}
             <Link href={`/interior-painting/${city.slug}`} className="underline hover:text-white">Interior Painting in {city.name}</Link>{" · "}
             <Link href={`/cabinet-painting/${city.slug}`} className="underline hover:text-white">Cabinet Painting in {city.name}</Link>{" · "}
-            <Link href={`/exterior-painting/fence-staining/${city.slug}`} className="underline hover:text-white">Fence Staining in {city.name}</Link>{" · "}
+            <Link href="/exterior-painting#add-ons" className="underline hover:text-white">Front Door &amp; Fence Add-Ons</Link>{" · "}
             <Link href={`/service-areas/${city.slug}`} className="underline hover:text-white">All Painting Services in {city.name}</Link>
           </p>
           <p className="text-white/70 text-sm mt-4">

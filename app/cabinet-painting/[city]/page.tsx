@@ -91,7 +91,6 @@ export default async function CabinetCityPage({ params }: { params: Promise<Rout
           links: [
             { href: `/interior-painting/${c.slug}`, label: `Interior Painting in ${c.name}` },
             { href: `/exterior-painting/${c.slug}`, label: `Exterior Painting in ${c.name}` },
-            { href: `/exterior-painting/fence-staining/${c.slug}`, label: `Fence Staining in ${c.name}` },
             { href: `/service-areas/${c.slug}`, label: `All Services in ${c.name}` },
           ],
         }}

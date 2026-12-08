@@ -3,7 +3,7 @@
 import { useState, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { REVIEW_URL, BOOKING_URL } from "@/lib/site";
+import { REVIEW_URL, BOOKING_URL, RATING_VALUE } from "@/lib/site";
 const PHONE = "(832) 605-0493";
 const LOGO_URL = "/images/logo.png";
 
@@ -20,7 +20,6 @@ const menus: NavMenu[] = [
       { label: "Cabinet Painting", href: "/cabinet-painting" },
       { label: "Commercial Painting", href: "/commercial-painting" },
       { label: "Drywall Repair", href: "/interior-painting/drywall-repair" },
-      { label: "Fence Staining", href: "/exterior-painting/fence-staining" },
       { label: "Stucco Maintenance", href: "/exterior-painting/stucco-maintenance" },
       { label: "All Painting Services", href: "/services" },
     ],
@@ -33,7 +32,6 @@ const menus: NavMenu[] = [
       { label: "Exterior Prices", href: "/pricing/exterior-prices" },
       { label: "Cabinet Prices", href: "/pricing/cabinet-prices" },
       { label: "Drywall Prices", href: "/pricing/drywall-prices" },
-      { label: "Fence Staining Prices", href: "/pricing/fence-staining-prices" },
     ],
   },
   {
@@ -130,7 +128,7 @@ export default function Header() {
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 hover:text-white/80"
-            aria-label="Read our 4.9-star Google reviews (opens in a new tab)"
+            aria-label={`Read our ${RATING_VALUE}-star Google reviews (opens in a new tab)`}
           >
             <span className="text-yellow-400 tracking-tight" aria-hidden>★★★★★</span>
             <span className="font-semibold">5.0</span>

@@ -30,6 +30,12 @@ export const PHONE_TEL = "+18326050493";
 
 export const EMAIL = "sales@theproudpaintbrush.com";
 
+// Standalone-project minimum policy, shown on the contact and booking pages.
+// The same wording also lives in the FAQ page, services page, and drywall
+// pricing page — update all of them together if the minimum changes.
+export const PROJECT_MINIMUM_NOTE =
+  "Most of our projects are full interior or exterior repaints. For standalone drywall repair, door refinishing, fence staining, and smaller exterior projects, our minimum is $1,950. Already planning a repaint? We'll add drywall repairs, your front door, or your fence for a fraction of the standalone cost.";
+
 // Web3Forms access key for the /contact lead form. Create a free key (tied to
 // the inbox you want leads in) at https://web3forms.com — it's safe to commit
 // (it only authorizes sending TO your email; spam-protected). The lead form on
@@ -42,3 +48,10 @@ export const WEB3FORMS_ACCESS_KEY = "3e961faa-6e6b-4ef0-adaf-4b8f1aa434c3";
 // Update REVIEW_COUNT when the GBP total changes.
 export const RATING_VALUE = "4.9";
 export const REVIEW_COUNT = 137;
+
+// Content JSON (pages, blog posts, services, hubs) can write {{RATING}} and
+// {{REVIEW_COUNT}} instead of hardcoding the numbers; the loaders fill them in
+// from the two constants above, so updating them updates every page.
+export function fillSiteTokens(text: string): string {
+  return text.replaceAll("{{RATING}}", RATING_VALUE).replaceAll("{{REVIEW_COUNT}}", String(REVIEW_COUNT));
+}
