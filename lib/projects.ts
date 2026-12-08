@@ -21,6 +21,10 @@ export type Project = {
   summary?: string; // one-paragraph answer shown above the story
   facts?: { label: string; value: string }[]; // "At a glance": timeline, price range, colors…
   faqs?: { q: string; a: string }[]; // rendered on the page and as FAQPage schema
+  // Optional cross-linking: which service and city pages list this case study.
+  kind?: "interior" | "exterior" | "cabinet";
+  cities?: string[]; // city slugs, e.g. "sugar-land"
+  servicePaths?: string[]; // e.g. "/interior-painting", "/exterior-painting/brick-painting"
 };
 
 const projectsDir = path.join(process.cwd(), "content", "projects");

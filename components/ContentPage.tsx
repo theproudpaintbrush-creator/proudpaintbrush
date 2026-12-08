@@ -8,6 +8,7 @@ import CostTable from "@/components/CostTable";
 import PriceSummary from "@/components/PriceSummary";
 import MechanismSection from "@/components/MechanismSection";
 import FaqSection from "@/components/FaqSection";
+import RelatedProjects from "@/components/RelatedProjects";
 import { BOOKING_URL, RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
 const PHONE = "(832) 605-0493";
 const PHONE_TEL = "+18326050493";
@@ -276,6 +277,11 @@ export default function ContentPage({ page }: { page: PageContent }) {
             </div>
           </div>
         </section>
+      )}
+
+      {/* CASE STUDIES (service-area city pages) */}
+      {page.key.startsWith("service-areas/") && (
+        <RelatedProjects city={page.key.split("/")[1]} heading="Recent Projects" />
       )}
 
       {/* REVIEWS (opt-in) */}

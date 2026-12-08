@@ -8,6 +8,7 @@ import PricingBand from "@/components/PricingBand";
 import ReviewCards from "@/components/ReviewCards";
 import type { Review } from "@/lib/reviews";
 import EstimatePrompt from "@/components/EstimatePrompt";
+import RelatedProjects from "@/components/RelatedProjects";
 import BookingButton from "@/components/BookingButton";
 import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import { PHONE_DISPLAY as PHONE, PHONE_TEL } from "@/lib/site";
@@ -239,6 +240,9 @@ export default function ServiceHub({
           linkLabel={hub.priceTeaser.linkLabel}
         />
       )}
+
+      {/* CASE STUDIES for this service */}
+      <RelatedProjects path={parentPath} heading={`Recent ${parentLabel} Projects`} />
 
       {/* WRITTEN REVIEWS (social proof on the service page itself) */}
       {reviews.length > 0 && (

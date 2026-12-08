@@ -5,6 +5,7 @@ import ReviewCards from "@/components/ReviewCards";
 import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import type { Review } from "@/lib/reviews";
 import EstimatePrompt from "@/components/EstimatePrompt";
+import RelatedProjects from "@/components/RelatedProjects";
 import BookingButton from "@/components/BookingButton";
 import CustomerPhotoGrid, { BeforeAfterGrid } from "@/components/CustomerPhotoGrid";
 import { PHONE_DISPLAY as PHONE, PHONE_TEL } from "@/lib/site";
@@ -243,6 +244,9 @@ export default function ServiceDetail({
           </div>
         </section>
       )}
+
+      {/* CASE STUDIES for this service */}
+      <RelatedProjects path={`${parentPath}/${service.slug}`} heading={`Recent ${service.name} Projects`} />
 
       {/* GOOGLE REVIEWS (opt-in) */}
       {reviews && reviews.length > 0 && (

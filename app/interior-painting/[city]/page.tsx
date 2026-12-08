@@ -8,6 +8,7 @@ import VideoTestimonial from "@/components/VideoTestimonial";
 import CustomerPhotoGrid, { BeforeAfterGrid } from "@/components/CustomerPhotoGrid";
 import ServiceDetail from "@/components/ServiceDetail";
 import ReviewCards from "@/components/ReviewCards";
+import RelatedProjects from "@/components/RelatedProjects";
 import { buildServiceSchemas } from "@/lib/serviceSchema";
 import { getReviewsForService, buildReviewSchema } from "@/lib/reviews";
 import { getReviewsForCity } from "@/lib/cityReviewAuthors";
@@ -362,6 +363,9 @@ export default async function InteriorCityPage({
           </p>
         </div>
       </section>
+
+      {/* CASE STUDIES in this city */}
+      <RelatedProjects city={city.slug} kind="interior" heading="Recent Interior Painting Projects" cityName={city.name} />
 
       {/* GOOGLE REVIEWS */}
       {cityReviews.length > 0 && (

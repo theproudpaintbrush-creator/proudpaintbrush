@@ -9,6 +9,9 @@
   "date": "2025-07-24",
   "services": ["Drywall Installation", "Tape, Float & Texture", "Orange Peel Texture Matching", "Interior Painting"],
   "products": ["New sheetrock, joint tape and compound"],
+  "kind": "interior",
+  "cities": ["sugar-land"],
+  "servicePaths": ["/interior-painting", "/interior-painting/drywall-repair", "/interior-painting/bathroom-painting"],
   "summary": "Janet had been unhappy with her bathroom for a long time and decided to redo it completely. ERE Construction handled the full remodel, and we did all of the sheetrock and painting. After the room was demolished, we installed brand-new sheetrock, then taped, floated and sprayed an orange peel texture to match the rest of the house. Our part took 4 days. Drywall and painting for a bathroom like this typically runs $4,500–$6,500.",
   "facts": [
     { "label": "Project", "value": "Full bathroom remodel with Scotty at ERE Construction" },
