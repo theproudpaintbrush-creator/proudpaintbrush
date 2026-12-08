@@ -5,17 +5,18 @@
   "h1": "Lauren & Alex's Two-Story Home: Whole-Home Interior Repaint in Sienna",
   "neighborhood": "Sienna",
   "city": "Missouri City, TX",
-  "completed": "Early 2024",
-  "date": "2024-01-31",
+  "completed": "February 2023",
+  "date": "2023-02-28",
   "services": ["Interior Wall Painting", "Ceiling Painting", "Trim Painting"],
-  "products": ["Sherwin-Williams Duration Home interior paint"],
-  "summary": "Lauren and Alex had just moved into their two-story home in Sienna and wanted it to feel like theirs. We repainted the walls, ceilings and trim throughout the entire house, with Sherwin-Williams Alabaster on the walls and Pure White on the ceilings and trim, in 7 days. A whole-home interior like this typically runs $24,000–$34,000.",
+  "products": ["Sherwin-Williams Duration Interior paint"],
+  "summary": "Lauren and Alex had just moved into their two-story home in Sienna and wanted it to feel like theirs. We repainted the walls, ceilings and trim throughout the entire house, with Sherwin-Williams Alabaster on the walls and Pure White on the ceilings and trim, in 7 days, using Sherwin-Williams Duration Interior. For a two-story Sienna home, which commonly runs about 3,000–4,500 sq ft, a whole-home interior like this typically runs $24,000–$34,000.",
   "facts": [
     { "label": "Scope", "value": "Walls, ceilings and trim throughout the entire house" },
     { "label": "Timeline", "value": "7 days" },
     { "label": "Wall color", "value": "Sherwin-Williams Alabaster (SW 7008)" },
     { "label": "Ceiling & trim color", "value": "Sherwin-Williams Pure White (SW 7005)" },
-    { "label": "Paint", "value": "Sherwin-Williams Duration Home" },
+    { "label": "Paint", "value": "Sherwin-Williams Duration Interior" },
+    { "label": "Typical home size", "value": "Two-story Sienna homes like this commonly run about 3,000–4,500 sq ft" },
     { "label": "Typical investment", "value": "$24,000–$34,000 for a project like this" }
   ],
   "narrative": [
@@ -64,7 +65,7 @@
     },
     {
       "q": "How much does it cost to repaint a whole-home interior in Missouri City?",
-      "a": "A whole-home interior like this one, with walls, ceilings and trim in a two-story house, typically runs $24,000–$34,000. Size, ceiling height, repairs and the number of colors move the price. See our interior painting prices for more detail."
+      "a": "A whole-home interior like this one, with walls, ceilings and trim in a two-story house, typically runs $24,000–$34,000. Two-story homes in Sienna commonly run about 3,000–4,500 sq ft. Size, ceiling height, repairs and the number of colors move the price. See our interior painting prices for more detail."
     },
     {
       "q": "What colors did Lauren and Alex choose?",
