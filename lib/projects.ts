@@ -15,7 +15,12 @@ export type Project = {
   services: string[];
   products: string[];
   narrative: string[]; // paragraphs
-  photos: ProjectPhoto[]; // 2–4 photos
+  photos: ProjectPhoto[]; // 2–6 photos
+  // Optional case-study fields. Each renders only when present, so older
+  // project pages are unaffected.
+  summary?: string; // one-paragraph answer shown above the story
+  facts?: { label: string; value: string }[]; // "At a glance": timeline, price range, colors…
+  faqs?: { q: string; a: string }[]; // rendered on the page and as FAQPage schema
 };
 
 const projectsDir = path.join(process.cwd(), "content", "projects");

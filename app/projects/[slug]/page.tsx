@@ -68,11 +68,25 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
       { "@type": "ListItem", position: 3, name: project.h1, item: url },
     ],
   };
+  const faqSchema = project.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: project.faqs.map(({ q, a }) => ({
+          "@type": "Question",
+          name: q,
+          acceptedAnswer: { "@type": "Answer", text: a },
+        })),
+      }
+    : null;
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(projectSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      {faqSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      )}
 
       <article className="bg-white">
         <header className="bg-[#1a2e44] text-white py-14 px-4">
@@ -108,6 +122,28 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
             </div>
           </dl>
 
+          {/* SUMMARY (optional) */}
+          {project.summary && (
+            <p className="text-lg text-[#111111] leading-relaxed mb-10 border-l-4 border-[#4B83B2] pl-5">
+              {project.summary}
+            </p>
+          )}
+
+          {/* AT A GLANCE (optional) */}
+          {project.facts && project.facts.length > 0 && (
+            <section className="bg-[#eef1f5] rounded-xl p-6 sm:p-8 mb-12">
+              <h2 className="text-xl font-bold text-[#1a2e44] mb-5">At a Glance</h2>
+              <dl className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+                {project.facts.map((f) => (
+                  <div key={f.label}>
+                    <dt className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-1">{f.label}</dt>
+                    <dd className="text-[#111111]">{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
           {/* NARRATIVE */}
           <div className="prose max-w-none mb-12">
             {project.narrative.map((p, i) => (
@@ -133,6 +169,21 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
               </figure>
             ))}
           </div>
+
+          {/* FAQ (optional) */}
+          {project.faqs && project.faqs.length > 0 && (
+            <section className="mb-12">
+              <h2 className="text-2xl font-bold text-[#1a2e44] mb-6">Questions About This Project</h2>
+              <div className="space-y-6">
+                {project.faqs.map((f) => (
+                  <div key={f.q}>
+                    <h3 className="font-bold text-[#111111] mb-2">{f.q}</h3>
+                    <p className="text-gray-700 leading-relaxed">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* CTA */}
           <div className="bg-[#eef1f5] rounded-xl p-8 text-center">
