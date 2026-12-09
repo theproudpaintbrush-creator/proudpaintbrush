@@ -1,6 +1,6 @@
 # The Proud Paintbrush
 
-> The Proud Paintbrush LLC is a locally owned residential and light commercial painting contractor in Sugar Land, TX, founded in 2020 by Chris Petkau. We paint interiors, exteriors and cabinets, repair drywall and stain fences across Fort Bend County and West Houston. Every job uses a prep-first process and comes with a 2 & 5-Year Written Warranty. Fully Insured · $1M Liability. Sherwin-Williams paint partner. 4.9★ Google rating.
+> The Proud Paintbrush LLC is a locally owned residential and light commercial painting contractor in Sugar Land, TX, founded in 2020 by Chris Petkau. We paint interiors, exteriors and cabinets, repair drywall and stain fences across Fort Bend County and West Houston. Every job uses a prep-first process and comes with a 2 & 5-Year Written Warranty. Fully Insured · $1M Liability. Sherwin-Williams paint partner. {{RATING}}★ Google rating ({{REVIEW_COUNT}} reviews).
 
 - Phone: (832) 605-0493
 - Email: sales@theproudpaintbrush.com
@@ -42,6 +42,8 @@
 - [Customer reviews and testimonials](https://www.theproudpaintbrush.com/testimonials)
 - [Portfolio](https://www.theproudpaintbrush.com/portfolio)
 - [Project case studies](https://www.theproudpaintbrush.com/projects)
+
+{{CASE_STUDIES}}
 
 ## Service areas
 

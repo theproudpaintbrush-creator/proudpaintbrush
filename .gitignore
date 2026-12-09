@@ -46,3 +46,6 @@ next-env.d.ts
 build-*.log
 dev-server.log
 
+
+# build-time file dates for the sitemap (scripts/lastmod.mjs)
+content/lastmod.generated.json
