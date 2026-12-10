@@ -128,6 +128,8 @@ const nextConfig: NextConfig = {
       { source: "/painting-services/service-areas", destination: "/service-areas", permanent: true },
       { source: "/painting-services/portfolio", destination: "/portfolio", permanent: true },
       { source: "/prep", destination: "/preparation-process", permanent: true },
+      // Appointment-confirmation texts link here; the page lives at /checklist
+      { source: "/pre-appointment-checklist", destination: "/checklist", permanent: true },
       { source: "/exterior-painting/prep", destination: "/preparation-process/exterior", permanent: true },
       { source: "/interior-prices", destination: "/pricing/interior-prices", permanent: true },
       { source: "/corevalues", destination: "/core-values", permanent: true },
