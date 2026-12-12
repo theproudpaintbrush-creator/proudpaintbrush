@@ -108,7 +108,7 @@ const coreServices = [
   { title: "Interior Painting", description: "Interior painting for walls, ceilings, trim, doors, and whole-home repaints.", href: "/interior-painting", img: "/images/crew/lead-painter-cutting-in-wall-corner-by-window-katy-tx-the-proud-paintbrush.webp", alt: "Proud Paintbrush lead painter cutting in a wall corner by a window during an interior repaint in Katy, TX" },
   { title: "Exterior Painting", description: "Exterior painting built for Texas weather with proper washing, prep, caulking, priming, and durable coatings.", href: "/exterior-painting", img: "/images/service-exterior.jpg", alt: "Spanish-style exterior house painting in Richmond, TX" },
   { title: "Cabinet Painting", description: "Factory-style cabinet finishes for kitchens, bathrooms, built-ins, and storage spaces.", href: "/cabinet-painting", img: "/images/service-cabinet.jpg", alt: "Kitchen cabinet painting in Missouri City, TX" },
-  { title: "Drywall Repair", description: "Water-damaged ceilings, texture matching, and new-build cracks — patched, matched, and painted by one crew.", href: "/interior-painting/drywall-repair", img: "/images/dry-professional.jpg", alt: "Water-damaged drywall cut out for replacement in Sugar Land, TX" },
+  { title: "Drywall Repair", description: "Water-damaged ceilings, texture matching, and new-build cracks — patched, matched, and painted by one crew.", href: "/interior-painting/drywall-repair", img: "/images/crew/painter-smoothing-drywall-mud-along-seam-sugar-land-tx-the-proud-paintbrush.webp", alt: "Proud Paintbrush painter smoothing drywall mud along a repaired seam in Sugar Land, TX", pos: "object-[60%_20%]" },
 ];
 const secondaryServices = [
   { title: "Front Door & Fence Add-Ons for Exterior Repaints", href: "/exterior-painting#add-ons" },
@@ -251,7 +251,7 @@ export default function HomePage() {
             {coreServices.map((s) => (
               <Link key={s.href} href={s.href} className="group flex flex-col hover:opacity-90 transition-opacity">
                 <div className="relative w-full h-56 overflow-hidden mb-5">
-                  <Image src={s.img} alt={s.alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover object-center group-hover:scale-105 transition-transform duration-500" quality={85} />
+                  <Image src={s.img} alt={s.alt} fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className={`object-cover ${"pos" in s ? s.pos : "object-center"} group-hover:scale-105 transition-transform duration-500`} quality={85} />
                 </div>
                 <h3 className="text-2xl font-semibold mb-2 group-hover:text-[#3A6A96] transition-colors">
                   {s.title}
