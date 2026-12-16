@@ -11,18 +11,23 @@ export default function RelatedProjects({
   kind,
   heading = "Recent Projects",
   cityName,
+  slugs,
 }: {
   path?: string; // e.g. "/exterior-painting/brick-painting"
   city?: string; // city slug, e.g. "sugar-land"
   kind?: Project["kind"]; // narrow city matches to interior or exterior work
   heading?: string;
   cityName?: string;
+  slugs?: string[]; // hand-picked case studies, e.g. on the homepage
 }) {
   const projects = getAllProjects().filter(
     (p) =>
+      slugs?.includes(p.slug) ||
       (path && p.servicePaths?.includes(path)) ||
       (city && p.cities?.includes(city) && (!kind || p.kind === kind)),
   );
+  // Hand-picked lists keep the order they were given in.
+  if (slugs) projects.sort((a, b) => slugs.indexOf(a.slug) - slugs.indexOf(b.slug));
   if (projects.length === 0) return null;
 
   return (

@@ -314,7 +314,7 @@ export default function ContentPage({ page }: { page: PageContent }) {
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
               {page.gallery.map((img, i) => (
-                <figure key={`${img.src}-${i}`} className="relative aspect-square overflow-hidden rounded-lg bg-gray-100">
+                <figure key={i} className="relative aspect-square overflow-hidden rounded-lg bg-gray-100">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={img.src} alt={img.alt} className="w-full h-full object-cover hover:scale-105 transition-transform duration-300" loading="lazy" />
                 </figure>
