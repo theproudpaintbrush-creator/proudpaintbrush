@@ -193,6 +193,7 @@ const nextConfig: NextConfig = {
       { source: "/pricing/cabinet-pricing", destination: "/pricing/cabinet-prices", permanent: true },
       { source: "/pricing/interior-pricing", destination: "/pricing/interior-prices", permanent: true },
       { source: "/pricing/exterior", destination: "/pricing/exterior-prices", permanent: true },
+      { source: "/resources", destination: "/blog", permanent: true },
       { source: "/color-tips", destination: "/color-consultation", permanent: true },
       // Old blog posts consolidated into newer, stronger posts on the same topic (Nov 2026).
       { source: "/blog/colors-to-paint-your-house-for-2023", destination: "/blog/exterior-color-that-wont-fade-in-texas-heat", permanent: true },

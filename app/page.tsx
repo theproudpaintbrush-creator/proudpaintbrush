@@ -9,6 +9,7 @@ import ReviewCards from "@/components/ReviewCards";
 import PriceSummary from "@/components/PriceSummary";
 import MechanismSection from "@/components/MechanismSection";
 import FaqSection from "@/components/FaqSection";
+import RelatedProjects from "@/components/RelatedProjects";
 import { getReviews } from "@/lib/reviews";
 import { BOOKING_EMBED_URL, PHONE_TEL, PHONE_DISPLAY } from "@/lib/site";
 import BookingButton from "@/components/BookingButton";
@@ -22,6 +23,14 @@ const HOMEPAGE_REVIEW_AUTHORS = [
   "Jeff Deurlein",
   "Travis Phillips",
   "Satrice Morris",
+];
+
+// Case studies with full details (colors, products, timeline, price range).
+const HOMEPAGE_PROJECTS = [
+  "eva-amy-riverstone-sugar-land-stucco-exteriors",
+  "lauren-alex-sienna-missouri-city-interior",
+  "nick-lake-house-landing-katy-painted-brick",
+  "janet-new-territory-sugar-land-bathroom-drywall",
 ];
 
 const HOMEPAGE_FAQS = [
@@ -284,6 +293,8 @@ export default function HomePage() {
       <section className="bg-[#eef1f5] py-20">
         <PriceSummary heading="What Painting Costs in Fort Bend County" />
       </section>
+
+      <RelatedProjects slugs={HOMEPAGE_PROJECTS} heading="Painting Projects Near You" />
 
       <ProudProcess />
 

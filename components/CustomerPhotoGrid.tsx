@@ -37,7 +37,7 @@ export default function CustomerPhotoGrid({ photos, city, heading, subheading }:
           const placeholder = isPlaceholder(photo.src);
           return (
             <figure
-              key={`${photo.src}-${idx}`}
+              key={idx}
               className="relative aspect-[4/3] overflow-hidden bg-gray-100"
             >
               {placeholder ? (
