@@ -105,7 +105,7 @@ export default function ServiceDetail({
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={service.ogImage}
-              alt={`${service.name} project in Sugar Land, TX by The Proud Paintbrush`}
+              alt={`${service.h1} by The Proud Paintbrush`}
               {...(() => { const d = imageDims(service.ogImage); return d ? { width: d.w, height: d.h } : {}; })()}
               className="w-full h-auto rounded-xl shadow-md object-cover max-h-[460px]"
             />

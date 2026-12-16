@@ -290,8 +290,9 @@ export default function CoreValuesPage() {
           <p className="text-center text-gray-600 mt-12 [&_a]:text-[#3A6A96] [&_a]:font-semibold [&_a:hover]:underline">
             Explore our <Link href="/preparation-process">preparation process</Link>, browse{" "}
             <Link href="/exterior-painting">exterior</Link> and{" "}
-            <Link href="/interior-painting">interior painting</Link> services, or read real{" "}
-            <Link href="/testimonials">customer reviews</Link>.
+            <Link href="/interior-painting">interior painting</Link> services, read real{" "}
+            <Link href="/testimonials">customer reviews</Link>, or see the{" "}
+            <Link href="/blog/10-things-i-learned-our-clients-value">10 things our clients value most</Link>.
           </p>
         </div>
       </section>

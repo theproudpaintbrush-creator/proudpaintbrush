@@ -28,8 +28,24 @@ export const metadata: Metadata = {
 export default function BlogIndexPage() {
   const posts = getAllPosts();
 
+  const blogSchema = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: "The Proud Paintbrush Blog",
+    url: "https://www.theproudpaintbrush.com/blog",
+    publisher: { "@id": "https://www.theproudpaintbrush.com/#business" },
+    blogPost: posts.map((post) => ({
+      "@type": "BlogPosting",
+      headline: post.title,
+      url: `https://www.theproudpaintbrush.com/blog/${post.slug}`,
+      datePublished: post.date,
+      ...(post.updated ? { dateModified: post.updated } : {}),
+    })),
+  };
+
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }} />
       {/* Hero */}
       <section className="bg-[#1a2e44] text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">

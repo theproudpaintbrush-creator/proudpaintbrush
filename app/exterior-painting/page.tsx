@@ -8,6 +8,15 @@ import { getReviewsForService, buildReviewSchema } from "@/lib/reviews";
 import ServiceHub from "@/components/ServiceHub";
 
 const TOPIC = /exterior|stucco|fence|deck|brick|siding|hoa|hurricane|fade|curb|prep/i;
+// Shown first in "From the Blog": helpful posts that had few internal links.
+const FEATURED_POSTS: string[] = [
+  "stop-before-you-paint-your-exterior-read-this",
+  "why-you-should-paint-your-stucco-before-its-too-late",
+  "stucco-vs-brick",
+  "how-to-hurricane-proof-your-exterior",
+  "exterior-color-that-wont-fade-in-texas-heat",
+  "exterior-house-painting-cost-in-sugar-land",
+];
 
 const BASE_URL = "https://www.theproudpaintbrush.com";
 
@@ -29,7 +38,10 @@ export default function ExteriorPaintingHub() {
   if (!hub) notFound();
   const subServices = getServicesByParent("exterior").map((s) => ({ slug: s.slug, name: s.name }));
   const cities = CITIES.map((c) => ({ slug: c.slug, name: c.name }));
-  const relatedPosts = getAllPosts().filter((p) => TOPIC.test(`${p.title} ${p.slug}`)).slice(0, 3).map((p) => ({ slug: p.slug, title: p.title }));
+  const allPosts = getAllPosts();
+  const featured = FEATURED_POSTS.map((slug) => allPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined);
+  const topical = allPosts.filter((p) => TOPIC.test(`${p.title} ${p.slug}`) && !FEATURED_POSTS.includes(p.slug));
+  const relatedPosts = [...featured, ...topical].slice(0, 6).map((p) => ({ slug: p.slug, title: p.title }));
   const reviews = getReviewsForService("exterior");
   const schemas = [...buildHubSchemas("exterior", hub.title, hub.metaDescription, hub.faqs, subServices), ...buildReviewSchema(reviews)];
 

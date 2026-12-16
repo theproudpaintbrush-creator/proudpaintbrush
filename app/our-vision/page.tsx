@@ -147,7 +147,14 @@ export default function OurVisionPage() {
           <p className="text-gray-600 leading-relaxed mb-4">
             Every brushstroke, every interaction, and every completed project reflects our
             commitment to craftsmanship, service, and community pride. Our story is what fuels
-            everything that we do.
+            everything that we do.{" "}
+            <Link
+              href="/blog/our-big-bold-vision-for-a-more-beautiful-fort-bend-county"
+              className="text-[#3A6A96] font-semibold hover:underline"
+            >
+              Read our vision for a more beautiful Fort Bend County
+            </Link>
+            .
           </p>
           <p className="text-gray-600 leading-relaxed mb-6">
             We work in what we call our &ldquo;desire zone&rdquo;—the sweet spot where passion and

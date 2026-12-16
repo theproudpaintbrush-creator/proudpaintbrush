@@ -37,12 +37,33 @@ export default async function CatchAllContentPage({ params }: { params: Promise<
   if (!page) notFound();
 
   const url = `${BASE_URL}/${page.key}`;
+  // Portfolio pages are photo galleries of finished work, so they are typed as
+  // an ImageGallery (a kind of CollectionPage) with each photo listed, rather
+  // than a plain WebPage that tells search engines nothing about the content.
+  // Photos come from page.gallery when set, otherwise from the <img> tags in the body.
+  const bodyImages = [...page.bodyHtml.matchAll(/<img\b[^>]*>/g)].map((m) => ({
+    src: (m[0].match(/\bsrc="([^"]+)"/) || [])[1] || "",
+    alt: (m[0].match(/\balt="([^"]*)"/) || [])[1] || "",
+  })).filter((img) => img.src);
+  const galleryImages = page.gallery?.length ? page.gallery : bodyImages;
+  const isGallery = page.key.startsWith("portfolio/") && galleryImages.length > 0;
+  const absolute = (src: string) => (/^https?:\/\//.test(src) ? src : `${BASE_URL}${src}`);
   const webPageSchema = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": isGallery ? "ImageGallery" : "WebPage",
     name: page.h1,
     description: page.metaDescription,
     url,
+    ...(isGallery
+      ? {
+          publisher: { "@id": `${BASE_URL}/#business` },
+          associatedMedia: galleryImages.map((g) => ({
+            "@type": "ImageObject",
+            contentUrl: absolute(g.src),
+            description: g.alt,
+          })),
+        }
+      : {}),
   };
   const segs = page.key.split("/");
   const titleCase = (s: string) => s.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());

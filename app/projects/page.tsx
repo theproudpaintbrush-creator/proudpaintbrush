@@ -29,15 +29,22 @@ export const metadata: Metadata = {
 export default function ProjectsIndexPage() {
   const projects = getAllProjects();
 
+  // The page itself is a CollectionPage; the list of case studies is its main entity.
   const itemListSchema = {
     "@context": "https://schema.org",
-    "@type": "ItemList",
-    itemListElement: projects.map((p, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: p.h1,
-      url: `${SITE_URL}/projects/${p.slug}`,
-    })),
+    "@type": "CollectionPage",
+    name: "Recent Projects",
+    url: `${SITE_URL}/projects`,
+    publisher: { "@id": `${SITE_URL}/#business` },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: projects.map((p, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: p.h1,
+        url: `${SITE_URL}/projects/${p.slug}`,
+      })),
+    },
   };
   const breadcrumbSchema = {
     "@context": "https://schema.org",

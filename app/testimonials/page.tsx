@@ -83,11 +83,24 @@ const testimonialsSchema = {
   })),
 };
 
+// Describes the page itself; the reviews above hang off the business entity.
+const testimonialsPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Customer Reviews & Testimonials",
+  url: `${BASE_URL}/testimonials`,
+  about: { "@id": `${BASE_URL}/#business` },
+};
+
 export default function TestimonialsPage() {
   const reviews = getReviews();
   return (
     <>
       <BreadcrumbSchema items={[{ name: "Testimonials", path: "/testimonials" }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(testimonialsPageSchema) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(testimonialsSchema) }}

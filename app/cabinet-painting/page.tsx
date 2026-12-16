@@ -8,6 +8,10 @@ import { getReviewsForService, buildReviewSchema } from "@/lib/reviews";
 import ServiceHub from "@/components/ServiceHub";
 
 const TOPIC = /cabinet|kitchen|aqua coat|grain/i;
+// Shown first in "From the Blog": helpful posts that had few internal links.
+const FEATURED_POSTS: string[] = [
+  "say-goodbye-to-grains-aqua-coats-jaw-dropping-transformation-of-cabinets",
+];
 
 const BASE_URL = "https://www.theproudpaintbrush.com";
 
@@ -29,7 +33,10 @@ export default function CabinetPaintingHub() {
   if (!hub) notFound();
   // Cabinet has no sub-service spokes, but now has per-city pages to link to.
   const cities = CITIES.map((c) => ({ slug: c.slug, name: c.name }));
-  const relatedPosts = getAllPosts().filter((p) => TOPIC.test(`${p.title} ${p.slug}`)).slice(0, 3).map((p) => ({ slug: p.slug, title: p.title }));
+  const allPosts = getAllPosts();
+  const featured = FEATURED_POSTS.map((slug) => allPosts.find((p) => p.slug === slug)).filter((p) => p !== undefined);
+  const topical = allPosts.filter((p) => TOPIC.test(`${p.title} ${p.slug}`) && !FEATURED_POSTS.includes(p.slug));
+  const relatedPosts = [...featured, ...topical].slice(0, 6).map((p) => ({ slug: p.slug, title: p.title }));
   const reviews = getReviewsForService("cabinet");
   const schemas = [...buildHubSchemas("cabinet", hub.title, hub.metaDescription, hub.faqs, []), ...buildReviewSchema(reviews)];
 

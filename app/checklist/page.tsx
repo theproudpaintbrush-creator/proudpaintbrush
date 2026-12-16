@@ -19,7 +19,7 @@ const BASE_URL = "https://www.theproudpaintbrush.com";
 const PAGE_URL = `${BASE_URL}/checklist`;
 const TITLE = "Pre-Appointment Painting Checklist – Sugar Land, TX";
 const DESCRIPTION =
-  "Your painting estimate is booked. Here's what to expect at your appointment, a quick checklist to prepare, our pricing, warranty, and who you'll be working with.";
+  "Your painting estimate is booked. What to expect at your appointment, a quick checklist to prepare, our pricing, warranty, and who you'll be working with.";
 const OG_IMAGE = `${BASE_URL}/images/crew/estimator-reviewing-exterior-with-painter-sugar-land-tx-the-proud-paintbrush.webp`;
 
 export const metadata: Metadata = {
@@ -523,6 +523,12 @@ export default function ChecklistPage() {
             </p>
             <Link href="/budget" className="inline-block mt-3 text-sm font-semibold text-[#3A6A96] hover:underline">
               Budget &amp; pricing guide &rarr;
+            </Link>
+            <Link
+              href="/blog/how-to-read-a-painting-quote-sugar-land"
+              className="block mt-2 text-sm font-semibold text-[#3A6A96] hover:underline"
+            >
+              How to read a painting quote &rarr;
             </Link>
           </div>
           <div className="bg-gray-50 border border-gray-200 p-6">
