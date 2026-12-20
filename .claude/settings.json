@@ -11,6 +11,7 @@
       "Bash(python3 -m json.tool /tmp/blog-publish/content/blog/*)",
       "Bash(git -C /tmp/blog-publish add content/blog/*)",
       "Bash(git -C /tmp/blog-publish commit -m *)",
+      "Bash(git -C /tmp/blog-publish rebase origin/main)",
       "Bash(git -C /tmp/blog-publish push origin HEAD:main)",
       "Bash(gh api repos/theproudpaintbrush-creator/proudpaintbrush/commits/*/status)",
       "Bash(curl -sI https://www.theproudpaintbrush.com/blog/*)"
