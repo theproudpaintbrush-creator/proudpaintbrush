@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git fetch origin main)",
+      "Bash(git fetch origin claude/gracious-keller-omlu9j)",
+      "Bash(git show origin/claude/gracious-keller-omlu9j:marketing/2027-01/blogs/*)",
+      "Bash(git worktree add --detach /tmp/blog-publish origin/main)",
+      "Bash(git worktree remove /tmp/blog-publish)",
+      "Bash(git worktree remove --force /tmp/blog-publish)",
+      "Edit(//tmp/blog-publish/content/blog/*.json)",
+      "Bash(python3 -m json.tool /tmp/blog-publish/content/blog/*)",
+      "Bash(git -C /tmp/blog-publish add content/blog/*)",
+      "Bash(git -C /tmp/blog-publish commit -m *)",
+      "Bash(git -C /tmp/blog-publish push origin HEAD:main)",
+      "Bash(gh api repos/theproudpaintbrush-creator/proudpaintbrush/commits/*/status)",
+      "Bash(curl -sI https://www.theproudpaintbrush.com/blog/*)"
+    ]
+  }
+}
