@@ -67,7 +67,7 @@ const whatSetsUsApart = [
   "We never rush. Even when we're behind schedule, we take the time to do it right.",
   "We care about the outcome. We run the company this way because we care about the success of your project and how you feel when it's finished.",
   "We grow our people. Every week we look for ways to train our crew, including the Painting Contractors Association (PCA) training modules, so the people in your home keep getting better and see a future here.",
-  "Pride is about dignity. We want you to have a result you're proud of, and a company you're proud to tell your friends about. Pride isn't ego. It's about dignity and self-worth, and that ties deeply to our Christian faith.",
+  "Pride is about dignity. We want you to have a result you're proud of, and a company you're proud to tell your friends about. Pride isn't ego. It's about dignity and self-worth, and that ties deeply to my Christian faith.",
 ];
 
 const visionList = [
@@ -153,19 +153,19 @@ export default function OurStoryPage() {
                 Built From Scratch, the Hard Way
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
-                Chris Petkau grew up in Vancouver, Canada, on construction sites. He was on his dad&apos;s job site at 12 years old and worked there every summer through high school. In between, he worked every position a restaurant has: dishwasher, cook, bartender and manager. That is where he learned customer service.
+                I grew up in Vancouver, Canada, on construction sites. I was on my dad&apos;s job site at 12 years old and worked every summer of high school. I also worked every position a restaurant has: dishwasher, cook, bartender and manager. That is where I learned customer service.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4">
-                In 2007 Chris moved to Charlotte, North Carolina, to attend Bible school, where he met his wife, Sarah.
+                In 2007 I moved to Charlotte, North Carolina, to go to Bible school, where I met my wife, Sarah.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4">
-                In February 2020, Chris and Sarah moved to Houston to start a different business. A few weeks later COVID hit, and the plan fell apart. They pivoted into kitchen renovations, and from there into painting. Falling into painting was something of an accident, but Chris is a natural entrepreneur who loves the process of building a business. Painting became his passion, and he can&apos;t imagine doing anything else.
+                In February 2020, Sarah and I moved to Houston to start a different business. A few weeks later COVID hit, and the rug was pulled out from under us. We pivoted into kitchen renovations, and from there into painting. Falling into painting was something of an accident, but I&apos;m a natural entrepreneur and I love the process of building a business. Painting became my passion, and I can&apos;t imagine doing anything else.
               </p>
               <p className="text-gray-600 leading-relaxed mb-4">
-                That same year, Chris and Sarah learned they were facing infertility and began the long road through IVF. They had no money and no family nearby to help. They just figured it out. For the first three years Chris worked 80-hour weeks, knocking on doors and doing whatever it took. It was a real grind.
+                That same year, we found out we were facing infertility and began the long road through IVF. We had no money and no family nearby to help. We just figured it out. For the first three years I worked 80-hour weeks, knocking on doors and doing whatever it took. It was a real grind.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Today Chris and Sarah are proud parents to their two sons, Isaac and Samuel, and the company Chris built one door at a time has grown into a multi-crew team serving Sugar Land and Fort Bend County.
+                Today Sarah and I are proud parents to our two sons, Isaac and Samuel, and the company I built one door at a time has grown into a multi-crew team serving Sugar Land and Fort Bend County.<br /><br /><strong className="text-[#111111]">&mdash; Chris Petkau, Founder &amp; Owner</strong>
               </p>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
@@ -228,8 +228,8 @@ export default function OurStoryPage() {
         <div className="max-w-3xl mx-auto px-4">
           <h2 className="text-3xl sm:text-4xl font-bold text-[#111111] mb-6">The Smile Is Why We Do This</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Our favorite project this year was Amy&apos;s kitchen in Cinco Ranch. It was more than fifteen
-            years old and showing every one of them. When we finished, she told us:
+            My favorite project this year was Amy&apos;s kitchen in Cinco Ranch. It was more than fifteen
+            years old and showing every one of them. When we finished, she told me:
           </p>
           <blockquote className="border-l-4 border-[#3A6A96] pl-5 my-6 text-xl text-[#111111] italic">
             &ldquo;I had no idea something as small as paint could be so big. Now I just walk into my kitchen
@@ -241,13 +241,13 @@ export default function OurStoryPage() {
           </p>
           <h3 className="text-2xl font-bold text-[#111111] mb-4">How Paint It Forward Started</h3>
           <p className="text-gray-600 leading-relaxed mb-4">
-            Sarah saw on Facebook that Joanne, an elderly woman nearby, needed food and couldn&apos;t leave
-            her house, so Sarah started baking her fresh bread. When Chris dropped it off, he knew Joanne was
+            My wife saw on Facebook that Joanne, an elderly woman nearby, needed food and couldn&apos;t leave
+            her house, so Sarah started baking her fresh bread. When I dropped it off, I knew Joanne was
             the right person for our first Paint It Forward project. We repaired her failing fascia and
             damaged gate and repainted her whole exterior.
           </p>
           <p className="text-gray-600 leading-relaxed">
-            Our next project came through Keith Scruggs of the Bona Foundation, who introduced us to Gayle.
+            Our next project came through Keith Scruggs of the Bona Foundation, who introduced me to Gayle.
             She also lives alone, with no one to help her. See both homes on our{" "}
             <Link href="/paint-it-forward" className="text-[#3A6A96] font-medium hover:underline">Paint It Forward</Link> page.
           </p>
