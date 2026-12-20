@@ -63,46 +63,63 @@ export const CITIES: City[] = [
     ogImage: "/images/exterior-painting-happy-customer-sugar-land-tx.jpg",
     aggregateRating: { value: RATING_VALUE, count: REVIEW_COUNT },
     exterior: {
-      title: "Exterior Painting in Sugar Land TX | Proud Paintbrush",
+      title: "Exterior Painting in Sugar Land, TX | Proud Paintbrush",
       description:
-        "Exterior painting in Sugar Land, TX for Riverstone, Telfair & First Colony. HOA-compliant colors, Texas-grade prep. Free estimate: (832) 605-0493.",
+        "Exterior painting in Sugar Land, TX. Stucco repair and repaints in Riverstone, Telfair and First Colony with Sherwin-Williams Duration. Free written estimate.",
       h1: "Exterior Painting in Sugar Land, Texas",
       introParagraphs: [
-        "Sugar Land homes work hard. Between August humidity that sits above 80 percent for weeks, sudden hard freezes like the one that hit Riverstone and Telfair in February 2021, and clay soil that shifts every dry summer, the paint on a Sugar Land exterior is under constant pressure. The Proud Paintbrush is based right here in 77498, and exterior painting is the work we do most. We know what fails first on a Sugar Land home and how to keep it from failing again.",
-        "We paint everything from the 1980s wood-trim two-stories in First Colony to the newer stucco-and-stone elevations in Riverstone and Telfair. Every project starts with a walk-through of your specific elevation, an honest assessment of what needs repair before paint touches the surface, and a written estimate that lays out the color, the product, the prep, and the timeline.",
+        "The Proud Paintbrush is based in Sugar Land, in 77498, and repainting Sugar Land exteriors is a big part of what we do. On one Riverstone street we repaired Eva's faded stucco and repainted it in her original colors, custom-matched. Her neighbor Amy saw the result and hired us about a month later for a completely new look. Each house took about 5 days.",
+        "Sugar Land is also where our Paint It Forward program painted its first exterior. In 2025 we donated a full restoration to Joanne, whose fascia boards were falling off and whose wooden gate was damaged. We rebuilt both, washed the house back to a sound surface, and repainted it with paint donated by Sherwin-Williams.",
+        "Every estimate starts with a walk around your house. We note what needs repair before any paint goes on, then put the colors, product, prep and timeline in writing.",
       ],
       climateSection: {
-        heading: "Why Sugar Land Exteriors Need Specific Prep",
-        body: "Sugar Land sits on the same Brazos River clay belt that runs through most of Fort Bend County. That soil expands when wet and contracts when dry, and over a few seasons it pulls at fascia boards, opens hairline gaps in stucco corners, and stresses caulk lines around window trim. Add summer UV that breaks down lower-grade exterior coatings in five to seven years, and you have the two main reasons Sugar Land exteriors need a real prep phase — not a quick wash and spray. On every Sugar Land project we pressure wash to remove pollen and mildew, scrape and sand failing coating, replace rotted trim before priming, re-caulk every dynamic joint, and prime bare wood, stucco patches, and chalky surfaces individually. Skipping any of those steps is why repaints in this market often start failing within three years.",
+        heading: "What Sugar Land Sun, Rain and Clay Do to Paint",
+        body: "Sugar Land sits on Brazos River clay that swells when wet and shrinks when dry. Over a few seasons that movement opens hairline cracks at stucco corners, pulls at fascia boards and splits the caulk around windows. Summer sun does the rest. Eva's colors had washed out after years of Texas sun, and her stucco needed repair before it could be painted. Joanne's home showed the other common failure: wood fascia that had deteriorated and was falling off. Our prep follows what we find. We pressure wash, scrape and sand loose paint, replace rotted wood, repair stucco, re-caulk the joints that move, and spot-prime every repair and bare spot. Then two coats go on. On stucco we use a satin sheen, which gives more protection against Houston weather.",
       },
       neighborhoodsSection: {
-        heading: "Sugar Land Neighborhoods We Paint Most",
-        intro: "We paint exteriors across every Sugar Land subdivision, but a handful come up week after week. Each one has its own paint history, its own HOA color rules, and its own common failure points.",
+        heading: "Sugar Land Neighborhoods Where We've Painted",
+        intro: "Riverstone has given us some of our favorite exteriors, including Eva's and Amy's homes and a repaint for Dr. Tepper, who found us through a neighbor. In Sweetwater we painted for Eleanor, who was referred by Sherwin-Williams, and for Jeff, whose stucco exterior came with interior drywall work. Herman and Lesty and the Gomez family hired us for their Sugar Land exteriors after finding us on Google.",
       },
       homeStylesSection: {
-        heading: "Sugar Land Home Styles and HOA Color Compliance",
-        body: "Most Sugar Land neighborhoods have an active HOA that maintains an approved color palette. Riverstone, Telfair, and Greatwood in particular require color submissions before exterior repaints, and we can walk you through that process. The most common Sugar Land elevations we paint are two-story brick-and-Hardie hybrids built between 1998 and 2012, full-stucco Mediterranean elevations more common in Telfair and Riverstone, and the older 1980s wood-trim traditionals in First Colony and Sugar Creek. Each one calls for a different prep strategy and a different product line — Hardie siding accepts coatings differently than stucco, and stucco corner cracks need to be addressed before any coating gets applied.",
+        heading: "Sugar Land Home Styles and HOA Color Approval",
+        body: "Sugar Land homes were built in a few waves, and each one needs different prep. First Colony and Sugar Creek have 1980s traditionals with wood trim and fascia that often need carpentry first. Two-story brick-and-Hardie homes went up across the city from the late 1990s through about 2012. Telfair and Riverstone add full-stucco Mediterranean elevations, where corner and window cracks get repaired before paint. Most subdivisions here have an HOA, and most HOAs want a written request before an exterior repaint: the paint brand, color names, color codes and where each color goes. Approval can take a few days or several weeks, so we help you put the request together early and plan the start date around it.",
       },
       whyLocalSection: {
-        heading: "Why Sugar Land Homeowners Choose The Proud Paintbrush",
-        body: "We live and work in Sugar Land. That matters because we have already painted houses on the streets near yours, we know the color palettes your HOA accepts, and we can usually show you a finished home within ten minutes of your address. We are insured, and locally owned — not a franchise running off a national playbook. Every estimate is delivered by the person who will be running your job, and every project carries our written warranty.",
+        heading: "Why Sugar Land Homeowners Hire The Proud Paintbrush",
+        body: "Much of our Sugar Land work comes from neighbors who saw a finished house up close, the way Amy saw Eva's. Chris Petkau, the owner, walks your home for the estimate. Our lead painters are Leo, who has been with us four years, and Chris, who has been with us two. The whole crew trains every week, including Painting Contractors Association (PCA) training modules. One rule we never break: we don't rush, even when we're behind schedule. We are Fully Insured · $1M Liability, and our work is backed by our 2 & 5-Year Written Warranty.",
       },
       faqs: [
         {
-          q: "Do you handle Sugar Land HOA color approval submissions?",
-          a: "Yes. We are familiar with the approval processes for Riverstone, Telfair, Greatwood, First Colony, and New Territory and can prepare the documentation most boards request, including color codes, product specs, and sample photos.",
+          q: "How much does exterior painting cost in Sugar Land?",
+          a: "Most Sugar Land exteriors run $2,500 to $16,000+, and a typical 2,000 sq ft home runs $5,000 to $8,000. Larger stucco homes cost more. Riverstone homes commonly run about 3,000 to 4,200 sq ft, and stucco repaints like Eva's and Amy's typically run $10,000 to $15,000. Size, stories, surface type and repair work set your final number.",
         },
         {
-          q: "How long does an exterior paint job last in Sugar Land?",
-          a: "With proper prep and a quality coating system, most Sugar Land exteriors hold up well for seven to ten years on Hardie siding and brick, and five to eight years on stucco depending on sun exposure. South- and west-facing elevations always weather faster.",
+          q: "How long does it take to paint a stucco house in Sugar Land?",
+          a: "Eva's and Amy's Riverstone homes each took about 5 days, including stucco prep. Rain can add days, because exterior paint needs dry conditions to go on and cure.",
         },
         {
-          q: "What is the best time of year to paint a Sugar Land exterior?",
-          a: "October through early May is ideal — lower humidity and stable temperatures help coatings cure properly. We work year-round, but we plan summer projects around the heat of the day and time application carefully to avoid coating failure.",
+          q: "Can you match the colors already on my house?",
+          a: "Yes. Eva liked her colors, so we took custom color matches of her existing paint. After the repaint her house looked the way she remembered it, only fresh and even again.",
         },
         {
-          q: "Do you paint stucco homes in Riverstone and Telfair?",
-          a: "Yes. Stucco is one of our most common Sugar Land surfaces. We address hairline cracks, corner separations, and any efflorescence before applying an elastomeric or premium acrylic coating matched to the elevation.",
+          q: "What paint do you use on Sugar Land stucco?",
+          a: "On Eva's and Amy's homes we used Sherwin-Williams Duration Exterior: satin on the stucco and semi-gloss on the doors. Amy chose Snowbound (SW 7004) for the body and Peppercorn (SW 7674) for the accents, trim and garage door. Sherwin-Williams is our paint partner.",
+        },
+        {
+          q: "Do I need HOA approval to repaint my house in Sugar Land?",
+          a: "Usually, yes. Most Sugar Land HOAs require written approval before an exterior repaint, and some require it even if you keep the same colors. The request lists the brand, color names, color codes and where each color goes. We help you gather those details and schedule the work after approval.",
+        },
+        {
+          q: "What if my fascia or trim is rotten?",
+          a: "We replace it before we paint. On Joanne's home the fascia was falling off and the gate was damaged. We repaired both, washed the house, spot-primed the repairs and bare wood, re-caulked the joints and then repainted. Paint over rotten wood won't last.",
+        },
+        {
+          q: "What is Paint It Forward?",
+          a: "Paint It Forward is our community program. We donate painting to people who need help with their homes. Joanne's Sugar Land home was our first Paint It Forward exterior, in 2025. You can nominate someone on our Paint It Forward page.",
+        },
+        {
+          q: "Can I add my front door or fence to the job?",
+          a: "Yes. Front door refinishing and fence staining are add-ons to an exterior repaint, done for a fraction of the standalone cost. Ask for them at your estimate.",
         },
       ],
       featuredVideo: {
@@ -121,19 +138,15 @@ export const CITIES: City[] = [
         { src: "/images/migrated/tan-stucco-exterior-repaint-sugar-land-tx.webp", alt: "Large tan stucco home exterior repainted in Sugar Land, TX by The Proud Paintbrush" },
         { src: "/images/migrated/brick-ranch-home-exterior-sugar-land-tx.webp", alt: "Brick ranch home exterior with fresh trim paint in Sugar Land, TX by The Proud Paintbrush" },
       ],
-      beforeAfterPhotos: [
-        {
-          before: { src: "/images/TODO_SUGAR_LAND_BEFORE_1.jpg", alt: "Sugar Land TX home exterior before repainting" },
-          after: { src: "/images/exterior-sugar-land.jpg", alt: "Sugar Land TX home exterior after repainting by The Proud Paintbrush" },
-        },
-      ],
+      // No genuine before/after pair from a sugar-land exterior job exists yet; empty hides the section.
+      beforeAfterPhotos: [],
       closingCta:
-        "If you live in Sugar Land and your exterior is fading, peeling, or just due for a refresh, we can have a free written estimate to you within a few days. Call (832) 605-0493 or book a walkthrough online.",
+        "If your Sugar Land exterior is fading, chalking or peeling, call (832) 605-0493 or book a free walkthrough online. We'll look at every side of the house with you and put the repairs, colors, product and timeline in writing.",
     },
     interior: {
-      title: "Interior Painting in Sugar Land TX | Proud Paintbrush",
+      title: "Interior Painting in Sugar Land, TX | Proud Paintbrush",
       description:
-        `Expert interior painting in Sugar Land, TX. Serving Greatwood, Riverstone, First Colony & more. Locally owned, ${RATING_VALUE}★ rated. Get your free estimate today!`,
+        "Interior painting in Sugar Land, TX: move-in repaints, drywall and texture matching, and whole-home repaints in New Territory, Riverstone and Sweetwater.",
       h1: "Interior Painting in Sugar Land, TX",
       hero: {
         src: "/images/interior-painting-happy-customer-sugar-land-tx.jpg",
@@ -141,41 +154,54 @@ export const CITIES: City[] = [
       },
       ogImage: "/images/interior-painting-project-happy-customer-sugar-land-tx.jpg",
       introParagraphs: [
-        "We've painted interiors throughout Greatwood, New Territory, Sweetwater, Riverstone, Avalon at Riverstone, Sugar Creek, and First Colony. Sugar Land homes deal with high humidity and aggressive AC cycling that causes paint to bubble, peel, and show moisture stains faster than in drier climates. We use the right primers and paints for the Gulf Coast environment so your interior finish holds up — not just looks good on day one.",
-        "Inside a Sugar Land home the work is less about weather and more about how the house actually lives. Tall foyers in Riverstone and Telfair, long sightlines between great rooms and kitchens, and the bright Gulf Coast light coming through two stories of windows all show every roller mark and missed cut line. We prep, prime, and cut by hand so the finish reads clean from across the room and up close.",
+        "We paint interiors all over Sugar Land, from Riverstone and Telfair to New Territory, Greatwood, Sweetwater and First Colony, and we run the company from 77498. Most calls fall into three groups: new owners who want the house painted before the movers arrive, families repainting a home they've lived in for years, and remodels that need new drywall before paint.",
+        "Janet's New Territory bathroom is a good example of the third kind. After her remodel contractor, Scotty at ERE Construction, gutted the room, we hung new sheetrock, taped and floated every seam, and matched the orange peel texture used through the rest of her house. Then we painted. Our part took 4 days, and the full case study is linked below.",
+        "If you've just closed on a Sugar Land home, the week between closing and move-in is the best time to paint. An empty house is faster, cleaner and cheaper to paint, and most move-in repaints take two to five working days. Our blog post Painting Before You Move In walks through the timeline.",
       ],
       climateSection: {
-        heading: "How Sugar Land's Climate Shows Up Indoors",
-        body: "Sugar Land's humidity does not stop at the front door. When outdoor air sits above 80 percent for weeks and the AC runs hard to fight it, the temperature swing between a cold supply vent and a warm exterior wall drives condensation inside closets, behind furniture on north walls, and across bathroom and laundry ceilings. On low-grade or poorly prepped surfaces that moisture lifts paint, blisters the sheen, and leaves the gray bloom of surface mildew. We handle it the way the problem actually works: a mildew-killing wash on any area that has bloomed, a moisture-resistant primer in bathrooms, laundry rooms, and the closets that back to exterior walls, and a scrubbable acrylic in a sheen matched to the room. Kitchens and baths get a satin or semi-gloss that wipes down; living areas get a matte or eggshell that hides the drywall texture common in 77479 and 77498 builds.",
+        heading: "How Sugar Land Humidity Shows Up Indoors",
+        body: "Sugar Land's humidity follows you inside. When the AC runs hard against muggy outdoor air, bathrooms, laundry rooms and closets on exterior walls collect moisture. On poorly prepped walls that moisture lifts paint and leaves mildew spots. We wash and treat any mildew, prime wet rooms with a moisture-resistant primer, and finish kitchens and baths in a satin or semi-gloss that wipes clean. Living areas get a matte or eggshell that hides wall texture. Before any of that, we fill nail holes, fix old patch jobs and caulk trim gaps, which are easiest to see and fix in an empty room.",
       },
       neighborhoodsSection: {
         heading: "Sugar Land Neighborhoods We Paint Inside",
-        intro: "We have rolled, cut, and cabinet-painted our way through Greatwood, New Territory, Sweetwater, Riverstone, Avalon at Riverstone, Sugar Creek, and First Colony. Each one has its own builder, its own wall texture, and its own interior quirks — and we adjust the prep accordingly.",
+        intro: "In New Territory we've done Janet's bathroom drywall and a whole-house repaint for Mr. and Mrs. Williams. In Riverstone, Mark and Karmyn hired us for interior painting. In Sweetwater, Sue Ellen came back to us for a full interior and had us correct problems a previous contractor left behind. Each neighborhood has its own builders and wall textures, and we match our prep to them.",
       },
       homeStylesSection: {
         heading: "Sugar Land Interior Surfaces and Finishes",
-        body: "First Colony and Sugar Creek homes from the 1980s and early 1990s tend to have heavier wall and ceiling texture, original stained trim, and the occasional popcorn ceiling that owners want gone or repainted. Newer Riverstone and Telfair interiors lean toward two-story family rooms, painted built-ins, and large open kitchens where the wall color carries across several connected spaces — which makes color continuity and clean transitions matter more than in a closed floor plan. We handle walls, ceilings, trim, doors, closets, garages, and cabinets, and we match the product to the surface: a bonding primer and cabinet-grade enamel on kitchen cabinets, a stain-blocking primer over old oak trim before it goes white, and a flat ceiling paint that hides the lap lines two-story rooms love to reveal. Garages are their own conversation in Sugar Land — many homeowners in Telfair and Riverstone want the drywall and trim finished to the same standard as the interior, and we coat them with a scuffable, easy-clean product built for that warmer, less-conditioned space.",
+        body: "Older First Colony and Sugar Creek homes tend to have heavier wall and ceiling texture and original stained trim. Newer Riverstone and Telfair homes have two-story family rooms and open kitchens where one wall color runs through several connected spaces, so clean transitions matter. We paint walls, ceilings, trim, doors and closets, and we repair drywall. When a repair or remodel puts new drywall next to old, we match the texture, the way we matched orange peel in Janet's bathroom, so the new section doesn't look like a patch. Old oak trim gets a stain-blocking primer before it goes white, and tall ceilings get a flat paint that hides lap marks.",
       },
       whyLocalSection: {
         heading: "Why Sugar Land Homeowners Choose The Proud Paintbrush",
-        body: "We are based in 77498 and interior repaints are a large share of what we do here. That means the crew taping off your baseboards has already painted homes on streets near yours, knows how the light moves through a Riverstone two-story by mid-afternoon, and can show you a finished interior nearby before you commit to a color. We are insured, and locally owned — not a franchise running a national script. The person who walks your home for the estimate is the same person running the job, every room is protected with drop cloths and plastic, and we clean up at the end of each day so you can live in the house while we work. We also keep the project on a clear schedule: most single rooms wrap in a day, a kitchen-cabinet refinish runs two to three days with proper dry time between coats, and a whole-home repaint in a Greatwood or New Territory two-story typically takes four to five working days. You get a written scope before we start, a daily walk-through if you want one, and a final inspection where we touch up anything you point out before we call the job done.",
+        body: "Our Sugar Land interior clients talk about the crew as much as the color. Mark in Riverstone said, \"Leo in particular was quick, neat, and cleaned up the mess. Couldn't ask for more.\" Sue Ellen in Sweetwater said, \"Chris and Leo were beyond my wildest best expectations.\" Leo has been a lead painter with us for four years. We protect floors and furniture, clean up every day, and walk the finished rooms with you before we call the job done. Not living in the house yet? Leave a key or lockbox code and we'll send daily photo updates. Every Sugar Land interior is backed by our 2 & 5-Year Written Warranty, and we're Fully Insured · $1M Liability.",
       },
       faqs: [
         {
-          q: "What interior surfaces do you paint in Sugar Land?",
-          a: "We paint walls, ceilings, trim, doors, closets, garages, and cabinets throughout Sugar Land. We can handle a single room or a whole-home repaint.",
+          q: "How much does interior painting cost in Sugar Land?",
+          a: "A single room usually runs $500 to $1,500, several rooms $1,500 to $5,000, and a full interior $3,000 to $20,000+. Ceiling height, wall repairs, trim and doors, and the number of colors move the price. The free in-home estimate turns that range into a fixed, written number.",
         },
         {
-          q: "How does Sugar Land's humidity affect interior paint?",
-          a: "High humidity and AC condensation can cause paint failure on poorly prepped or low-quality surfaces. We use moisture-resistant primers in bathrooms, laundry rooms, and other high-humidity spaces.",
+          q: "How long does it take to paint a house before we move in?",
+          a: "In an empty home, two or three rooms take one to two days and a full main floor takes two to three. A whole interior with ceilings, trim and doors takes four to six days for a typical 2,500 to 3,500 sq ft home. Kitchen cabinets take about five days on their own, so start them first.",
         },
         {
-          q: "Do you help with interior color selection in Sugar Land?",
-          a: "Yes. We offer color consultation as part of our process and can help you select a palette that works with your home's lighting, finishes, and style.",
+          q: "When should I book painters if I'm closing on a Sugar Land home?",
+          a: "Call two to three weeks before closing. If you can't get inside yet, send the listing photos or a video and we can often give you a preliminary number, then confirm it at a walkthrough once you have access. Schedule the movers at least one day after our final walkthrough so the paint can cure.",
         },
         {
-          q: "How long does an interior paint job take in Sugar Land?",
-          a: "A single room typically takes one day. A whole-home repaint runs 4–7 days depending on size, prep needed, and number of colors.",
+          q: "Can you repair drywall and match my wall texture?",
+          a: "Yes. In Janet's New Territory bathroom we installed new sheetrock, taped and floated the seams, and matched the orange peel texture used in the rest of her house. Drywall and painting on a bathroom like hers typically runs $4,500 to $6,500, and our part took 4 days.",
+        },
+        {
+          q: "Do you work with remodeling contractors?",
+          a: "Yes. On Janet's bathroom, Scotty at ERE Construction ran the remodel and we handled all of the sheetrock and painting.",
+        },
+        {
+          q: "Do I need to be home while you paint?",
+          a: "No. Many clients leave a key or lockbox code and get daily photo updates. We set a final walkthrough with you before the job is done.",
+        },
+        {
+          q: "How do you paint bathrooms and laundry rooms in Sugar Land's humidity?",
+          a: "We treat any mildew first, prime with a moisture-resistant primer, and finish in a satin or semi-gloss that stands up to wiping down.",
         },
       ],
       featuredVideo: {
@@ -193,14 +219,10 @@ export const CITIES: City[] = [
         { src: "/images/migrated/white-kitchen-marble-island-repaint-sugar-land-tx.webp", alt: "Bright kitchen with white cabinets and marble island painted in Sugar Land, TX by The Proud Paintbrush" },
         { src: "/images/migrated/white-brick-fireplace-repaint-sugar-land-tx.webp", alt: "Whitewashed brick fireplace painted in a Sugar Land, TX home by The Proud Paintbrush" },
       ],
-      beforeAfterPhotos: [
-        {
-          before: { src: "/images/TODO_SUGAR_LAND_INTERIOR_BEFORE_1.jpg", alt: "Sugar Land TX interior before repainting" },
-          after: { src: "/images/interior-painting-project-happy-customer-sugar-land-tx.jpg", alt: "Sugar Land TX interior after repainting by The Proud Paintbrush" },
-        },
-      ],
+      // No genuine before/after pair from a sugar-land interior job exists yet; empty hides the section.
+      beforeAfterPhotos: [],
       closingCta:
-        "Ready to refresh your Sugar Land home's interior? Get your free estimate today.",
+        "Closing on a Sugar Land home, finishing a remodel, or just ready for new color? Call (832) 605-0493 or book a free in-home estimate, and we'll build the schedule around your dates.",
     },
   },
 
@@ -221,46 +243,63 @@ export const CITIES: City[] = [
     ogImage: "/images/customer-missouri-city.webp",
     aggregateRating: { value: RATING_VALUE, count: REVIEW_COUNT },
     exterior: {
-      title: "Exterior Painting in Missouri City TX | Proud Paintbrush",
+      title: "Exterior Painting in Missouri City, TX | Proud Paintbrush",
       description:
-        "Exterior painting in Missouri City, TX serving Sienna, Quail Valley & Lake Olympia. Stucco repair, HOA-ready prep. Call (832) 605-0493.",
+        "Exterior painting in Missouri City, TX: stucco crack repair and full repaints in Sienna, Quail Valley and Lake Olympia. HOA help and free written estimates.",
       h1: "Exterior Painting in Missouri City, Texas",
       introParagraphs: [
-        "Missouri City exteriors face a very specific set of conditions: heavy clay soil shifting under foundations, full-sun Texas summers that bleach south-facing elevations, and stucco-heavy home designs throughout Sienna that need a different approach than the brick-and-Hardie homes in older Quail Valley. The Proud Paintbrush services all of 77459 and 77489, and exterior painting is the work we are best known for in Missouri City.",
-        "On a typical Missouri City project we are looking at twelve- to twenty-year-old homes that have either never been repainted or had a cheap repaint that failed inside three years. The fix is not more paint — it is the right prep, the right product on each surface, and a crew that understands stucco corner cracks, fascia rot, and what humid Gulf Coast air does to coatings.",
+        "Jason's Missouri City home had a problem we see a lot here. His stucco had faded unevenly: the sunny front and garage walls had gone a chalky tan, while the shaded side and back had drifted to a cooler greige. Touch-ups wouldn't fix it. We repainted every elevation in one unified charcoal, and when we walked the house together afterward, he said he couldn't find anything wrong with the work.",
+        "Jason got more than one bid. We weren't the cheapest, and we weren't the most expensive. He chose us because, after we talked through the prep and how we'd handle his stucco, he felt sure we'd do the best job. His full story is on our blog: Case Study: Faded Stucco Repaint in Missouri City, TX.",
+        "We paint across 77459 and 77489, including Sienna, Quail Valley, Lake Olympia and Vicksburg.",
       ],
       climateSection: {
-        heading: "What Makes Painting in Missouri City Different",
-        body: "Missouri City sits in the same Brazos clay belt as Sugar Land, but Sienna and Lake Olympia have a higher concentration of full-stucco homes than most surrounding cities. Stucco moves with temperature swings and develops hairline cracks at corners, around windows, and where the substrate transitions to brick or stone. Painting over those cracks without addressing them traps moisture and accelerates failure. We use elastomeric or premium acrylic coatings on Missouri City stucco depending on the substrate condition, and on brick and Hardie elevations we use traditional 100 percent acrylic exteriors rated for the Gulf Coast humidity. Every project also gets a fresh perimeter caulk pass — most three-year coating failures in this market trace back to caulk lines that were skipped during the original paint.",
+        heading: "Why Missouri City Stucco Fades Unevenly",
+        body: "Gulf Coast sun and humidity don't treat every wall the same. South- and west-facing walls bake most of the day and bleach toward tan. North walls, shaded gables and anything behind a fence or mature trees stay damp longer and drift toward a muddy greige. On a single-color stucco house, that shows up as patchwork. Stucco also moves with temperature swings and opens hairline cracks at corners and around windows, and paint over those cracks traps moisture. Our stucco prep is pressure washing, caulking, patching and sealing cracks, and priming the repairs and bare areas. Then two full coats of finish paint go on.",
       },
       neighborhoodsSection: {
-        heading: "Missouri City Neighborhoods We Paint Most",
-        intro: "Sienna alone covers thousands of homes built in waves from the late 1990s through today, and each phase has its own elevation styles and HOA color rules. Quail Valley and Lake Olympia bring an older, more varied housing stock. We have painted in every major subdivision in 77459.",
+        heading: "Missouri City Neighborhoods We Paint",
+        intro: "Several of our Missouri City exteriors are in Sienna. Mrs. McMillan found us through BNI, Rebecca and Brandon were referred by a neighbor, and Michael found us on Google. In Olympic Village, Morris hired us for exterior painting plus carpentry. Quail Valley and Lake Olympia bring older homes with more brick and HardiePlank.",
       },
       homeStylesSection: {
-        heading: "Missouri City Home Styles and What They Need",
-        body: "Sienna homes lean stucco-and-stone with brick accents — the most common repaint failure we see is stucco hairline cracks that were not addressed before the previous coating. Quail Valley has a mix of older traditional brick homes with painted wood trim and full-trim two-stories from the late 1980s. Lake Olympia includes more contemporary elevations with mixed siding and stucco. Each one calls for different surface prep and a different product. We walk every elevation and write the prep into the estimate so you know exactly what is happening before we start.",
+        heading: "Missouri City Home Styles and HOA Rules",
+        body: "Sienna homes lean stucco-and-stone with brick accents, and full-stucco construction is common across Missouri City. Older Quail Valley and Lake Olympia homes lean toward brick and HardiePlank fiber-cement. Each surface takes a different product and different labor: stucco takes more paint and needs sealing, brick wants a breathable coating, and fiber-cement has long board edges to cut in by hand. Sienna and Quail Valley boards require a color submission before an exterior repaint, so build the approval window into your plan. We'll help you prepare it.",
       },
       whyLocalSection: {
-        heading: "Why Missouri City Homeowners Choose The Proud Paintbrush",
-        body: "We are a local Sugar Land–Missouri City business, not a national franchise. The person who quotes your job is the person running your job, and we have already painted homes on most of the streets you would consider neighbors. We are insured, and every Missouri City project carries our written warranty.",
+        heading: "Why Missouri City Homeowners Hire Us for Their Exteriors",
+        body: "Our Missouri City customers keep telling us we did what we said we would. Morris put it this way: \"Everything happened just as promised.\" Mrs. McMillan said the house was looking really good and told us, \"We will absolutely get your name and number out.\" We finish every exterior with a walkthrough, elevation by elevation, the way we did with Jason, because that's where a missed cut line or a thin coat gets caught. We're based next door in Sugar Land, Fully Insured · $1M Liability, and Missouri City exteriors are covered by our 2 & 5-Year Written Warranty.",
       },
       faqs: [
         {
-          q: "Do you handle Sienna and Quail Valley HOA color approvals?",
-          a: "Yes. We have submitted color packages to the Sienna Residential Association and Quail Valley HOA dozens of times and know what each board typically requires.",
+          q: "How much does exterior painting cost in Missouri City?",
+          a: "Most Missouri City exteriors run $2,500 to $16,000+, and a typical 2,000 sq ft home runs $5,000 to $8,000. Stucco and siding run about $2.00 to $2.50 per sq ft, and garage doors $250 to $600 each. Two-story Sienna homes and heavy stucco repair push toward the high end.",
         },
         {
-          q: "Can you repair stucco hairline cracks before painting?",
-          a: "Yes. Stucco prep is a standard part of every Missouri City exterior project. We rake out hairline cracks where needed, patch with an appropriate material, and prime before topcoats go down.",
+          q: "How long does a stucco repaint take in Missouri City?",
+          a: "It depends on the size of the house and the number of elevations. A full stucco job includes pressure washing, caulking, crack repair, priming the repairs and two finish coats. For comparison, two stucco homes we painted in Riverstone, Sugar Land, took about 5 days each. You'll get a timeline for your house at the estimate.",
         },
         {
-          q: "What product do you use on Sienna stucco homes?",
-          a: "It depends on the condition of the existing coating and substrate. For homes with active hairline cracking or prior coating failure, we recommend an elastomeric system. For sound stucco, a premium acrylic exterior performs well and stays more breathable.",
+          q: "Can you fix stucco that has faded into different colors?",
+          a: "Yes. The fix is a full repaint in one color, not touch-ups on the worst spots. Jason's home had gone tan on the sunny side and greige in the shade, and every elevation is now one unified charcoal.",
         },
         {
-          q: "How quickly can you start a Missouri City exterior project?",
-          a: "Lead time varies by season. In October through April, we are usually two to four weeks out. In peak summer, we are typically four to six weeks out. We will give you a real start window in writing.",
+          q: "Do you repair stucco cracks before painting?",
+          a: "Yes. We patch and seal hairline cracks as part of prep, not as a surprise upcharge. Painting over an open crack traps moisture underneath.",
+        },
+        {
+          q: "Do I need HOA approval in Sienna or Quail Valley?",
+          a: "Yes. Both require a color submission before an exterior repaint. The request usually lists the paint brand, color names, color codes and where each color goes. Approval can take days or weeks, so submit early. We'll help you put it together.",
+        },
+        {
+          q: "What paint do you recommend for Missouri City stucco?",
+          a: "We paint with Sherwin-Williams. On the two Riverstone stucco homes in our case studies we used Sherwin-Williams Duration Exterior in a satin sheen for extra protection against Houston weather. We'll recommend a product for your walls at the estimate.",
+        },
+        {
+          q: "Can you repair wood trim and carpentry too?",
+          a: "Yes. Morris in Olympic Village hired us for exterior painting and carpentry together. Rotted trim and fascia are repaired before any paint goes on.",
+        },
+        {
+          q: "Can I add front door refinishing or fence staining?",
+          a: "Yes, as add-ons to your exterior repaint, for a fraction of the standalone cost.",
         },
       ],
       featuredVideo: {
@@ -278,14 +317,10 @@ export const CITIES: City[] = [
         { src: "/images/migrated/stucco-stone-home-exterior-missouri-city-tx.webp", alt: "Stucco and stone home exterior repainted in Missouri City, TX by The Proud Paintbrush" },
         { src: "/images/migrated/white-black-stucco-exterior-repaint-missouri-city-tx.webp", alt: "White and black stucco two-story home exterior in Missouri City, TX by The Proud Paintbrush" },
       ],
-      beforeAfterPhotos: [
-        {
-          before: { src: "/images/TODO_MISSOURI_CITY_BEFORE_1.jpg", alt: "Missouri City TX home before exterior repainting" },
-          after: { src: "/images/customer-missouri-city.webp", alt: "Missouri City TX home after exterior repainting by The Proud Paintbrush" },
-        },
-      ],
+      // No genuine before/after pair from a missouri-city exterior job exists yet; empty hides the section.
+      beforeAfterPhotos: [],
       closingCta:
-        "If your Missouri City exterior is showing fade, hairline cracks, or peeling, we can put together a real written estimate for you within a few days. Call (832) 605-0493 or book a walkthrough online.",
+        "If your Missouri City stucco has faded into patches or started cracking, call (832) 605-0493 or book a free walkthrough. We'll walk every elevation with you, the same way we walked Jason's, and tell you what it will take.",
     },
     interior: {
       title: "Interior Painting in Missouri City TX | Proud Paintbrush",
@@ -378,46 +413,59 @@ export const CITIES: City[] = [
     ogImage: "/images/happy-customer-exterior-brick-painting-katy-tc.jpg",
     aggregateRating: { value: RATING_VALUE, count: REVIEW_COUNT },
     exterior: {
-      title: "Exterior Painting in Katy TX | The Proud Paintbrush",
+      title: "Exterior Painting in Katy, TX | The Proud Paintbrush",
       description:
-        "Exterior painting in Katy, TX serving Cinco Ranch, Falcon Point & Cane Island. Hardie siding and brick specialists. HOA-ready. Free estimate: (832) 605-0493.",
+        "Exterior painting in Katy, TX: painted brick, Hardie siding and stucco in Cinco Ranch, Cane Island and Lake House Landing. HOA help and free estimates.",
       h1: "Exterior Painting in Katy, Texas",
       introParagraphs: [
-        "Katy is one of the largest residential markets in the Houston metro, and the housing stock here has a few defining characteristics: Hardie siding is everywhere, Cinco Ranch alone is the size of a small city, and most exteriors have lived through both Hurricane Harvey and the 2021 winter storm. The Proud Paintbrush services every Katy ZIP from 77450 through 77493, and we are familiar with what each subdivision needs before we ever pull up to the curb.",
-        "Most Katy exteriors we look at fall into one of two buckets — Hardie-and-brick two-stories built between 2003 and 2015 in Cinco Ranch and Falcon Point, or newer 2018-plus elevations in Cross Creek Ranch and Cane Island that have not had a first repaint yet but already show fade on south-facing walls. Each one needs a different conversation, and we will have it before any paint touches the house.",
+        "Katy homes are mostly brick and Hardie fiber-cement siding, with full-stucco elevations common in Cane Island. We've painted Katy homes since 2020, from Cinco Ranch and Cane Island to Falcon Point, Firethorne, Tamarron and Cross Creek Ranch.",
+        "One of our favorite Katy exteriors is Nick's home in Lake House Landing. Nick has been a client since 2021, and we've painted the inside of his home too. Outside, we painted all of the brick in Sherwin-Williams Antique White, the front accent section in Tricorn Black and the trim in Urbane Bronze. It took 5 days, and the case study is linked below.",
+        "Before we quote a Katy exterior, we walk the whole house with you. Your written scope spells out what needs repair, which product goes on brick, siding and stucco, the colors and the timeline.",
       ],
       climateSection: {
-        heading: "What Makes Painting in Katy Different",
-        body: "Katy sits west of Houston and catches the full afternoon sun, which means south- and west-facing elevations bleach faster here than in most surrounding cities. Combined with the Gulf humidity that pushes mildew into shaded brick and trim, the typical Katy exterior coating cycle runs seven to ten years on Hardie and five to eight on stucco. Hardie siding also requires a specific prep approach — the factory primer fails over time, especially at field cuts and around fasteners, and skipping spot-priming during a repaint is the number-one reason coatings fail early in Cinco Ranch. We hand-inspect every elevation, spot-prime where the factory coating has failed, and apply a 100 percent acrylic exterior rated for Gulf Coast weather.",
+        heading: "What Katy Weather Does to Brick, Hardie and Stucco",
+        body: "Katy gets full afternoon sun, so south- and west-facing walls fade first, and humidity pushes mildew into shaded brick and trim. Each surface needs its own prep and product. Hardie siding has long runs of board edges to cut in, and its factory primer often fails at field cuts and fasteners, so we spot-prime those areas before the topcoats. Brick holds and releases moisture, so it needs a masonry coating. On Nick's house we used Sherwin-Williams Loxon in satin and worked it into the brick face and mortar joints so no bare spots showed through. Stucco needs its cracks and corners repaired first, because paint over an open crack traps moisture.",
       },
       neighborhoodsSection: {
-        heading: "Katy Neighborhoods We Paint Most",
-        intro: "Cinco Ranch dominates by volume, but Katy has dozens of distinct subdivisions. Each one has its own HOA, its own elevation styles, and its own paint history. We have worked across every major Katy community.",
+        heading: "Katy Neighborhoods We Paint",
+        intro: "Katy covers a lot of ground, and most of it is master-planned communities, each with its own HOA and its own mix of brick, Hardie and stucco. Beyond the neighborhoods below, we've painted in Lake House Landing, where homes commonly run about 3,100 to 5,000 sq ft. Avan, another Katy exterior client, found us online and told us, \"Absolutely 110%! I absolutely loved everything.\"",
       },
       homeStylesSection: {
-        heading: "Katy Home Styles and HOA Realities",
-        body: "Cinco Ranch enforces one of the more involved HOA approval processes in the Houston metro, and Falcon Point, Firethorne, and Cross Creek Ranch each have their own boards with their own palettes. Most Katy elevations combine brick on the lower portion with Hardie siding above, and a smaller share of homes — particularly in Cane Island — are full stucco. We carry sample colors and have submitted to most of the major Katy HOAs, so we can walk you through the approval steps without slowing the project down.",
+        heading: "Katy Home Styles and HOA Approval",
+        body: "Most Katy elevations pair brick on the lower walls with Hardie siding above, and a smaller share, particularly in Cane Island, are full stucco. Communities like Cinco Ranch require color approval before you paint, and some HOA guidelines say brick or stone must stay natural, so check yours before you fall in love with a painted-brick look. We help you put the request together with color names, codes and placement, and we plan the start date around the approval. Nick's three-color scheme shows how far a brick home can change when the HOA allows it.",
       },
       whyLocalSection: {
         heading: "Why Katy Homeowners Choose The Proud Paintbrush",
-        body: "We are not a franchise running off a national script. We are a locally owned, Sugar Land–based crew that has been painting Katy homes for years, and the person you talk to on the estimate is the person who runs your job. Every project is insured, and backed by a written warranty.",
+        body: "Nick came back to us for a second project, and that's the relationship we want with every Katy client. Chris Petkau, the owner, does your estimate himself. On Nick's house the crew worked from extension ladders up to the gables to cut a sharp line where the Antique White meets the Tricorn Black, and we bring that same care to every elevation. We don't rush, even when the schedule is tight, and we train our crew every week. Katy exteriors come with our 2 & 5-Year Written Warranty, and we're Fully Insured · $1M Liability.",
       },
       faqs: [
         {
-          q: "Do you submit color approvals to the Cinco Ranch HOA?",
-          a: "Yes. We are familiar with the Cinco Ranch Residential Association approval process and the submission package they typically require, including color codes, exterior elevation photos, and product specifications.",
+          q: "How much does exterior painting cost in Katy?",
+          a: "Katy exteriors typically run $2,500 to $16,000+. A typical 2,000 sq ft home runs $5,000 to $8,000, and large two-story repaints run $10,000 to $16,000+. A painted brick exterior like Nick's in Lake House Landing typically runs $9,000 to $14,000.",
         },
         {
-          q: "How do you prep Hardie siding before repainting?",
-          a: "We pressure wash, inspect for factory coating failure (especially around field cuts and fasteners), spot-prime any bare or chalky areas, address caulking at every joint, and apply a 100 percent acrylic exterior. Spot-priming Hardie is the step most repaints skip.",
+          q: "How long does it take to paint a brick house in Katy?",
+          a: "Nick's home took 5 days for all of the exterior brick and trim. Rain can add a day or two, because masonry coatings need dry weather to go on and cure.",
         },
         {
-          q: "How long will an exterior paint job last in Katy?",
-          a: "On Hardie and brick elevations with proper prep, seven to ten years is realistic. On stucco, five to eight years is more typical. South- and west-facing walls always weather first.",
+          q: "What paint do you use on brick?",
+          a: "A coating made for masonry. On Nick's home we used Sherwin-Williams Loxon in satin. Ordinary siding paint isn't made for the way brick holds and releases moisture, and satin gives more protection against Katy's sun, rain and humidity.",
         },
         {
-          q: "Can you handle full-stucco homes in Cane Island?",
-          a: "Yes. Cane Island stucco needs the same prep as other Katy stucco — hairline crack repair, corner detail, and an elastomeric or premium acrylic system depending on substrate condition.",
+          q: "What colors did Nick choose for his brick?",
+          a: "Sherwin-Williams Antique White (SW 6119) on the main brick, Tricorn Black (SW 6258) on the front accent section, and Urbane Bronze (SW 7048) on the trim. The warm white looks clean without glaring in the sun, and the bronze frames the windows without the harshness of pure black.",
+        },
+        {
+          q: "Do I need Cinco Ranch HOA approval to repaint?",
+          a: "Yes. Cinco Ranch requires color approval before you paint, and most other Katy HOAs do too. Some guidelines also limit painting brick or stone. We help you gather the color names, codes and placement for the request.",
+        },
+        {
+          q: "How do you prep Hardie siding?",
+          a: "We pressure wash, look for spots where the factory primer has failed (usually at field cuts and around fasteners), spot-prime bare and chalky areas, re-caulk open joints, and then apply two coats.",
+        },
+        {
+          q: "Can you paint a full-stucco home in Cane Island?",
+          a: "Yes. We repair hairline cracks and corners first, prime the repairs, and then apply two coats. Stucco takes more paint than siding, and the estimate reflects that.",
         },
       ],
       featuredVideo: {
@@ -436,19 +484,15 @@ export const CITIES: City[] = [
         { src: "/images/migrated/two-story-brick-home-exterior-katy-tx.webp", alt: "Two-story brick home exterior freshly painted in Katy, TX by The Proud Paintbrush" },
         { src: "/images/migrated/stucco-courtyard-tile-patio-katy-tx.webp", alt: "Stucco home with courtyard and tile patio painted in Katy, TX by The Proud Paintbrush" },
       ],
-      beforeAfterPhotos: [
-        {
-          before: { src: "/images/TODO_KATY_BEFORE_1.jpg", alt: "Katy TX home before exterior repainting" },
-          after: { src: "/images/ext-customer-katy.jpg", alt: "Katy TX home after exterior repainting by The Proud Paintbrush" },
-        },
-      ],
+      // No genuine before/after pair from a katy exterior job exists yet; empty hides the section.
+      beforeAfterPhotos: [],
       closingCta:
-        "Whether you are in Cinco Ranch, Cane Island, or any of the newer Katy subdivisions, we can put together a real written estimate within a few days. Call (832) 605-0493 or book a walkthrough online.",
+        "Whether your Katy home is brick, Hardie or stucco, call (832) 605-0493 or book a free estimate online. We'll walk the house with you and help with the HOA request before any paint goes on.",
     },
     interior: {
-      title: "Interior Painting in Katy TX | The Proud Paintbrush",
+      title: "Interior Painting in Katy, TX | The Proud Paintbrush",
       description:
-        "Top-rated interior painting in Katy, TX. Serving Cinco Ranch, Lakecrest, Grand Lakes & surrounding communities. Locally owned. Free estimates.",
+        "Interior painting in Katy, TX. See Amy's 7-day Cinco Ranch repaint: cabinets, walls, ceilings and doors in Sherwin-Williams whites. Free in-home estimate.",
       h1: "Interior Painting in Katy, TX",
       hero: {
         src: "/images/happy-customer-cabinet-painting-katy-tx.jpg",
@@ -456,41 +500,54 @@ export const CITIES: City[] = [
       },
       ogImage: "/images/happy-customer-cabinet-painting-katy-tx.jpg",
       introParagraphs: [
-        "Katy's master-planned communities — Cinco Ranch, Lakecrest, Grand Lakes, Kelliwood, Firethorne, Grayson Lakes, Pine Mill Ranch, and Woodcreek Reserve — are filled with homes that deserve interiors as sharp as their exteriors. Whether you're updating a builder-grade paint job, refreshing after years of family life, or preparing to sell, we deliver clean lines, crisp trim work, and a finish your family will notice every day.",
-        "Most of the Katy interiors we are called into started with the same thing: a fast, thin coat of flat builder paint that looked fine at the walkthrough and started showing scuffs, handprints, and touch-up flashing within a couple of years. A real interior repaint is not just a new color — it is a better product, a proper sheen for each room, and the kind of prep that makes the finish wipe clean instead of smearing. That is the upgrade Katy families notice every single day.",
+        "Amy's Cinco Ranch home is the Katy project we point people to first. The house was more than fifteen years old, the kitchen finish was chipping, and the downstairs felt dated. In seven days we refinished her cabinets and repainted the walls, ceilings and every door downstairs. Afterward she told us, \"I had no idea something as small as paint could be so big.\" Her video is on our homepage.",
+        "A lot of the Katy interiors we're called into started with thin builder-grade paint that scuffs and shows touch-ups within a couple of years. A real repaint means a better product, the right sheen for each room, and prep that lets the walls wipe clean. We do that work across Cinco Ranch, Cane Island, Falcon Point and the rest of Katy.",
+        "Our blog has the full story of Amy's project, Cabinet & Interior Refresh in Cinco Ranch, Katy, including the colors, the schedule and what she told us when the crew packed up.",
       ],
       climateSection: {
-        heading: "How Katy's Climate Affects Interior Paint",
-        body: "West of Houston, Katy catches strong afternoon sun, and the rooms on the south and west sides of the house take a real beating of UV through large windows — colors that are not lightfast can shift or fade on those walls within a few years. Combined with Gulf humidity that pushes moisture into bathrooms and laundry rooms, the two things that protect a Katy interior are a fade-resistant quality paint and moisture-rated coatings where the water lives. We prime high-moisture rooms with a sealing primer, finish them in a scrubbable satin or semi-gloss, and use durable low-sheen acrylics through the living spaces so the south-facing great rooms hold their color as long as the rest of the house. Katy also sees big day-to-night temperature swings in spring and fall, and rooms over the garage or under an attic can run warm enough to flash a coating if it is applied in the heat of the afternoon — so we sequence those rooms for the cooler part of the day to let the paint level out and cure evenly.",
+        heading: "How Katy Sun and Humidity Affect Interior Paint",
+        body: "Katy's strong afternoon sun comes through big south- and west-facing windows, and colors that aren't lightfast can shift on those walls within a few years. Humidity pushes moisture into bathrooms and laundry rooms. We prime wet rooms with a sealing primer, finish them in a scrubbable satin or semi-gloss, and use durable low-sheen paint in the living areas. Rooms over the garage or under the attic can run hot in the afternoon, so we paint them in the cooler part of the day to let the paint level out and cure evenly.",
       },
       neighborhoodsSection: {
         heading: "Katy Neighborhoods We Paint Inside",
-        intro: "Cinco Ranch, Lakecrest, Grand Lakes, Kelliwood, Firethorne, Grayson Lakes, Pine Mill Ranch, and Woodcreek Reserve all keep us busy — and after years of Katy interiors we know which builders used which textures and where the touch-up trouble spots tend to be.",
+        intro: "Cinco Ranch, Cross Creek Ranch and the other master-planned communities around Katy are full of homes built in the same years as Amy's, and many still have their original kitchens and builder paint. In Memorial Parkway we refinished a 20-year-old kitchen in a warm Revere Pewter, a five-day, cabinets-only job that let the homeowner keep the granite she loved.",
       },
       homeStylesSection: {
-        heading: "Katy Interior Surfaces, Cabinets, and Trim",
-        body: "Katy's master-planned homes share a recognizable interior: two-story entries, open kitchens that flow into family rooms, generous trim and door packages, and kitchen cabinets that are usually the first thing owners want refreshed. Cabinet painting is one of our most-requested Katy services, and we treat it as the precision job it is — degrease, sand, bonding primer, and a sprayed cabinet-grade enamel that stands up to daily use. On walls and trim we deliver crisp lines and clean transitions; on ceilings we use a flat product that hides lap marks in the tall Cinco Ranch rooms. Many Katy homes also have an upstairs game room or media room that takes the hardest wear in the house, and those are prime candidates for a more durable scrubbable finish rather than the builder's flat. Where kids' rooms and hallways have years of scuffs, handprints, and the occasional crayon, we spot-prime stains so they do not bleed through, then finish in an eggshell or satin that actually wipes clean.",
+        heading: "Katy Interior Surfaces, Cabinets and Trim",
+        body: "Katy homes tend to have two-story entries, open kitchens that flow into family rooms, lots of trim and doors, and great rooms with 10 to 12 foot ceilings. That's why we often recommend doing the kitchen, walls, ceilings and doors together, the way we did in Amy's home. A new cabinet finish next to tired builder walls and scuffed doors still looks unfinished. Amy's downstairs used three Sherwin-Williams whites, each with a job: Snowbound on the cabinets, Site White on the walls, and Extra White on the trim and doors. We bring samples to the estimate and look at them in your own light before anything is locked in.",
       },
       whyLocalSection: {
         heading: "Why Katy Families Choose The Proud Paintbrush",
-        body: "We work efficiently room by room so families can stay in the house while we paint — we seal off the active work area, protect floors and furniture, and clean up every day rather than leaving a job-site mess overnight. We are insured, and locally owned, not a franchise, and the person who quotes your Katy home is the one running the crew inside it. Whether you are upgrading builder-grade paint, refreshing after years of family life, or prepping to sell, the finish is built to last. We schedule Katy projects around your family's routine, work the busiest shared spaces first or last depending on what disrupts you least, and keep the job contained to one zone at a time so the rest of the house stays livable. Every project is backed by our written warranty, and the final coat does not get signed off until you have walked it with us.",
+        body: "After the finished kitchen, what Amy talked about most was the crew. They showed up on time every day, told her what was happening and when, and noticed details she wouldn't have thought to ask about. More than once they came back to help with something outside the original scope. That's how we want every Katy home treated. We protect the rooms we're working in so the rest of the house stays livable, clean up daily, and walk the finished work with you. Katy interiors carry our 2 & 5-Year Written Warranty, and our crews are Fully Insured · $1M Liability.",
       },
       faqs: [
         {
-          q: "Do you paint interiors in Cinco Ranch?",
-          a: "Yes — Cinco Ranch is one of our primary service areas in Katy for interior painting.",
+          q: "How much does interior painting cost in Katy?",
+          a: "Most Katy rooms run $500 to $1,500 each. Several rooms run $1,500 to $5,000, and a full interior runs $3,000 to $20,000+. Larger Cinco Ranch and Cane Island floor plans, tall ceilings and extra colors push toward the high end.",
         },
         {
-          q: "Can you paint kitchen cabinets in Katy?",
-          a: "Yes. Cabinet painting is one of our most requested services in Katy. We use proper bonding primers and cabinet-specific finishes for a result that holds up to daily use.",
+          q: "How long does a kitchen and downstairs repaint take?",
+          a: "Amy's Cinco Ranch project, which covered her cabinets plus the walls, ceilings and doors downstairs, took seven days. A cabinets-only job is often shorter. Our Memorial Parkway kitchen took five.",
         },
         {
-          q: "Do you paint new construction interiors in Katy?",
-          a: "Yes. New construction often has builder-grade paint that shows wear quickly. We repaint to a higher standard using better products and proper prep.",
+          q: "What paint did you use in Amy's Cinco Ranch home?",
+          a: "Sherwin-Williams Gallery Series throughout. The cabinets are Snowbound, the walls are Site White, and the trim and doors are Extra White.",
         },
         {
-          q: "How disruptive is interior painting for a family in Katy?",
-          a: "We work efficiently room by room to minimize disruption. Most families stay home during the project. We seal off work areas and clean up daily.",
+          q: "Should I paint trim and doors at the same time as cabinets?",
+          a: "We recommend it when the budget allows. Doing cabinets, walls, ceilings and doors together is what made Amy's downstairs look like one finished space instead of a new kitchen next to old walls.",
+        },
+        {
+          q: "Can we stay in the house while you paint?",
+          a: "Yes. We section off and protect the area we're working in each day and plan the order of rooms so the rest of the home stays usable.",
+        },
+        {
+          q: "Is it worth refinishing 15-year-old cabinets?",
+          a: "If the cabinet boxes are sound, which most are at that age, refinishing gives you a new look without the cost and disruption of replacement. Amy's kitchen was more than fifteen years old.",
+        },
+        {
+          q: "Can you repaint the builder-grade paint in a newer Katy home?",
+          a: "Yes. Builder flat paint scuffs and shows touch-ups quickly. We repaint with a better product and a washable sheen chosen for each room.",
         },
       ],
       featuredVideo: {
@@ -508,14 +565,10 @@ export const CITIES: City[] = [
         { src: "/images/migrated/cream-living-room-fireplace-repaint-katy-tx.jpg", alt: "Cream living room with fireplace repainted in a Katy, TX home by The Proud Paintbrush" },
         { src: "/images/migrated/gray-blue-kitchen-cabinet-repaint-katy-tx.webp", alt: "Kitchen with gray-blue painted cabinets in Katy, TX by The Proud Paintbrush" },
       ],
-      beforeAfterPhotos: [
-        {
-          before: { src: "/images/TODO_KATY_INTERIOR_BEFORE_1.jpg", alt: "Katy TX interior before repainting" },
-          after: { src: "/images/happy-customer-cabinet-painting-katy-tx.jpg", alt: "Katy TX interior after repainting by The Proud Paintbrush" },
-        },
-      ],
+      // No genuine before/after pair from a katy interior job exists yet; empty hides the section.
+      beforeAfterPhotos: [],
       closingCta:
-        "Katy families trust The Proud Paintbrush for interior painting that lasts. Get your free estimate today.",
+        "If your Katy kitchen or downstairs feels the way Amy's did, call (832) 605-0493 or request a free in-home estimate. We'll walk it with you and put an itemized scope in writing.",
     },
   },
 

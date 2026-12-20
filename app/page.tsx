@@ -11,7 +11,7 @@ import MechanismSection from "@/components/MechanismSection";
 import FaqSection from "@/components/FaqSection";
 import RelatedProjects from "@/components/RelatedProjects";
 import { getReviews } from "@/lib/reviews";
-import { BOOKING_EMBED_URL, PHONE_TEL, PHONE_DISPLAY } from "@/lib/site";
+import { BOOKING_EMBED_URL, PHONE_TEL, PHONE_DISPLAY, RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
 import BookingButton from "@/components/BookingButton";
 
 // A balanced cross-section: general, exterior, interior, and cabinet reviews,
@@ -44,7 +44,11 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Do you offer a warranty?",
-    a: "Yes. Every project is backed by our 2 & 5-Year Written Warranty — a Standard 2-year package on every job, with a Premium 5-year upgrade available for homeowners who want maximum long-term protection.",
+    a: "Yes. Every project is backed by our 2 & 5-Year Written Warranty. The Standard package carries a 2-year workmanship warranty; the Premium package extends it to 5 years with upgraded paint and touch-up support throughout. It covers workmanship problems like peeling or adhesion failure from improper prep, on projects where we supply the paint.",
+  },
+  {
+    q: "Who will actually be painting my home?",
+    a: "Our own crew, led by Leo (with us 4 years) and Chris (with us 2 years). We train every week and use the Painting Contractors Association (PCA) training modules. One rule we never break: we don't rush, even if we're behind schedule.",
   },
   {
     q: "Why does Gulf Coast weather matter for a paint job?",
@@ -56,7 +60,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Are you insured, and how long have you been in business?",
-    a: "Yes — Fully Insured with $1M in liability coverage. The Proud Paintbrush has been locally owned and operated in Sugar Land since 2020.",
+    a: "Yes. We're Fully Insured · $1M Liability. The Proud Paintbrush was founded in Sugar Land in 2020 and is still owned and run by Chris Petkau from 77498.",
   },
 ];
 
@@ -70,21 +74,24 @@ const homepageFaqSchema = {
   })),
 };
 
+const META_TITLE = "House Painters in Sugar Land, TX | The Proud Paintbrush";
+const META_DESCRIPTION = `Owner-run Sugar Land painters since 2020: interior, exterior & cabinet painting and drywall repair. ${RATING_VALUE}★ on Google, 2 & 5-Year Written Warranty.`;
+
 export const metadata: Metadata = {
-  title: "The Proud Paintbrush | Sugar Land Painting Contractor",
-  description: "Top-rated residential & commercial painters in Sugar Land & Fort Bend County. Fully insured, 2 & 5-Year Written Warranty. Get your free estimate today.",
+  title: META_TITLE,
+  description: META_DESCRIPTION,
   alternates: { canonical: "https://www.theproudpaintbrush.com" },
   openGraph: {
-    title: "The Proud Paintbrush | Sugar Land Painting Contractor",
-    description: "Top-rated residential & commercial painters in Sugar Land & Fort Bend County. Fully insured, 2 & 5-Year Written Warranty. Get your free estimate today.",
+    title: META_TITLE,
+    description: META_DESCRIPTION,
     url: "https://www.theproudpaintbrush.com",
     type: "website",
     images: [{ url: "https://www.theproudpaintbrush.com/images/hero-stucco-richmond.webp" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Proud Paintbrush | Sugar Land Painting Contractor",
-    description: "Top-rated residential & commercial painters in Sugar Land & Fort Bend County. Free estimate today.",
+    title: META_TITLE,
+    description: META_DESCRIPTION,
     images: ["https://www.theproudpaintbrush.com/images/hero-stucco-richmond.webp"],
   },
 };
@@ -115,8 +122,8 @@ function WaveUp({ from, to }: { from: string; to: string }) {
 // smaller strip beneath.
 const coreServices = [
   { title: "Interior Painting", description: "Interior painting for walls, ceilings, trim, doors, and whole-home repaints.", href: "/interior-painting", img: "/images/crew/lead-painter-cutting-in-wall-corner-by-window-katy-tx-the-proud-paintbrush.webp", alt: "Proud Paintbrush lead painter cutting in a wall corner by a window during an interior repaint in Katy, TX" },
-  { title: "Exterior Painting", description: "Exterior painting built for Texas weather with proper washing, prep, caulking, priming, and durable coatings.", href: "/exterior-painting", img: "/images/service-exterior.jpg", alt: "Spanish-style exterior house painting in Richmond, TX" },
-  { title: "Cabinet Painting", description: "Factory-style cabinet finishes for kitchens, bathrooms, built-ins, and storage spaces.", href: "/cabinet-painting", img: "/images/service-cabinet.jpg", alt: "Kitchen cabinet painting in Missouri City, TX" },
+  { title: "Exterior Painting", description: "Stucco, brick, Hardie and wood exteriors washed, repaired, caulked and primed before a Sherwin-Williams coating goes on.", href: "/exterior-painting", img: "/images/service-exterior.jpg", alt: "Spanish-style exterior house painting in Richmond, TX" },
+  { title: "Cabinet Painting", description: "Degreased, primed and spray-finished kitchen and bath cabinets. Almost always cheaper than replacing sound cabinet boxes.", href: "/cabinet-painting", img: "/images/service-cabinet.jpg", alt: "Kitchen cabinet painting in Missouri City, TX" },
   { title: "Drywall Repair", description: "Water-damaged ceilings, texture matching, and new-build cracks — patched, matched, and painted by one crew.", href: "/interior-painting/drywall-repair", img: "/images/crew/painter-smoothing-drywall-mud-along-seam-sugar-land-tx-the-proud-paintbrush.webp", alt: "Proud Paintbrush painter smoothing drywall mud along a repaired seam in Sugar Land, TX", pos: "object-[60%_20%]" },
 ];
 const secondaryServices = [
@@ -167,7 +174,12 @@ export default function HomePage() {
             House Painters in Sugar Land &amp; Fort Bend County
           </h1>
           <p className="text-lg sm:text-xl text-white/90 drop-shadow">
-            Interior, exterior &amp; cabinet painting done right — prep-first, warranty-backed, locally owned.
+            Interior, exterior and cabinet painting and drywall repair. Owner-run from Sugar Land since 2020,
+            backed by a 2 &amp; 5-Year Written Warranty.
+          </p>
+          <p className="mt-3 text-sm sm:text-base text-white/85 drop-shadow">
+            <span className="text-yellow-300" aria-hidden>★★★★★</span> {RATING_VALUE} on Google from {REVIEW_COUNT} reviews
+            <span className="mx-2" aria-hidden>·</span>Fully Insured · $1M Liability
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <BookingButton
@@ -192,15 +204,22 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
               <p className="text-sm font-semibold uppercase tracking-widest text-white/90 mb-2">
-                Amy — Kitchen Painting
+                Amy · Cinco Ranch, Katy · Cabinets &amp; Downstairs Repaint
               </p>
               <blockquote className="text-2xl sm:text-3xl font-light italic leading-snug mb-4">
-                &ldquo;I did not know paint could make me so happy.&rdquo;
+                &ldquo;I had no idea something as small as paint could be so big.&rdquo;
               </blockquote>
-              <p className="text-white/90 leading-relaxed">
-                Amy&apos;s kitchen was dated 15-plus years — new paint alone transformed it. She highly,
-                highly, highly recommends The Proud Paintbrush.
+              <p className="text-white/90 leading-relaxed mb-4">
+                Amy&apos;s kitchen was more than fifteen years old, chipped and dated. We refinished her cabinets
+                and repainted the walls, ceilings and every door downstairs in 7 days. Now, in her words, she just
+                walks into her kitchen and smiles.
               </p>
+              <Link
+                href="/blog/cabinet-trim-refresh-cinco-ranch-katy-case-study"
+                className="inline-block font-semibold text-white underline underline-offset-4 hover:text-white/80"
+              >
+                Read the story of Amy&apos;s kitchen &rarr;
+              </Link>
             </div>
             <div className="relative aspect-video w-full rounded-sm overflow-hidden shadow-2xl">
               <LiteYouTube id="5EHTLQCh5tM" label="Amy testimonial — The Proud Paintbrush" />
@@ -254,7 +273,8 @@ export default function HomePage() {
             Painting Services Across Fort Bend &amp; West Houston
           </h2>
           <p className="text-white/60 text-center max-w-2xl mx-auto mb-14 text-lg">
-            Interior painting that actually lasts — and exterior work built for Texas.
+            One crew, one written scope, prep done before paint. Front doors and fences can be added to an
+            exterior repaint for a fraction of the standalone cost.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
             {coreServices.map((s) => (
@@ -294,7 +314,7 @@ export default function HomePage() {
         <PriceSummary heading="What Painting Costs in Fort Bend County" />
       </section>
 
-      <RelatedProjects slugs={HOMEPAGE_PROJECTS} heading="Painting Projects Near You" />
+      <RelatedProjects slugs={HOMEPAGE_PROJECTS} heading="Recent Projects in Sugar Land, Missouri City & Katy" />
 
       <ProudProcess />
 
@@ -305,10 +325,11 @@ export default function HomePage() {
             Real Customers, Real Results
           </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-[#111111] text-center mb-4">
-            Interior Painting That Actually Lasts
+            Hear It From the Homeowners
           </h2>
           <p className="text-gray-600 text-center max-w-2xl mx-auto mb-12 text-lg">
-            Most painters skip the prep. We don&apos;t. Every project starts with surface cleaning, sanding, caulking, and priming — because that&apos;s what makes the finish last.
+            Unscripted video reviews from an interior and an exterior repaint. Every one of our projects starts
+            with cleaning, sanding, caulking and priming, because that&apos;s what makes the finish last.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
             <div>
@@ -387,16 +408,35 @@ export default function HomePage() {
         <div className="relative max-w-6xl mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
+              <p className="text-sm font-semibold uppercase tracking-widest text-[#3A6A96] mb-3">
+                From the Owner, Chris Petkau
+              </p>
               <h2 className="text-3xl sm:text-4xl font-bold mb-6">
-                We&apos;ve Painted Hundreds of Homes Across Fort Bend County &amp; West Houston
+                Painters Think It&apos;s About Paint. It&apos;s About People.
               </h2>
-              <p className="text-white/70 leading-relaxed mb-4">But the company we built is a reflection of the family behind it — and our story didn&apos;t start easy.</p>
-              <p className="text-white/70 leading-relaxed mb-4">We walked through infertility, IVF, uncertainty, and a lot of hard years.</p>
-              <p className="text-white/70 leading-relaxed mb-4">Those experiences shaped who we became. They taught us patience. They taught us perseverance. And they reinforced something we already believed: do things the right way — even when it&apos;s harder.</p>
-              <p className="text-white/70 leading-relaxed mb-8">Today we&apos;re proud parents to Isaac and Samuel, and those same values guide how we serve our customers. To us, painting isn&apos;t just paint.</p>
+              <p className="text-white/70 leading-relaxed mb-4">
+                I moved to Houston in February 2020 to start a different business, and COVID hit a few weeks later.
+                We pivoted into kitchen renovations, then into painting. That same year my wife Sarah and I found out
+                we were facing infertility. We had no money and no family nearby, so for the first three years I worked
+                80-hour weeks, knocking on doors and doing whatever it took.
+              </p>
+              <p className="text-white/70 leading-relaxed mb-4">
+                Today we&apos;re proud parents to Isaac and Samuel, and we&apos;ve painted hundreds of homes across
+                Fort Bend County and West Houston. The rule we never break is simple: don&apos;t rush, even when
+                we&apos;re behind schedule. The job isn&apos;t done when the paint is dry. It&apos;s done when
+                you&apos;re a raving fan.
+              </p>
+              <p className="text-white/70 leading-relaxed mb-8">
+                Through{" "}
+                <Link href="/paint-it-forward" className="text-white underline underline-offset-4 hover:text-white/80">
+                  Paint It Forward
+                </Link>
+                , we restore homes for neighbors who can&apos;t do it themselves: Joanne in Sugar Land in 2025 and
+                Gayle in West Houston in 2026.
+              </p>
               <Link href="/our-story"
                 className="inline-block border-2 border-[#3A6A96] text-[#3A6A96] hover:bg-[#3A6A96] hover:text-white font-semibold px-8 py-3 transition-colors">
-                Read Our Story
+                Read My Story
               </Link>
             </div>
             <div className="relative h-80 lg:h-[480px] overflow-hidden rounded-sm">
@@ -470,16 +510,17 @@ export default function HomePage() {
         <div className="relative z-10 py-20 px-4 text-center">
           <h2 className="text-3xl sm:text-4xl font-bold mb-4">Ready To Talk About Your Project?</h2>
           <p className="text-white/90 text-lg mb-8 max-w-xl mx-auto">
-            Get a free estimate from Fort Bend County&apos;s most trusted painting team.
+            Free, written estimates. Most walkthroughs take 30&ndash;40 minutes, and you&apos;ll know exactly what&apos;s
+            included before any paint goes on.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <BookingButton
               label="Schedule Your Free Estimate"
               className="border-2 border-white text-white hover:bg-white hover:text-[#3A6A96] font-semibold px-10 py-4 text-lg transition-colors"
             />
-            <a href="tel:+18326050493"
+            <a href={`tel:${PHONE_TEL}`}
               className="border-2 border-white text-white hover:bg-white hover:text-[#3A6A96] font-semibold px-10 py-4 text-lg transition-colors">
-              Call (832) 605-0493
+              Call {PHONE_DISPLAY}
             </a>
           </div>
         </div>
