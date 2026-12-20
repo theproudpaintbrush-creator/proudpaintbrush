@@ -243,12 +243,13 @@ export default function OurStoryPage() {
           <p className="text-gray-600 leading-relaxed mb-4">
             My wife saw on Facebook that Joanne, an elderly woman nearby, needed food and couldn&apos;t leave
             her house, so Sarah started baking her fresh bread. When I dropped it off, I knew Joanne was
-            the right person for our first Paint It Forward project. We repaired her failing fascia and
+            the right person for our first Paint It Forward project. In 2025 we repaired her failing fascia and
             damaged gate and repainted her whole exterior.
           </p>
           <p className="text-gray-600 leading-relaxed">
-            Our next project came through Keith Scruggs of the Bona Foundation, who introduced me to Gayle.
-            She also lives alone, with no one to help her. See both homes on our{" "}
+            Our 2026 project came through Keith Scruggs of the{" "}
+            <a href="https://www.bonafoundation.org/" target="_blank" rel="noopener" className="text-[#3A6A96] font-medium hover:underline">BONA Foundation</a>,
+            who introduced me to Gayle. She also lives alone, with no one to help her. See both homes on our{" "}
             <Link href="/paint-it-forward" className="text-[#3A6A96] font-medium hover:underline">Paint It Forward</Link> page.
           </p>
         </div>
