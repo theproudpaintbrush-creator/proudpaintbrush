@@ -44,7 +44,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Do you offer a warranty?",
-    a: "Yes. Every project is backed by our 2 & 5-Year Written Warranty. The Standard package carries a 2-year workmanship warranty; the Premium package extends it to 5 years with upgraded paint and touch-up support throughout. It covers workmanship problems like peeling or adhesion failure from improper prep, on projects where we supply the paint.",
+    a: "Yes. Every project is backed by our 2 & 5-Year Written Warranty. You choose between two packages based on your needs and budget: the Standard package carries a 2-year workmanship warranty, and the Premium package covers 5 years with upgraded paint and touch-up support throughout. It covers workmanship problems like peeling or adhesion failure from improper prep, on projects where we supply the paint.",
   },
   {
     q: "Who will actually be painting my home?",

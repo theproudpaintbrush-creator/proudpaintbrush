@@ -552,9 +552,9 @@ export default function ChecklistPage() {
             <SectionEyebrow light>Peace of Mind</SectionEyebrow>
             <h2 className="text-3xl font-bold mb-4">2 &amp; 5-Year Written Warranty</h2>
             <p className="text-white/80 leading-relaxed mb-4">
-              Every qualifying project includes our 2-Year Written Warranty on workmanship. Pair your
-              project with premium coatings and you can upgrade to 5 years of coverage. We&apos;ll walk
-              you through both options at your estimate.
+              We offer two written workmanship warranty packages: a Standard 2-year and a Premium
+              5-year paired with premium coatings. You choose based on your needs and budget, and
+              we&apos;ll walk you through both options at your estimate.
             </p>
             <Link href="/warranty" className="font-semibold text-[#7fb0d8] hover:text-white">
               Full warranty details &rarr;
