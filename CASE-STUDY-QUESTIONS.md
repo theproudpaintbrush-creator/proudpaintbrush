@@ -154,7 +154,7 @@ Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025
 Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\11 Lost Oak Ct, Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out
 
 - [ ] Photos (2–6 before/after)
-- [ ] Photos: none found. Drive has no files named for Velardi or Lost Oak, the only limewash photos are an interior fireplace job, and nothing in Portfolio/Exterior/2021-2025/Labeled is marked as limewashed stone. Please add 2–6 before/after photos of the house and the stone.
+- [ ] Photos: 4 added from D:\TPP Job Photos (May 2025), but the limewash on the stone isn't clearly visible in them. Add a close-up of the limewashed stone if you have one.
 - [ ] Is 'the Velardis.mp4' on YouTube? If so, which ID? And what did they say in it? (We can quote it once we have the words.)
 - [ ] Paint colors and products, and the limewash product and color on the stone
 - [ ] Where is the stone on the house (front elevation, columns, chimney, all around)?
