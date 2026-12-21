@@ -94,7 +94,7 @@ Sources: Video testimonial (Ed, old testimonials page); QuickBooks invoice Mar 2
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
 
-Sources: Video testimonial (Eleanor, old testimonials page); QuickBooks invoices Feb + Jun 2025
+Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named

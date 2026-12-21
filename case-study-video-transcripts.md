@@ -9,6 +9,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | -bnDu_8HApE | January 8, 2026 | Dr. Tepper | Eric Tepper, exterior, Avalon at Riverstone, Dec 2025 | tepper-avalon-riverstone-sugar-land-exterior |
 | a20JwINRrNc | October 6, 2025 | Herman & Lesty | Herman Rodriguez, exterior, Sep 2025, Houston 77004 (outside service area; old page said Sugar Land) | none (out of area) |
 | jF9-nlPZAYE | Beyond Expectations! | Michael | Old page: Sienna exterior; not in QuickBooks | michael-sienna-missouri-city-exterior |
+| B3mAxVXwDoM | March 14, 2025 | Eleanor | Eleanor Lopez, exterior, Sweetwater, Feb 2025 | eleanor-sweetwater-sugar-land-exterior |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -37,3 +38,7 @@ QuickBooks: Herman Rodriguez, exterior painting, Sep 2025, Houston 77004, outsid
 Found us: online, Google (mentions "Janice").
 > Absolutely. Yep. You did it and more. ... very pleased.
 Recommend: "100%. Definitely." "If there's anybody that needs a paint job, you need to have Chris do it."
+
+## B3mAxVXwDoM: Eleanor (transcript from owner)
+> We did a great job, thumbs up, two thumbs up.
+Found us: Sherwin-Williams ("they gave me your card"). Did everything promised: "Absolutely, and then more." Recommend: "100%."
