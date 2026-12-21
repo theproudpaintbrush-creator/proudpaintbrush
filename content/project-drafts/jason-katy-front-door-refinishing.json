@@ -10,7 +10,7 @@
     "todo": [
       "Add after photos (1 before photo so far)",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Door material, stain/paint color and products"
+      "Stain color and products (optional)"
     ]
   },
   "slug": "jason-katy-front-door-refinishing",
@@ -36,7 +36,7 @@
   "facts": [
     {
       "label": "Problem",
-      "value": "Badly sun-damaged front door"
+      "value": "Badly sun-damaged wood front door"
     },
     {
       "label": "Scheduling",
@@ -48,7 +48,7 @@
     }
   ],
   "narrative": [
-    "Texas sun is hard on a front door, and Jason's had taken a beating.",
+    "Texas sun is hard on a wood front door, and Jason's had taken a beating.",
     "He wanted the door fixed, and he wanted it to be a surprise for his wife. We scheduled the work for while the two of them were traveling.",
     "We refinished the door while they were away. When they got home, it looked brand new.",
     "Jason said: \"Their professionalism throughout the process, from the initial quote through the finished project, was amazing.\""
@@ -70,7 +70,7 @@
   "photos": [
     {
       "src": "/images/projects/jason-katy-front-door-before.webp",
-      "alt": "Wood front door with wrought iron glass insert and a wreath, before refinishing, in Katy, TX",
+      "alt": "Stained wood front door with wrought iron glass insert and a wreath, before refinishing, in Katy, TX",
       "caption": "Before: the sun-damaged front door"
     }
   ],

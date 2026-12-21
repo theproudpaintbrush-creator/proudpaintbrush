@@ -118,7 +118,7 @@ Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhoo
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] Add after photos (1 before photo so far)
-- [ ] Door material, stain/paint color and products
+- [ ] Stain color and products (optional)
 
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
 **Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land**
