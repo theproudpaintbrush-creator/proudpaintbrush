@@ -43,11 +43,11 @@ export const PROJECT_MINIMUM_NOTE =
 // TODO(web3forms): paste the access key from web3forms.com here.
 export const WEB3FORMS_ACCESS_KEY = "3e961faa-6e6b-4ef0-adaf-4b8f1aa434c3";
 
-// Review aggregate. 4.9★ rating (Google, Nov 2026); the count is the live Google Business Profile
+// Review aggregate. 4.9★ rating, 143 reviews (main Google Business Profile, Dec 2026); the count is the live GBP
 // total (larger than the attributable reviews kept in content/reviews.json).
 // Update REVIEW_COUNT when the GBP total changes.
 export const RATING_VALUE = "4.9";
-export const REVIEW_COUNT = 137;
+export const REVIEW_COUNT = 143;
 
 // Content JSON (pages, blog posts, services, hubs) can write {{RATING}} and
 // {{REVIEW_COUNT}} instead of hardcoding the numbers; the loaders fill them in

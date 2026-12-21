@@ -28,7 +28,12 @@ launch-ready** (181 pages, 89 redirects, clean build, 13 commits). Nothing below
       currently point to `/testimonials`; they can point straight to your Google reviews instead.
 - [ ] Consider matching a competitor's **5-year cabinet guarantee** as a marketing angle
       (you currently offer 2- and 4-year workmanship warranties).
-- [ ] Confirm the **5.0★ / 87 reviews** figure used sitewide is accurate, or update it.
+- [ ] Keep `RATING_VALUE` / `REVIEW_COUNT` in `lib/site.ts` in step with the main Google Business
+      Profile (now 4.9★ / 143, Dec 2026). Every page, the JSON-LD and /llms.txt read from them.
+- [ ] Investigate the second Google listing at 14010 Mary Sue Ct, Sugar Land (5.0★, 2 reviews, same
+      name and phone). If it is a genuine duplicate Google profile, request a merge through Google
+      Business Profile support. Don't delete it before confirming.
+- [ ] Update the review count on third-party directories (e.g. TWUPro shows 133).
 
 ## 5. Optional polish (nice-to-have, low impact)
 - [ ] 6 source images failed to download (decorative color swatches) — not real project photos.
