@@ -10,10 +10,10 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
 | 3 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 1 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
-| 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 1 |
+| 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 0 |
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 0 |
-| 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land](#hassan-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
+| 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land](#hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
 | 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
 | 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 3 |
 | 11 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
@@ -83,7 +83,6 @@ Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBo
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Which ceiling? Transcript says 'craford ceiling': porch/patio ceiling, or inside?
 
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
@@ -102,14 +101,14 @@ Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner)
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 
-## hassan-sugar-land-fence-staining-wrought-iron
-**Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land**
+## hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron
+**Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land**
 
-Sources: Google review (Hassan Thomas); QuickBooks invoice Jul 2025; Neighborhood: Fort Bend CAD property record (subdivision)
+Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025, completed): wood fence staining 155 lf, picket replacement, wrought iron 95 lf both sides; $1,709.85; Neighborhood: Fort Bend CAD (Quiet Cove at Imperial)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Stain color/product and iron paint color
+- [ ] Stain color and iron paint color (optional)
 
 ## jason-katy-front-door-refinishing
 **Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy**
