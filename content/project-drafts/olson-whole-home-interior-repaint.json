@@ -10,10 +10,8 @@
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "City and neighborhood are missing from QuickBooks - fill in",
       "Confirm the colors and products used",
-      "Watch the 'The Olsons' video and add a quote if it is better",
-      "Confirm the investment range"
+      "Watch the 'The Olsons' video and add a quote if it is better"
     ]
   },
   "slug": "olson-whole-home-interior-repaint",
@@ -21,7 +19,7 @@
   "metaDescription": "Case study: every room of the Olsons' home painted before they moved in, from the foyer to four closets, while the crew worked around the family.",
   "h1": "The Olsons' Whole-Home Interior Repaint Before Move-In",
   "neighborhood": "TODO",
-  "city": "TODO, TX",
+  "city": "Missouri City, TX",
   "completed": "January 2025",
   "date": "2025-01-09",
   "services": [
@@ -33,7 +31,9 @@
     "Office Painting"
   ],
   "kind": "interior",
-  "cities": [],
+  "cities": [
+    "missouri-city"
+  ],
   "servicePaths": [
     "/interior-painting",
     "/interior-painting/wall-painting"
