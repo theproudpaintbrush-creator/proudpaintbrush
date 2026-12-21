@@ -16,6 +16,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | gzCLxCBP1o0 | September 23, 2024 | Mr. & Mrs. Washington | Frankie Washington, exterior + insecticide + Hardie board, Aug 2024, Houston 77066 (outside service area) | none (out of area) |
 | Z208PaNZY4U | June 3, 2024 | Mr. & Mrs. Williams | Old page: New Territory whole-house interior; not in QuickBooks under Williams | williams-new-territory-sugar-land-whole-house-interior |
 | gY1VnnU308o | They Did A Wonderful Job! | Mrs. Williams, Pearland | Probably Lorenzo Williams, ceiling, May 2024, Pearland (outside service area) | none (out of area) |
+| 5EHTLQCh5tM | Everytime I walk into my kitchen I smile! | Amy | Amy Ashworth, kitchen: drywall, carpentry, paint, Cinco Ranch West, Jul 2026 | amy-cinco-ranch-west-katy-kitchen-refresh |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -75,3 +76,8 @@ Did everything promised: "Yes, yes, and beyond." Recommend: "Definitely."
 ## gY1VnnU308o: Mrs. Williams, Pearland (transcript from owner)
 > Oh, I think you did a beautiful job. I was very happy.
 Did everything promised: "Yes." Probably Lorenzo Williams, Pearland, May 2024, outside the service area, so no draft.
+
+## 5EHTLQCh5tM: Amy (transcript from owner)
+> Amazing. I did not know paint could make me so happy. My kitchen was dated, and I mean dated, like 15-plus years... the paint, it was old, chipping, out of style.
+> I just walk in my kitchen and I just smile, and never thought that something so little could be so big and such a mood changer.
+Pricing competitive; punctual; communication amazing; attention to detail. "I can be kind of difficult sometimes, a little picky on what I want." Extras: "They didn't do it grudgingly. It was like, yes, yes, whatever you need." "Highly, highly, highly recommend them."

@@ -6,7 +6,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 
 | # | Draft | Location | Specific questions |
 |---|---|---|---|
-| 1 | [Amy's Interior Painting, Drywall and Carpentry in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-interior-drywall-carpentry) | Cinco Ranch West, Katy, TX | 3 |
+| 1 | [Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-kitchen-refresh) | Cinco Ranch West, Katy, TX | 2 |
 | 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
 | 3 | [Clement's Cabinet Painting in Sugar Land](#clement-sugar-land-cabinet-painting) | TODO, Sugar Land, TX | 3 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
@@ -38,15 +38,14 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 30 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
 | 31 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
-## amy-cinco-ranch-west-katy-interior-drywall-carpentry
-**Amy's Interior Painting, Drywall and Carpentry in Cinco Ranch West, Katy**
+## amy-cinco-ranch-west-katy-kitchen-refresh
+**Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy**
 
-Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Possible video 5EHTLQCh5tM 'Amy · Kitchen Painting', unconfirmed
+Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Is the 'Amy · Kitchen Painting' video this Amy?
-- [ ] What drywall and carpentry was done, and in which rooms?
+- [ ] What drywall and carpentry was done? Kitchen only, or other rooms too?
 - [ ] Colors and products
 
 ## cathy-katy-kitchen-cabinet-painting
