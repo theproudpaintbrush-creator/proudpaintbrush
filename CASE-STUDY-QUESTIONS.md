@@ -167,10 +167,10 @@ Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invo
 ## karen-sienna-missouri-city-kitchen-cabinet-painting
 **Karen's Kitchen Cabinet Painting in Sienna, Missouri City**
 
-Sources: QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint); Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City); Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped
+Sources: QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint); Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City); Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped; Photos: CompanyCam project 95896906 (Dec 15, 2025)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Photos: only 1 usable photo (during: cabinet doors off). Add after photos of the cabinets, island and ceiling (could be pulled from the Jan 13-20 videos in the folder)
+- [ ] Photos: have 3 before (CompanyCam walkthrough) and 1 during. Add 1-3 AFTER photos of the finished cabinets, island and living room ceiling (could be pulled from the Jan 13-20 videos in the Drive folder)
 - [ ] Cabinet color, island accent color and products?
 - [ ] How long did the job take?
 - [ ] Did the customer leave a review or video?

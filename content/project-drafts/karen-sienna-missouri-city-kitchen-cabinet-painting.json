@@ -4,10 +4,11 @@
     "sources": [
       "QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint)",
       "Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City)",
-      "Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped"
+      "Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped",
+      "Photos: CompanyCam project 95896906 (Dec 15, 2025)"
     ],
     "todo": [
-      "Photos: only 1 usable photo (during: cabinet doors off). Add after photos of the cabinets, island and ceiling (could be pulled from the Jan 13-20 videos in the folder)",
+      "Photos: have 3 before (CompanyCam walkthrough) and 1 during. Add 1-3 AFTER photos of the finished cabinets, island and living room ceiling (could be pulled from the Jan 13-20 videos in the Drive folder)",
       "Cabinet color, island accent color and products?",
       "How long did the job take?",
       "Did the customer leave a review or video?"
@@ -80,6 +81,21 @@
     }
   ],
   "photos": [
+    {
+      "src": "/images/projects/karen-sienna-missouri-city-kitchen-before-cabinets.webp",
+      "alt": "Kitchen before painting with white upper cabinets, gray lower cabinets and a gray island with a cooktop in Sienna, Missouri City, TX",
+      "caption": "Before: white uppers, gray lowers and the gray island"
+    },
+    {
+      "src": "/images/projects/karen-sienna-missouri-city-kitchen-before-island.webp",
+      "alt": "Gray kitchen cabinets, wall ovens and a curved counter before painting in Sienna, Missouri City, TX",
+      "caption": "Before: gray cabinets around the wall ovens and curved counter"
+    },
+    {
+      "src": "/images/projects/karen-sienna-missouri-city-kitchen-before-living-room-ceiling.webp",
+      "alt": "Living room with a ceiling fan, crown molding and a stone fireplace before the ceiling was repainted in Sienna, Missouri City, TX",
+      "caption": "Before: the living room ceiling"
+    },
     {
       "src": "/images/projects/karen-sienna-missouri-city-kitchen-during.webp",
       "alt": "Open kitchen with cabinet doors removed, a curved gray island and paint samples on the wall in Sienna, Missouri City, TX",
