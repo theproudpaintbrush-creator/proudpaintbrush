@@ -1,0 +1,350 @@
+# Case study questions
+
+Generated from `content/project-drafts/` by `node scripts/case-study-questions.mjs`. Don't edit by hand: answer a question and Claude updates the draft, then regenerates this file.
+
+Every draft also needs: **2–6 before/after photos** and the **customer's OK** to be named by first name + neighborhood.
+
+| # | Draft | Location | Specific questions |
+|---|---|---|---|
+| 1 | [Amy's Interior Painting, Drywall and Carpentry in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-interior-drywall-carpentry) | Cinco Ranch West, Katy, TX | 3 |
+| 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
+| 3 | [Clement's Cabinet Painting in Sugar Land](#clement-sugar-land-cabinet-painting) | TODO, Sugar Land, TX | 3 |
+| 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
+| 5 | [Ed's Exterior Painting and Carpentry Repairs in Richmond](#ed-richmond-exterior-carpentry-repairs) | Richmond, TX | 3 |
+| 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 3 |
+| 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 2 |
+| 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land](#hassan-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
+| 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
+| 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 3 |
+| 11 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
+| 12 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
+| 13 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
+| 14 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
+| 15 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
+| 16 | [Mrs. McMillan's Exterior Repaint in Sienna, Missouri City](#mcmillan-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
+| 17 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
+| 18 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
+| 19 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 2 |
+| 20 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
+| 21 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
+| 22 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
+| 23 | [Satrice's Exterior Repaint and Siding Repair in Houston](#satrice-houston-exterior-siding-repair) | Houston, TX | 2 |
+| 24 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 2 |
+| 25 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 3 |
+| 26 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
+| 27 | [Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land](#tepper-avalon-riverstone-sugar-land-exterior) | Avalon at Riverstone, Sugar Land, TX | 2 |
+| 28 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
+| 29 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 4 |
+| 30 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
+
+## amy-cinco-ranch-west-katy-interior-drywall-carpentry
+**Amy's Interior Painting, Drywall and Carpentry in Cinco Ranch West, Katy**
+
+Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Possible video 5EHTLQCh5tM 'Amy · Kitchen Painting', unconfirmed
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Is the 'Amy · Kitchen Painting' video this Amy?
+- [ ] What drywall and carpentry was done, and in which rooms?
+- [ ] Colors and products
+
+## cathy-katy-kitchen-cabinet-painting
+**Cathy's Kitchen and Cabinet Painting in Katy**
+
+Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Cabinet color and products
+
+## clement-sugar-land-cabinet-painting
+**Clement's Cabinet Painting in Sugar Land**
+
+Sources: Video testimonial (Clement, old testimonials page: cabinet painting, returning client); QuickBooks: Clemment Dennar, Feb 2024, 3 identical $570 'Interior Painting - Walls' invoices
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] The video says cabinets, but QuickBooks says interior walls (3 identical invoices; duplicates?). Which job was it, and what did it cost?
+- [ ] Neighborhood
+- [ ] Cabinet color and products
+
+## derrick-friendswood-exterior-limewash-stone
+**The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**
+
+Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] What was the 'Additional Painting' line?
+- [ ] Limewash product and colors
+- [ ] Outside the service area: publish this one anyway, or drop it?
+
+## ed-richmond-exterior-carpentry-repairs
+**Ed's Exterior Painting and Carpentry Repairs in Richmond**
+
+Sources: Video testimonial (Ed, old testimonials page); QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Neighborhood (county lookup found no match for the address)
+- [ ] QuickBooks shows $598, which looks like part of the job. What was the full scope and rough price?
+- [ ] Which video ID is Ed's?
+
+## eleanor-sweetwater-sugar-land-exterior
+**Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
+
+Sources: Video testimonial (Eleanor, old testimonials page); QuickBooks invoices Feb + Jun 2025
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Confirm the neighborhood is Sweetwater (county lookup failed)
+- [ ] What were the June 2025 exterior repairs?
+- [ ] Colors and products
+
+## gomez-the-orchard-sugar-land-exterior
+**The Gomez Family's Exterior Repaint in The Orchard, Sugar Land**
+
+Sources: Video testimonial (Mr. & Mrs. Gomez, old testimonials page); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Which door was refinished? Colors and products
+- [ ] Confirm the video is from the 2025 exterior job
+
+## hassan-sugar-land-fence-staining-wrought-iron
+**Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land**
+
+Sources: Google review (Hassan Thomas); QuickBooks invoice Jul 2025; Neighborhood: Fort Bend CAD property record (subdivision)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Stain color/product and iron paint color
+
+## jason-katy-front-door-refinishing
+**Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy**
+
+Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Door material, stain/paint color and products
+
+## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
+**Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land**
+
+Sources: Google review (Jeff Deurlein); QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Confirm which rooms were rebuilt and how long it took
+- [ ] Plantation shutters: did we install them ourselves?
+- [ ] The stucco exterior isn't in QuickBooks: when was it done and roughly what did it cost (for the price range)?
+
+## joey-rivers-edge-richmond-exterior-siding
+**Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond**
+
+Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Rivers Edge)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] What did the itemized quote cover besides the front of the house?
+- [ ] Colors and products
+
+## judy-lake-house-katy-interior
+**Judy's Interior Painting in Lake House, Katy**
+
+Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invoice Jun 2026
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Which rooms? Colors and products
+- [ ] Is Judy's job related to the existing Lake House Landing painted brick page (Nick)?
+- [ ] Transcribe or watch the video and add her quote
+
+## karmyn-colony-lakes-missouri-city-interior-accent-wall
+**Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City**
+
+Sources: Video testimonial (Karmyn, old testimonials page); QuickBooks invoice Aug 2024; Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] The old testimonials page says Riverstone; county record says Water's Edge at Colony Lakes. Confirm
+- [ ] Which rooms? Accent wall color?
+
+## kerry-sugar-land-full-interior
+**Kerry's Full Interior Repaint in Sugar Land**
+
+Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBooks
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
+- [ ] Neighborhood
+- [ ] Which rooms? Colors and products
+- [ ] Which video ID is Kerry's?
+
+## kyle-heights-houston-brick-limewash
+**The Phillips Family's Brick Limewash in the Houston Heights**
+
+Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
+- [ ] Limewash product and color
+
+## mcmillan-sienna-missouri-city-exterior
+**Mrs. McMillan's Exterior Repaint in Sienna, Missouri City**
+
+Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Siding type, colors, repairs
+- [ ] Which video ID is Mrs. McMillan's?
+
+## mei-sugar-land-exterior-repaint
+**Mei's Exterior Repaint in Sugar Land**
+
+Sources: Video testimonial W96cOO6v1LA (Mei); Old testimonials page notes; QuickBooks invoices Feb 2024 (exterior); Neighborhood: Fort Bend CAD property record (subdivision)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] The video mentions several projects (cabinets, drywall, carpentry) but QuickBooks only shows exterior work in Feb 2024. Which job should this page cover?
+- [ ] Neighborhood, colors, siding type
+
+## morgan-katy-ceiling-leak-repair
+**Morgan's Bedroom Ceiling Repair After a Leak in Katy**
+
+Sources: Google review (Morgan Fritchie); QuickBooks invoice Sep 2025; Neighborhood: Fort Bend CAD property record (subdivision)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] What happened in phase 1 and phase 2?
+- [ ] Texture type
+
+## morris-lake-olympia-missouri-city-exterior-carpentry
+**Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City**
+
+Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Old testimonials page (Morris, exterior painting and carpentry); QuickBooks invoice Aug 2024 (carpentry repairs only); Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] QuickBooks only shows $689 of carpentry repairs. When was the exterior painting, and roughly what did it cost?
+- [ ] What carpentry was repaired?
+
+## nehemiah-community-church-sugar-land-exterior
+**Nehemiah Community Church: Exterior Painting in Sugar Land**
+
+Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] When was the job, and roughly what did it cost (for a price range)?
+- [ ] What interior work was done?
+- [ ] Confirm the church is OK being featured
+
+## olson-sienna-missouri-city-whole-home-interior
+**The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City**
+
+Sources: Video testimonial AnJpFabDhOw 'Fantastic Job!' (Rebecca); Video testimonial 4K_j8zfo2zQ 'The Olsons' (not yet transcribed); QuickBooks invoice Jan 2025
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Confirm the colors and products used
+- [ ] Watch the 'The Olsons' video and add a quote if it is better
+
+## rebecca-brandon-sienna-missouri-city-exterior
+**Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City**
+
+Sources: Video testimonial (Rebecca & Brandon, old testimonials page); Not found in QuickBooks
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
+- [ ] Last name? (to tell this Rebecca apart from Rebecca Olson, also in Sienna)
+- [ ] Siding, colors and repairs
+
+## satrice-houston-exterior-siding-repair
+**Satrice's Exterior Repaint and Siding Repair in Houston**
+
+Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Jul 2026 invoice: was this a second phase or a separate job?
+- [ ] Outside the service area: publish this one anyway, or drop it?
+
+## shih-fen-riverstone-sugar-land-fence-doors-drywall
+**Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land**
+
+Sources: Video testimonial (Shih Fen, old testimonials page); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?
+- [ ] What was the change order, and what caused the drywall repair?
+
+## steve-riverway-estates-sugar-land-interior-cabinets
+**Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land**
+
+Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Confirm the 'Steve H.' review is Steve Haas
+- [ ] Which rooms? Cabinet color and products
+- [ ] What was the non-painting issue Chris referred him for?
+
+## sue-ellen-austin-park-sugar-land-interior
+**Sue Ellen's Interior Repaint in Austin Park, Sugar Land**
+
+Sources: Video testimonial (Sue Ellen, old testimonials page); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?
+- [ ] What was left behind by the previous contractor?
+- [ ] Colors and products
+
+## tepper-avalon-riverstone-sugar-land-exterior
+**Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land**
+
+Sources: Video testimonial (Dr. Tepper, old testimonials page); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Siding/trim materials, colors and any repairs
+- [ ] Which video ID is Dr. Tepper's?
+
+## travis-briarwood-crossing-rosenberg-interior
+**The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
+
+Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Which rooms downstairs and upstairs? Colors and products
+- [ ] What is the '5 year warranty/paint upgrade'? Confirm wording for the page
+
+## vanessa-southwest-houston-interior-drywall
+**Vanessa's Interior Painting and Drywall Work in Southwest Houston**
+
+Sources: Video testimonial (Vanessa, old testimonials page); Not found in QuickBooks
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
+- [ ] Neighborhood within Southwest Houston
+- [ ] What drywall work and which rooms?
+- [ ] Which video ID is Vanessa's?
+
+## williams-new-territory-sugar-land-whole-house-interior
+**Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land**
+
+Sources: Video testimonial (Mr. & Mrs. Williams, old testimonials page); Not found in QuickBooks (Christallyn Williams is a different, exterior job)
+
+- [ ] Photos (2–6 before/after)
+- [ ] Customer OK to be named
+- [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
+- [ ] Which part of New Territory? Rooms, colors and products

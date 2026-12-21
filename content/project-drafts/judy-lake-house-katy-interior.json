@@ -1,0 +1,58 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial tPna-OleItA (Judy, Lake House, Katy)",
+      "QuickBooks invoice Jun 2026"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Which rooms? Colors and products",
+      "Is Judy's job related to the existing Lake House Landing painted brick page (Nick)?",
+      "Transcribe or watch the video and add her quote"
+    ]
+  },
+  "slug": "judy-lake-house-katy-interior",
+  "title": "Interior Painting in Lake House, Katy | Proud Paintbrush",
+  "metaDescription": "Case study: interior painting for Judy's home in the Lake House community in Katy.",
+  "h1": "Judy's Interior Painting in Lake House, Katy",
+  "neighborhood": "Lake House",
+  "city": "Katy, TX",
+  "completed": "June 2026",
+  "date": "2026-06-29",
+  "services": [
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/interior-painting"
+  ],
+  "summary": "Judy hired us to paint the interior of her home in the Lake House community in Katy. A project like this typically runs $1,000–$1,300.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Interior painting"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$1,000–$1,300 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Judy's home is in Lake House, the newer lake community in Katy.",
+    "We painted the interior of her home.",
+    "TODO: add details from Judy's video."
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint in the Lake House community in Katy?",
+      "a": "Yes. Judy's interior is one of our Lake House projects."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

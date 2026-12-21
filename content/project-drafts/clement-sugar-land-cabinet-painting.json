@@ -1,0 +1,58 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Clement, old testimonials page: cabinet painting, returning client)",
+      "QuickBooks: Clemment Dennar, Feb 2024, 3 identical $570 'Interior Painting - Walls' invoices"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "The video says cabinets, but QuickBooks says interior walls (3 identical invoices; duplicates?). Which job was it, and what did it cost?",
+      "Neighborhood",
+      "Cabinet color and products"
+    ]
+  },
+  "slug": "clement-sugar-land-cabinet-painting",
+  "title": "Cabinet Painting for a Returning Client, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: cabinet painting for Clement, a returning client in Sugar Land, and the follow-up visit after the job.",
+  "h1": "Clement's Cabinet Painting in Sugar Land",
+  "neighborhood": "TODO",
+  "city": "Sugar Land, TX",
+  "completed": "February 2024",
+  "date": "2024-02-06",
+  "services": [
+    "Cabinet Painting"
+  ],
+  "kind": "cabinet",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/cabinet-painting"
+  ],
+  "summary": "Clement had hired us before, and came back for cabinet painting. What stood out to him was that we came back after the job to follow up.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Cabinet painting"
+    },
+    {
+      "label": "Client",
+      "value": "Returning"
+    }
+  ],
+  "narrative": [
+    "Clement had worked with us before, so when his cabinets needed painting, he called us again.",
+    "We painted the cabinets.",
+    "After the job was done, we came back to check on them. Clement noticed: \"You even came back to follow up.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you follow up after the job?",
+      "a": "Yes. Clement noted that we came back after his cabinet job to follow up."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

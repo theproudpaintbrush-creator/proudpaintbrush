@@ -1,0 +1,61 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript)",
+      "Old testimonials page (Morris, exterior painting and carpentry)",
+      "QuickBooks invoice Aug 2024 (carpentry repairs only)",
+      "Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "QuickBooks only shows $689 of carpentry repairs. When was the exterior painting, and roughly what did it cost?",
+      "What carpentry was repaired?"
+    ]
+  },
+  "slug": "morris-lake-olympia-missouri-city-exterior-carpentry",
+  "title": "Exterior Painting and Carpentry Repairs, Lake Olympia, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: Morris's exterior painting and carpentry repairs in Mustang Crossing at Lake Olympia, Missouri City, with arrival updates down to the minute.",
+  "h1": "Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City",
+  "neighborhood": "Lake Olympia",
+  "city": "Missouri City, TX",
+  "completed": "August 2024",
+  "date": "2024-08-18",
+  "services": [
+    "Exterior Painting",
+    "Carpentry Repairs"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "Morris hired us for exterior painting and carpentry repairs at his home in Mustang Crossing at Lake Olympia. What stood out to him was the communication: he always knew what day we were coming, what time, and even when we were minutes away. In his words: \"I think you did fantastic.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Exterior painting and carpentry repairs"
+    },
+    {
+      "label": "Communication",
+      "value": "Schedule set in advance, with updates when the crew was minutes away"
+    }
+  ],
+  "narrative": [
+    "Morris lives in Mustang Crossing, in the Lake Olympia area of Missouri City. He hired us for exterior painting and carpentry repairs.",
+    "We repaired the damaged carpentry first, then painted.",
+    "What Morris valued most was knowing what was happening. \"From the very beginning, you let me know what was going to happen, when it was going to happen. You told me what day you're coming, what time you'd be here. You told me minutes out that you're going to be here.\"",
+    "Because he was home and could see the work himself, he didn't need progress videos. His verdict: \"I think you did fantastic... I appreciate all your efforts.\""
+  ],
+  "faqs": [
+    {
+      "q": "Will I know when the crew is coming?",
+      "a": "Yes. Morris said we told him what day and time we'd arrive, and let him know when we were minutes away."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

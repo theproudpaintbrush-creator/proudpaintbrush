@@ -1,0 +1,66 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Karmyn, old testimonials page)",
+      "QuickBooks invoice Aug 2024",
+      "Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "The old testimonials page says Riverstone; county record says Water's Edge at Colony Lakes. Confirm",
+      "Which rooms? Accent wall color?"
+    ]
+  },
+  "slug": "karmyn-colony-lakes-missouri-city-interior-accent-wall",
+  "title": "Interior Painting and Accent Wall, Colony Lakes, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: Karmyn's walls, trim and accent wall painted in Water's Edge at Colony Lakes, Missouri City. Found us on Facebook.",
+  "h1": "Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City",
+  "neighborhood": "Colony Lakes",
+  "city": "Missouri City, TX",
+  "completed": "August 2024",
+  "date": "2024-08-20",
+  "services": [
+    "Interior Painting",
+    "Accent Wall Painting",
+    "Trim Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/accent-wall-painting"
+  ],
+  "summary": "Karmyn found us on Facebook and hired us to paint walls and trim and add an accent wall in her home in Water's Edge at Colony Lakes. She said she was happy with it and would recommend us to friends and family. A project like this typically runs $700–$900.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Walls, trim and an accent wall"
+    },
+    {
+      "label": "How she found us",
+      "value": "Facebook"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$700–$900 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Karmyn found us on Facebook. Her home is in Water's Edge at Colony Lakes in Missouri City.",
+    "We painted the walls and trim, and added an accent wall.",
+    "An accent wall is one of the least expensive ways to change how a room feels. It's one wall in a bolder color than the rest.",
+    "Karmyn's verdict: \"I am happy with it.\" She told us she would recommend us to friends and family."
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint accent walls?",
+      "a": "Yes. We added an accent wall in Karmyn's home as part of a walls and trim project."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

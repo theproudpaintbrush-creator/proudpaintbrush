@@ -1,0 +1,56 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Ed, old testimonials page)",
+      "QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Neighborhood (county lookup found no match for the address)",
+      "QuickBooks shows $598, which looks like part of the job. What was the full scope and rough price?",
+      "Which video ID is Ed's?"
+    ]
+  },
+  "slug": "ed-richmond-exterior-carpentry-repairs",
+  "title": "Exterior Painting, Carpentry and Door Repairs, Richmond | Proud Paintbrush",
+  "metaDescription": "Case study: Ed's Richmond home with exterior painting, carpentry repairs, door adjustments and detail work. \"They really made this house look perfect.\"",
+  "h1": "Ed's Exterior Painting and Carpentry Repairs in Richmond",
+  "neighborhood": "Richmond",
+  "city": "Richmond, TX",
+  "completed": "March 2024",
+  "date": "2024-03-08",
+  "services": [
+    "Exterior Painting",
+    "Carpentry Repairs",
+    "Door Adjustments"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "richmond"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "Ed hired us for exterior painting at his Richmond home, along with carpentry repairs, door adjustments and other detail work, including installing curtains. His verdict: \"They really made this house look perfect.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Exterior painting, carpentry repairs, door adjustments and detail work"
+    }
+  ],
+  "narrative": [
+    "Ed's project in Richmond was more than paint. Along with exterior painting, he needed carpentry repairs, door adjustments and other small fixes done.",
+    "We handled the repairs and adjustments, painted, and took care of detail work like installing curtains.",
+    "Ed's words: \"They really made this house look perfect.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you handle small repairs along with painting?",
+      "a": "Yes. On Ed's home we did carpentry repairs, door adjustments and other detail work as part of the job."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

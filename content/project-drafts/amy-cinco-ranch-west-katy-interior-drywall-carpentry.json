@@ -1,0 +1,63 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Jul 2026 (Amy Ashworth)",
+      "Neighborhood: Fort Bend CAD (Cinco Ranch West)",
+      "Possible video 5EHTLQCh5tM 'Amy · Kitchen Painting', unconfirmed"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Is the 'Amy · Kitchen Painting' video this Amy?",
+      "What drywall and carpentry was done, and in which rooms?",
+      "Colors and products"
+    ]
+  },
+  "slug": "amy-cinco-ranch-west-katy-interior-drywall-carpentry",
+  "title": "Interior Painting, Drywall and Carpentry, Cinco Ranch West, Katy | Proud Paintbrush",
+  "metaDescription": "Case study: Amy's interior painting with drywall and carpentry work in Cinco Ranch West, Katy.",
+  "h1": "Amy's Interior Painting, Drywall and Carpentry in Cinco Ranch West, Katy",
+  "neighborhood": "Cinco Ranch West",
+  "city": "Katy, TX",
+  "completed": "July 2026",
+  "date": "2026-07-16",
+  "services": [
+    "Interior Painting",
+    "Drywall Services",
+    "Carpentry"
+  ],
+  "kind": "interior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/drywall-repair",
+    "/interior-painting/finish-carpentry"
+  ],
+  "summary": "Amy hired us for a large interior project at her home in Cinco Ranch West: drywall work, carpentry and interior painting, all done by one crew. A project like this typically runs $12,500–$14,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Drywall, carpentry and interior painting"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$12,500–$14,000 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Amy's home is in Cinco Ranch West in Katy.",
+    "Her project combined three trades: drywall, carpentry and interior painting. We handled all three, so there was no waiting between contractors.",
+    "TODO: add room-by-room details and Amy's quote."
+  ],
+  "faqs": [
+    {
+      "q": "Can one crew do drywall, carpentry and painting?",
+      "a": "Yes. On Amy's home in Cinco Ranch West we handled all three."
+    }
+  ],
+  "photos": [],
+  "products": []
+}
