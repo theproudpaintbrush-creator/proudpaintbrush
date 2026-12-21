@@ -20,6 +20,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 | sbTOOc-S7nE | (Edwin) | Ed Hill (confirmed) | Edwin Hill, exterior painting + curtains, Mar 2024, Del Webb, Richmond | ed-del-webb-richmond-exterior-carpentry-repairs |
 | bzbgrgyHxow | (Clemment) | Clement (confirmed) | Clemment Dennar, cabinets, Mar 2024 (DripJobs #564221), Ashford Lakes, Sugar Land | clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing |
+| 6P4_4GHaYP8 | | Mr. & Mrs. Gomez | Interior walls Nov 2023 + exterior and side door Aug 2025, The Orchard, Sugar Land | gomez-the-orchard-sugar-land-exterior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
 > I think you did fantastic. And what I really love about your service is that from the very beginning, you let me know what was going to happen, when it was going to happen. You told me what day you're coming, what time you'd be here. You told me minutes out that you're going to be here... I love all that that you do and I appreciate all your efforts.
@@ -93,3 +94,6 @@ Pricing competitive; punctual; communication amazing; attention to detail. "I ca
 Found us: returning client. "We like the job you did the first time. Fantastic, fantastic."
 Did everything promised: "Oh yes, you sure did. You came back to follow up too."
 Recommend: "I will tell them if they need somebody to do the job... calling you."
+
+## 6P4_4GHaYP8: Mr. & Mrs. Gomez, The Orchard (transcript from owner)
+Found us: Google. Did everything promised: "Yes, you did. And more." Recommend: "Most definitely. Yes, we would."

@@ -97,11 +97,11 @@ Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Ol
 ## gomez-the-orchard-sugar-land-exterior
 **The Gomez Family's Exterior Repaint in The Orchard, Sugar Land**
 
-Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez), not yet transcribed; QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration
+Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Transcribe the Gomez video (6P4_4GHaYP8): confirm it's from the 2025 exterior job and pull a quote (queued for the nightly run)
+- [ ] Was the video filmed after the 2025 exterior job? (transcript doesn't say)
 
 ## hassan-sugar-land-fence-staining-wrought-iron
 **Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land**
