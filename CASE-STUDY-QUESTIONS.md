@@ -14,7 +14,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 0 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land](#hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
-| 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
+| 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 2 |
 | 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 3 |
 | 11 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
 | 12 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
@@ -113,10 +113,11 @@ Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025
 ## jason-katy-front-door-refinishing
 **Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy**
 
-Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision)
+Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision); Owner: door jobs fall under the $1,950 minimum; before photo
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
+- [ ] Add after photos (1 before photo so far)
 - [ ] Door material, stain/paint color and products
 
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild

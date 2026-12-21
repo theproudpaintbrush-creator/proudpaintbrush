@@ -4,10 +4,11 @@
     "sources": [
       "Google review (Jason Ceyanes)",
       "QuickBooks invoice Dec 2025",
-      "Neighborhood: Fort Bend CAD property record (subdivision)"
+      "Neighborhood: Fort Bend CAD property record (subdivision)",
+      "Owner: door jobs fall under the $1,950 minimum; before photo"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Add after photos (1 before photo so far)",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Door material, stain/paint color and products"
     ]
@@ -31,7 +32,7 @@
     "/exterior-painting",
     "/exterior-painting#add-ons"
   ],
-  "summary": "Jason's front door in Katy was badly sun-damaged. He wanted it refinished as a surprise for his wife, so we scheduled the work while they were traveling. When they got home, the door looked brand new. Refinishing a front door typically runs $500–$700 per side.",
+  "summary": "Jason's front door in Katy was badly sun-damaged. He wanted it refinished as a surprise for his wife, so we scheduled the work while they were traveling. When they got home, the door looked brand new. A job like this falls under our $1,950 project minimum.",
   "facts": [
     {
       "label": "Problem",
@@ -42,8 +43,8 @@
       "value": "Done while the homeowners were away, as a surprise"
     },
     {
-      "label": "Typical investment",
-      "value": "$500–$700 per side"
+      "label": "Investment",
+      "value": "Falls under our $1,950 project minimum"
     }
   ],
   "narrative": [
@@ -60,8 +61,18 @@
     {
       "q": "Can you work while I'm away?",
       "a": "Yes. For Jason we scheduled the door while he and his wife were traveling."
+    },
+    {
+      "q": "Is there a minimum for a small job like a front door?",
+      "a": "Yes. A single front door falls under our $1,950 project minimum."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/jason-katy-front-door-before.webp",
+      "alt": "Wood front door with wrought iron glass insert and a wreath, before refinishing, in Katy, TX",
+      "caption": "Before: the sun-damaged front door"
+    }
+  ],
   "products": []
 }
