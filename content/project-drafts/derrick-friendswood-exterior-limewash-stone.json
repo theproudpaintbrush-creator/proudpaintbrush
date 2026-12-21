@@ -7,9 +7,7 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Friendswood isn't one of the site's city pages - confirm you want it shown",
       "What was the 'Additional Painting' line?",
       "Limewash product and colors"
     ]
@@ -18,7 +16,7 @@
   "title": "Exterior Repaint and Limewashed Stone, Friendswood | Proud Paintbrush",
   "metaDescription": "Case study: the McCain family's Friendswood exterior repainted and the stone limewashed for an updated look.",
   "h1": "The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood",
-  "neighborhood": "TODO",
+  "neighborhood": "Friendswood",
   "city": "Friendswood, TX",
   "completed": "March 2025",
   "date": "2025-03-07",

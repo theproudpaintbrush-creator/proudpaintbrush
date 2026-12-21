@@ -8,9 +8,7 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Confirm the 77055 area name (Spring Branch?) and whether to tag the west-houston city page",
       "Jul 2026 invoice: was this a second phase or a separate job?"
     ]
   },
@@ -18,7 +16,7 @@
   "title": "Exterior Repaint and Siding Repair in Houston | Proud Paintbrush",
   "metaDescription": "Case study: Satrice's Houston home exterior repainted with siding repairs, a color sample approved on the house first, and a two-step final walkthrough.",
   "h1": "Satrice's Exterior Repaint and Siding Repair in Houston",
-  "neighborhood": "TODO",
+  "neighborhood": "Houston",
   "city": "Houston, TX",
   "completed": "June 2025",
   "date": "2025-06-15",
@@ -28,9 +26,7 @@
     "Color Consultation"
   ],
   "kind": "exterior",
-  "cities": [
-    "west-houston"
-  ],
+  "cities": [],
   "servicePaths": [
     "/exterior-painting"
   ],

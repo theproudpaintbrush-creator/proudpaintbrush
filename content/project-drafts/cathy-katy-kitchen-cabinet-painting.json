@@ -7,7 +7,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Cabinet color and products"
     ]
@@ -16,7 +15,7 @@
   "title": "Kitchen and Cabinet Painting in Katy | Proud Paintbrush",
   "metaDescription": "Case study: Cathy's whole Katy kitchen painted, cabinets included, with new pulls installed. Finished in a little over a week.",
   "h1": "Cathy's Kitchen and Cabinet Painting in Katy",
-  "neighborhood": "TODO",
+  "neighborhood": "Katy",
   "city": "Katy, TX",
   "completed": "January 2025",
   "date": "2025-01-23",
