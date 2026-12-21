@@ -236,11 +236,11 @@ Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Ol
 ## nehemiah-community-church-sugar-land-exterior
 **Nehemiah Community Church: Exterior Painting in Sugar Land**
 
-Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name
+Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] When was the job, and roughly what did it cost (for a price range)?
+- [ ] Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?
 - [ ] What interior work was done?
 - [ ] Confirm the church is OK being featured
 

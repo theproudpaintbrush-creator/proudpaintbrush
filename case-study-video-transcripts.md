@@ -7,6 +7,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | 5rhZR2sQC2g | It Was Fantastic! | Morris (first name) | Probably Morris Lasris, Missouri City (old testimonials page: Olympic Village, exterior + carpentry); QuickBooks Aug 2024 carpentry repairs | (none yet) |
 | 3rIAxmF9ow0 | You Did Awesome! | Jeff Durlein (confirmed) | Sugar Creek, Sugar Land: stucco exterior + interior rebuild | jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild |
 | -bnDu_8HApE | January 8, 2026 | Dr. Tepper | Eric Tepper, exterior, Avalon at Riverstone, Dec 2025 | tepper-avalon-riverstone-sugar-land-exterior |
+| a20JwINRrNc | October 6, 2025 | Herman & Lesty | Herman Rodriguez, exterior, Sep 2025, Houston 77004 (outside service area; old page said Sugar Land) | none (out of area) |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -25,3 +26,8 @@ Recommend score: 10.
 ## -bnDu_8HApE: Dr. Tepper (transcript from owner)
 > You guys did great.
 Did everything promised: "Absolutely." Found us: "from my neighbor who was having his house painted" (we were painting the house down the street). Recommend: "Without reservation."
+
+## a20JwINRrNc: Herman & Lesty (transcript from owner)
+Found us: "from Google review. You guys had some really good reviews online."
+Did everything promised: "Yes. Actually, looks great." Recommend: "100%. Yes."
+QuickBooks: Herman Rodriguez, exterior painting, Sep 2025, Houston 77004, outside the service area, so no draft.
