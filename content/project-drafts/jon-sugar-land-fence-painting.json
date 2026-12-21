@@ -1,0 +1,74 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Apr 27, 2026: Exterior Painting Services $1,100, Additional Color $99, Exterior Painting Services $299; total $1,498",
+      "Google Drive: Jobsite Media/Portfolio/Fences/2026/\"Patterson Crossing Ln, Sugar Land\" (5 files). The folder is in Fences, so this draft calls it fence painting.",
+      "Neighborhood: Fort Bend CAD search found no match for the address; city only"
+    ],
+    "todo": [
+      "Photos: none used. The only real job photo in the Drive folder (sugar-land-tx-fence-painting.jpg) is HEIC and could not be converted here; the other 4 files are screenshots renamed with other city names (Katy, Richmond, Missouri City, Rosenberg). Please export the HEIC as JPG, and add a before photo if you have one.",
+      "Confirm this was fence painting (the invoice lines just say Exterior Painting Services). Paint or stain? About how many feet of fence?",
+      "What was the second exterior line ($299)? Gate, extra section, the other side of the fence, something else?",
+      "The invoice has an Additional Color line: which two colors, and where did each go?",
+      "Which subdivision is the home in? (Fort Bend CAD lookup found no match)",
+      "Did Jon leave a review or video?"
+    ]
+  },
+  "slug": "jon-sugar-land-fence-painting",
+  "title": "Fence Painting in Two Colors, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Jon's fence painting project in Sugar Land, finished in two colors in April 2026.",
+  "h1": "Jon's Fence Painting in Sugar Land",
+  "neighborhood": "Sugar Land",
+  "city": "Sugar Land, TX",
+  "completed": "April 2026",
+  "date": "2026-04-27",
+  "services": [
+    "Fence Painting"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting#add-ons"
+  ],
+  "summary": "Jon hired us to paint the fence at his home in Sugar Land, using two colors. It was a small, focused exterior job. A job like this falls under our $1,950 project minimum.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Fence painting"
+    },
+    {
+      "label": "Colors",
+      "value": "Two colors"
+    },
+    {
+      "label": "Investment",
+      "value": "Falls under our $1,950 project minimum"
+    }
+  ],
+  "narrative": [
+    "Jon's home is in Sugar Land. In April 2026 he asked us to paint his fence.",
+    "He chose two colors for the job, so the work included a second color on top of the base fence painting.",
+    "There was also a smaller add-on to the exterior scope, finished in the same visit.",
+    "Fences take a beating from Sugar Land's sun and humidity, and a fresh finish makes the whole yard look cared for."
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint fences in Sugar Land?",
+      "a": "Yes. Jon's fence in Sugar Land is one of the fence jobs we finished in 2026."
+    },
+    {
+      "q": "Can a fence be painted in two colors?",
+      "a": "Yes. Jon chose two colors for his fence. A second color is a small add-on to the price."
+    },
+    {
+      "q": "Is there a minimum for small jobs like a fence?",
+      "a": "Yes. Jon's fence job fell under our $1,950 project minimum."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

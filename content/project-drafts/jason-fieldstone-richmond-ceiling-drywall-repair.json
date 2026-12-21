@@ -1,0 +1,98 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Apr 9, 2026 (Drywall Services $740; Interior Painting Services $143; Interior Painting Services 2 x $80 = $160)",
+      "Neighborhood: Fort Bend CAD property record (subdivision Fieldstone Sec 5)",
+      "Photos: Google Drive folder \"Barchan Point Way, Richmond\" (matches the QuickBooks address), uploaded Apr 18, 2026 (22 HEIC + 1 jpg)"
+    ],
+    "todo": [
+      "What caused the ceiling damage around the vent (a leak, condensation)?",
+      "What were the two painting lines ($143 and 2 x $80)? Doors? The photos show at least one interior door painted.",
+      "Was the ceiling texture matched, and was the whole ceiling repainted or only the repair?",
+      "Colors and products?",
+      "Did the customer leave a review or video?"
+    ]
+  },
+  "slug": "jason-fieldstone-richmond-ceiling-drywall-repair",
+  "title": "Ceiling Drywall Repair and Painting in Fieldstone, Richmond | Proud Paintbrush",
+  "metaDescription": "Case study: a damaged ceiling around an air vent repaired and repainted in Jason's home in Fieldstone, Richmond, plus interior door painting.",
+  "h1": "Jason's Ceiling Repair and Door Painting in Fieldstone, Richmond",
+  "neighborhood": "Fieldstone",
+  "city": "Richmond, TX",
+  "completed": "April 2026",
+  "date": "2026-04-09",
+  "services": [
+    "Drywall Repair",
+    "Ceiling Painting",
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "richmond"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/drywall-repair",
+    "/interior-painting/ceiling-painting"
+  ],
+  "summary": "The ceiling around an air vent in Jason's home in Fieldstone, Richmond, was damaged and stained. We repaired the drywall, finished it and painted, and painted interior doors as well. A small job like this falls under our $1,950 project minimum.",
+  "facts": [
+    {
+      "label": "Problem",
+      "value": "Damaged, discolored ceiling around an air vent"
+    },
+    {
+      "label": "Our scope",
+      "value": "Drywall repair, ceiling painting and interior painting"
+    },
+    {
+      "label": "Investment",
+      "value": "Falls under our $1,950 project minimum"
+    }
+  ],
+  "narrative": [
+    "Jason's home is in Fieldstone, a neighborhood in Richmond. The ceiling around one of the air vents near the kitchen was damaged, with a large discolored patch spreading out from the vent opening.",
+    "Most of the work was drywall. With the vent cover off, the damaged area was patched and covered in joint compound so it would blend with the rest of the ceiling.",
+    "We covered the kitchen island in plastic and painted the ceiling. In the after photo the patch around the vent is gone.",
+    "We also painted interior doors. One door had marks on its lower panel; after painting it is clean and white again."
+  ],
+  "faqs": [
+    {
+      "q": "Can you fix a stained, damaged ceiling around an air vent?",
+      "a": "Yes. For Jason we repaired the drywall around the vent, finished it and painted the ceiling."
+    },
+    {
+      "q": "Do you take small repair jobs?",
+      "a": "Yes, though they fall under our $1,950 project minimum. Jason's ceiling repair and door painting is an example."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/jason-fieldstone-ceiling-before.webp",
+      "alt": "Damaged, discolored ceiling patch around an air vent opening in a home in Richmond, TX",
+      "caption": "Before: the damaged ceiling around the vent"
+    },
+    {
+      "src": "/images/projects/jason-fieldstone-ceiling-during.webp",
+      "alt": "Fresh joint compound over a ceiling repair next to an open air vent in Richmond, TX",
+      "caption": "During: joint compound over the repair"
+    },
+    {
+      "src": "/images/projects/jason-fieldstone-ceiling-after.webp",
+      "alt": "Smooth, evenly painted ceiling around an air vent opening in a kitchen in Richmond, TX",
+      "caption": "After: the repaired and painted ceiling"
+    },
+    {
+      "src": "/images/projects/jason-fieldstone-door-before.webp",
+      "alt": "White interior door with marks on its lower panel before painting in Richmond, TX",
+      "caption": "Before: marks on an interior door"
+    },
+    {
+      "src": "/images/projects/jason-fieldstone-door-after.webp",
+      "alt": "Freshly painted white two-panel interior door in Richmond, TX",
+      "caption": "After: the door, freshly painted"
+    }
+  ],
+  "products": []
+}
