@@ -15,7 +15,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 0 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land](#hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
 | 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 2 |
-| 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 3 |
+| 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 0 |
 | 11 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
 | 12 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
 | 13 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
@@ -114,12 +114,9 @@ Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhoo
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
 **Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land**
 
-Sources: Google review (Jeff Deurlein); QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job)
+Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job); Owner: interior = kitchen, living room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k
 
 - [ ] Photos (2–6 before/after)
-- [ ] Confirm which rooms were rebuilt and how long it took
-- [ ] Plantation shutters: did we install them ourselves?
-- [ ] The stucco exterior isn't in QuickBooks: when was it done and roughly what did it cost (for the price range)?
 
 ## joey-rivers-edge-richmond-exterior-siding
 **Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond**
