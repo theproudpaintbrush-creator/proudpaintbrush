@@ -12,7 +12,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
 | 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 1 |
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
-| 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 1 |
+| 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 0 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land](#hassan-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
 | 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
 | 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 3 |
@@ -97,11 +97,10 @@ Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Ol
 ## gomez-the-orchard-sugar-land-exterior
 **The Gomez Family's Exterior Repaint in The Orchard, Sugar Land**
 
-Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration
+Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration; Owner: video filmed in front of the finished 2025 exterior
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Was the video filmed after the 2025 exterior job? (transcript doesn't say)
 
 ## hassan-sugar-land-fence-staining-wrought-iron
 **Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land**

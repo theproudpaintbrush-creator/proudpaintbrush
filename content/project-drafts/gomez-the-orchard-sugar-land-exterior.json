@@ -5,12 +5,12 @@
       "Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner)",
       "QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door)",
       "Neighborhood: Fort Bend CAD (The Orchard)",
-      "Owner: side door; Sherwin-Williams Loxon + Duration"
+      "Owner: side door; Sherwin-Williams Loxon + Duration",
+      "Owner: video filmed in front of the finished 2025 exterior"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos (owner getting them)",
-      "Confirm the customer is OK being named by first name + neighborhood",
-      "Was the video filmed after the 2025 exterior job? (transcript doesn't say)"
+      "Confirm the customer is OK being named by first name + neighborhood"
     ]
   },
   "slug": "gomez-the-orchard-sugar-land-exterior",
@@ -76,7 +76,8 @@
   "videos": [
     {
       "youtubeId": "6P4_4GHaYP8",
-      "title": "The Gomez family's video testimonial: exterior repaint in The Orchard, Sugar Land"
+      "title": "The Gomez family's video testimonial: exterior repaint in The Orchard, Sugar Land",
+      "caption": "Mr. and Mrs. Gomez in front of their finished exterior in The Orchard."
     }
   ]
 }
