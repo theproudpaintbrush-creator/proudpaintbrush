@@ -211,6 +211,10 @@ const nextConfig: NextConfig = {
       { source: "/exterior-painting/fence-staining", destination: "/exterior-painting#add-ons", permanent: true },
       { source: "/exterior-painting/fence-staining/:city", destination: "/exterior-painting#add-ons", permanent: true },
       { source: "/pricing/fence-staining-prices", destination: "/exterior-painting#add-ons", permanent: true },
+
+      // ---- Dec 2026: West Houston project slugs corrected to the client's spelling (Gayle) ----
+      { source: "/projects/gail-west-houston-exterior-wood-repair", destination: "/projects/gayle-west-houston-exterior-wood-repair", permanent: true },
+      { source: "/projects/gail-west-houston-interior-restoration", destination: "/projects/gayle-west-houston-interior-restoration", permanent: true },
     ];
   },
 };
