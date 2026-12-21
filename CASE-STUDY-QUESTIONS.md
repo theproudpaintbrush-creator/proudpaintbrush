@@ -335,7 +335,7 @@ Sources: Video testimonial (Rebecca & Brandon, old testimonials page); Not found
 ## satrice-houston-exterior-siding-repair
 **Satrice's Exterior Repaint and Siding Repair in Houston**
 
-Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
+Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026; Photos: D:\TPP Job Photos\Exterior\2025-07-19 Houston (J117), Jul 19, 2025; owner confirmed it is Satrice's house; after photos only; house-number plaques blurred; photos with the customer and a second house in the same folder left out
 
 - [ ] Photos (2–6 before/after)
 - [ ] Jul 2026 invoice: was this a second phase or a separate job?

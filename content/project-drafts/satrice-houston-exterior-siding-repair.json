@@ -3,10 +3,10 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Satrice Morris)",
-      "QuickBooks invoices Jun 2025 + Jul 2026"
+      "QuickBooks invoices Jun 2025 + Jul 2026",
+      "Photos: D:\\TPP Job Photos\\Exterior\\2025-07-19 Houston (J117), Jul 19, 2025; owner confirmed it is Satrice's house; after photos only; house-number plaques blurred; photos with the customer and a second house in the same folder left out"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Jul 2026 invoice: was this a second phase or a separate job?",
       "Outside the service area: publish this one anyway, or drop it?"
     ]
@@ -73,6 +73,27 @@
       "a": "The crew lead walks the house with you on the last day to address any concerns, then the owner does a final inspection."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/satrice-houston-exterior-after-front.webp",
+      "alt": "Two-story home with light walls, dark brown columns and a dark garage door in Houston, TX",
+      "caption": "After: the front, with dark columns and garage door"
+    },
+    {
+      "src": "/images/projects/satrice-houston-exterior-after-side.webp",
+      "alt": "Light-colored stucco and lap siding with dark trim on the side of a two-story home in Houston, TX",
+      "caption": "After: stucco and siding on the side of the house"
+    },
+    {
+      "src": "/images/projects/satrice-houston-exterior-after-siding.webp",
+      "alt": "Repainted light lap siding and window trim along the side of a home in Houston, TX",
+      "caption": "After: lap siding along the side"
+    },
+    {
+      "src": "/images/projects/satrice-houston-exterior-after-back.webp",
+      "alt": "Back of a home with light lap siding, dark trim and a brick patio in Houston, TX",
+      "caption": "After: the back of the house"
+    }
+  ],
   "products": []
 }
