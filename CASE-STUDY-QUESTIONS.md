@@ -33,10 +33,10 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 25 | [Satrice's Exterior Repaint and Siding Repair in Houston](#satrice-houston-exterior-siding-repair) | Houston, TX | 2 |
 | 26 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
 | 27 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
-| 28 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 2 |
+| 28 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 4 |
 | 29 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 3 |
 | 30 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
-| 31 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
+| 31 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
 | 32 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
 | 33 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
@@ -318,11 +318,13 @@ Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional c
 ## shih-fen-riverstone-sugar-land-fence-doors-drywall
 **Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land**
 
-Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner); Old testimonials page (Shih Fen); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North)
+Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner); Old testimonials page (Shih Fen); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North); Photos: D:\TPP Job Photos\Misc\2024\20241115_143154.jpg, Nov 15, 2024 (GPS in Riverstone); owner asked to keep the homeowner in the photo
 
 - [ ] Photos (2–6 before/after)
 - [ ] The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?
 - [ ] What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice
+- [ ] Photos: only 1 so far (the stained fence with the homeowner). Add one more fence, door or drywall photo.
+- [ ] Check the homeowner is happy to have her photo on the website.
 
 ## steve-riverway-estates-sugar-land-interior-cabinets
 **Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land**
@@ -347,11 +349,12 @@ Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from
 ## travis-briarwood-crossing-rosenberg-interior
 **The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
 
-Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025
+Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025; Photos: D:\TPP Job Photos\_incoming\Download\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered
 
 - [ ] Photos (2–6 before/after)
 - [ ] Which rooms downstairs and upstairs? Colors and products
 - [ ] What is the '5 year warranty/paint upgrade'? Confirm wording for the page
+- [ ] Photos: all 4 are from during the job. Add finished after photos if you have them.
 
 ## vanessa-southwest-houston-interior-drywall
 **Vanessa's Interior Painting and Drywall Work in Southwest Houston**
