@@ -289,12 +289,12 @@ Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
 ## shih-fen-riverstone-sugar-land-fence-doors-drywall
 **Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land**
 
-Sources: Video testimonial (Shih Fen, old testimonials page); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North)
+Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner); Old testimonials page (Shih Fen); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?
-- [ ] What was the change order, and what caused the drywall repair?
+- [ ] What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice
 
 ## steve-riverway-estates-sugar-land-interior-cabinets
 **Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land**

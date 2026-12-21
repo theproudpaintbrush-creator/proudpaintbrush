@@ -2,7 +2,8 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Shih Fen, old testimonials page)",
+      "Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner)",
+      "Old testimonials page (Shih Fen)",
       "QuickBooks invoice Nov 2024",
       "Neighborhood: Fort Bend CAD (Riverstone North)"
     ],
@@ -10,7 +11,7 @@
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
       "The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?",
-      "What was the change order, and what caused the drywall repair?"
+      "What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice"
     ]
   },
   "slug": "shih-fen-riverstone-sugar-land-fence-doors-drywall",
@@ -36,7 +37,7 @@
     "/exterior-painting/pressure-washing",
     "/interior-painting/drywall-repair"
   ],
-  "summary": "Shih Fen hired us to stain her fence and paint her front and back doors in Riverstone. Partway through, an interior repair came up, and we added a drywall repair to the job. Her reaction: \"You guys did more than that, more than I anticipated.\" A project like this typically runs $3,000–$3,500.",
+  "summary": "Shih Fen hired us to stain her fence and paint her front and back doors in Riverstone. At the last minute she asked us to fix something inside the house that her builder had never fixed, and we added a drywall repair and knocked it out quickly. On a scale of 1 to 10, she said: \"I was 10, then 20.\" A project like this typically runs $3,000–$3,500.",
   "facts": [
     {
       "label": "Outside",
@@ -44,7 +45,7 @@
     },
     {
       "label": "Inside",
-      "value": "Drywall repair added mid-project"
+      "value": "Last-minute drywall fix the builder never made"
     },
     {
       "label": "Typical investment",
@@ -53,13 +54,18 @@
   ],
   "narrative": [
     "Shih Fen's project in Riverstone started outside. We pressure washed and stained her fence, then painted her front and back doors, including the metal on the front door.",
-    "While we were there, an interior repair came up that she hadn't planned for. We added a drywall repair to the job and took care of it.",
-    "Her verdict: \"You guys did more than that, more than I anticipated.\""
+    "At the last minute, she asked whether we could fix something inside the house that her builder had never taken care of. We added a drywall repair to the job and knocked it out quickly.",
+    "Did we do everything we said we would? \"You guys did more than that, more than I anticipated.\"",
+    "On a scale of 1 to 10, how likely is she to recommend us? \"I was 10, then 20. I'm more than happy, seriously.\""
   ],
   "faqs": [
     {
       "q": "Can you add work in the middle of a project?",
-      "a": "Yes. On Shih Fen's job an interior drywall repair came up partway through, and we added it with a change order."
+      "a": "Yes. Shih Fen asked us at the last minute to fix something inside her house that her builder never fixed, and we added a drywall repair to the job."
+    },
+    {
+      "q": "Can you fix things a builder left undone?",
+      "a": "Often, yes. Shih Fen's builder never fixed a problem inside her house, so we repaired the drywall while we were there for her fence and doors."
     }
   ],
   "photos": [],

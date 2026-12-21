@@ -10,6 +10,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | a20JwINRrNc | October 6, 2025 | Herman & Lesty | Herman Rodriguez, exterior, Sep 2025, Houston 77004 (outside service area; old page said Sugar Land) | none (out of area) |
 | jF9-nlPZAYE | Beyond Expectations! | Michael | Old page: Sienna exterior; not in QuickBooks | michael-sienna-missouri-city-exterior |
 | B3mAxVXwDoM | March 14, 2025 | Eleanor | Eleanor Lopez, exterior, Sweetwater, Feb 2025 | eleanor-sweetwater-sugar-land-exterior |
+| SItjnyqD0o8 | She gave us a 20 out of 10! | Shih Fen | SHIHFEN LI, fence/doors/drywall, Riverstone North, Nov 2024 | shih-fen-riverstone-sugar-land-fence-doors-drywall |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -42,3 +43,8 @@ Recommend: "100%. Definitely." "If there's anybody that needs a paint job, you n
 ## B3mAxVXwDoM: Eleanor (transcript from owner)
 > We did a great job, thumbs up, two thumbs up.
 Found us: Sherwin-Williams ("they gave me your card"). Did everything promised: "Absolutely, and then more." Recommend: "100%."
+
+## SItjnyqD0o8: Shih Fen (transcript from owner)
+> Fantastic team ... a wonderful job for me.
+Scope: painted the door, stained the fence; last-minute fix inside the house "which doesn't get fixed with my builder", "knocked it out real quick."
+Did everything promised: "You guys did more than that, more than I anticipated." Recommend: "I was 10, then 20. I'm more than happy, seriously."
