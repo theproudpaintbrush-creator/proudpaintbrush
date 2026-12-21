@@ -4,13 +4,12 @@
     "sources": [
       "QuickBooks invoice Jul 2026 (Amy Ashworth)",
       "Neighborhood: Fort Bend CAD (Cinco Ranch West)",
-      "Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job)"
+      "Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job)",
+      "Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
-      "What drywall and carpentry was done? Kitchen only, or other rooms too?",
-      "Colors and products"
+      "What was the carpentry work? (optional)"
     ]
   },
   "slug": "amy-cinco-ranch-west-katy-kitchen-refresh",
@@ -23,6 +22,7 @@
   "date": "2026-07-16",
   "services": [
     "Kitchen Painting",
+    "Cabinet Painting",
     "Interior Painting",
     "Drywall Services",
     "Carpentry"
@@ -33,19 +33,24 @@
   ],
   "servicePaths": [
     "/interior-painting/kitchen-painting",
+    "/cabinet-painting",
     "/interior-painting",
     "/interior-painting/drywall-repair",
     "/interior-painting/finish-carpentry"
   ],
-  "summary": "Amy's kitchen in Cinco Ranch West hadn't been updated in more than 15 years. The paint was old, chipping and out of style. We did the drywall and carpentry work, then repainted. Her reaction: \"I did not know paint could make me so happy... I just walk in my kitchen and I just smile.\" A project like this typically runs $12,500–$14,000.",
+  "summary": "Amy's kitchen in Cinco Ranch West hadn't been updated in more than 15 years. The paint was old, chipping and out of style. After the old backsplash came out, we hung new sheetrock in its place, did the carpentry work, and painted the walls, trim and cabinets in three coordinated whites. Her reaction: \"I did not know paint could make me so happy... I just walk in my kitchen and I just smile.\" A project like this typically runs $12,500–$14,000.",
   "facts": [
     {
       "label": "Before",
       "value": "Kitchen paint 15+ years old: chipping and out of style"
     },
     {
-      "label": "Our scope",
-      "value": "Drywall, carpentry and interior painting"
+      "label": "Drywall",
+      "value": "New sheetrock where the old backsplash was removed"
+    },
+    {
+      "label": "Colors",
+      "value": "Site White walls, Extra White trim, Snowbound cabinets (Sherwin-Williams)"
     },
     {
       "label": "Extras",
@@ -58,25 +63,29 @@
   ],
   "narrative": [
     "Amy's home is in Cinco Ranch West in Katy. Her kitchen was, in her words, \"dated, and I mean dated, like 15-plus years.\" The paint was old, chipping and out of style.",
-    "Her project combined three trades: drywall, carpentry and painting. We handled all three, so there was no waiting between contractors.",
+    "When the old backsplash came off the wall, it left damaged drywall behind. We hung new sheetrock where the backsplash had been so the wall would be ready for whatever came next.",
+    "Then we painted the kitchen in three Sherwin-Williams whites that work together: Site White on the walls, Extra White on the trim, and Snowbound on the cabinets. Using a slightly different white on each surface keeps a white kitchen from looking flat.",
     "Amy says she can be \"a little picky on what I want.\" When she asked for small things beyond the agreed scope, the crew said yes. \"They didn't do it grudgingly. It was like, yes, yes, whatever you need.\"",
-    "She noticed the punctuality, the communication and the attention to detail, and said the pricing was competitive.",
     "The result: \"I never thought that something so little could be so big and such a mood changer... I just walk in my kitchen and I just smile.\""
   ],
   "faqs": [
     {
+      "q": "What happens to the wall when an old backsplash is removed?",
+      "a": "Removing tile usually tears up the drywall behind it. In Amy's kitchen we hung new sheetrock where the old backsplash had been."
+    },
+    {
+      "q": "What whites did you use in Amy's kitchen?",
+      "a": "Sherwin-Williams Site White on the walls, Extra White on the trim and Snowbound on the cabinets."
+    },
+    {
       "q": "Can fresh paint really update a dated kitchen?",
-      "a": "Often, yes. Amy's kitchen paint was 15-plus years old and out of style. After drywall, carpentry and paint, she said: \"I never thought that something so little could be so big.\""
-    },
-    {
-      "q": "Can one crew do drywall, carpentry and painting?",
-      "a": "Yes. On Amy's kitchen in Cinco Ranch West we handled all three."
-    },
-    {
-      "q": "What if I want small extras during the project?",
-      "a": "Ask. Amy asked for small things beyond the agreed scope, and the crew took care of them."
+      "a": "Often, yes. Amy's kitchen paint was 15-plus years old and out of style. Afterward she said: \"I never thought that something so little could be so big.\""
     }
   ],
   "photos": [],
-  "products": []
+  "products": [
+    "Sherwin-Williams Site White (SW 7070), walls",
+    "Sherwin-Williams Extra White (SW 7006), trim",
+    "Sherwin-Williams Snowbound (SW 7004), cabinets"
+  ]
 }

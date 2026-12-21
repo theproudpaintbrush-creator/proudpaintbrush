@@ -6,7 +6,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 
 | # | Draft | Location | Specific questions |
 |---|---|---|---|
-| 1 | [Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-kitchen-refresh) | Cinco Ranch West, Katy, TX | 2 |
+| 1 | [Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-kitchen-refresh) | Cinco Ranch West, Katy, TX | 1 |
 | 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
 | 3 | [Clement's Cabinet Painting in Sugar Land](#clement-sugar-land-cabinet-painting) | TODO, Sugar Land, TX | 3 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
@@ -41,12 +41,11 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 ## amy-cinco-ranch-west-katy-kitchen-refresh
 **Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy**
 
-Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job)
+Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job); Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] What drywall and carpentry was done? Kitchen only, or other rooms too?
-- [ ] Colors and products
+- [ ] What was the carpentry work? (optional)
 
 ## cathy-katy-kitchen-cabinet-painting
 **Cathy's Kitchen and Cabinet Painting in Katy**
