@@ -3,7 +3,7 @@
     "status": "draft - not published",
     "sources": [
       "Video testimonial sbTOOc-S7nE (Ed), not yet transcribed",
-      "QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains, $598 total)",
+      "QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page",
       "Neighborhood: owner (Del Webb)"
     ],
     "todo": [
@@ -32,15 +32,11 @@
   "servicePaths": [
     "/exterior-painting"
   ],
-  "summary": "Ed hired us for a small job at his home in Del Webb, Richmond: exterior painting, carpentry repairs, door adjustments and other detail work, including installing curtains. A job this size typically runs $500–$1,000. His verdict: \"They really made this house look perfect.\"",
+  "summary": "Ed hired us for a small job at his home in Del Webb, Richmond: exterior painting, carpentry repairs, door adjustments and other detail work, including installing curtains. His verdict: \"They really made this house look perfect.\"",
   "facts": [
     {
       "label": "Our scope",
       "value": "Exterior painting, carpentry repairs, door adjustments and detail work"
-    },
-    {
-      "label": "Typical investment",
-      "value": "$500–$1,000 for a small job like this"
     }
   ],
   "narrative": [
@@ -52,10 +48,6 @@
     {
       "q": "Do you handle small repairs along with painting?",
       "a": "Yes. On Ed's home we did carpentry repairs, door adjustments and other detail work as part of the job."
-    },
-    {
-      "q": "Do you take on small jobs?",
-      "a": "Yes. Ed's job in Del Webb was a small one, and we gave it the same care as a whole-house repaint."
     }
   ],
   "photos": [],

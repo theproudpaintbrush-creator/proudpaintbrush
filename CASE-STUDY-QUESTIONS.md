@@ -80,7 +80,7 @@ Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
 ## ed-del-webb-richmond-exterior-carpentry-repairs
 **Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
 
-Sources: Video testimonial sbTOOc-S7nE (Ed), not yet transcribed; QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains, $598 total); Neighborhood: owner (Del Webb)
+Sources: Video testimonial sbTOOc-S7nE (Ed), not yet transcribed; QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page; Neighborhood: owner (Del Webb)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
