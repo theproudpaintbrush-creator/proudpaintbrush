@@ -4,12 +4,13 @@
     "sources": [
       "Video testimonial (Karmyn, old testimonials page)",
       "QuickBooks invoice Aug 2024",
-      "Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)"
+      "Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)",
+      "Photos: CompanyCam project 69069128 (Aug 15, 2024)"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "The old testimonials page says Riverstone; county record says Water's Edge at Colony Lakes. Confirm",
-      "Which rooms? Accent wall color?"
+      "Which rooms? Accent wall color?",
+      "CompanyCam only has before photos (Aug 15, 2024 walkthrough). Any after photos of the bedroom and accent wall? Was the wall behind the bed the accent wall?"
     ]
   },
   "slug": "karmyn-colony-lakes-missouri-city-interior-accent-wall",
@@ -60,6 +61,17 @@
       "a": "Yes. We added an accent wall in Karmyn's home as part of a walls and trim project."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/karmyn-colony-lakes-missouri-city-before-bedroom-wall.webp",
+      "alt": "Bedroom with a sloped ceiling, a ceiling fan and a sleigh bed against a light-colored wall, before painting, in Missouri City, TX",
+      "caption": "Before: the bedroom before painting"
+    },
+    {
+      "src": "/images/projects/karmyn-colony-lakes-missouri-city-before-bedroom-sloped-ceiling.webp",
+      "alt": "Light-colored bedroom wall behind a sleigh bed under a sloped, textured ceiling, before painting, in Missouri City, TX",
+      "caption": "Before: the wall behind the bed, under the sloped ceiling"
+    }
+  ],
   "products": []
 }

@@ -19,14 +19,14 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 11 | [Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence](#jon-sugar-land-fence-staining) | Sugar Land, TX | 4 |
 | 12 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 2 |
 | 13 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
-| 14 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
+| 14 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 3 |
 | 15 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
 | 16 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
 | 17 | [Mrs. McMillan's Exterior Repaint in Sienna, Missouri City](#mcmillan-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 18 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
 | 19 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 20 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
-| 21 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 2 |
+| 21 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
 | 22 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 2 |
 | 23 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
 | 24 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
@@ -178,11 +178,12 @@ Sources: QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & bru
 ## karmyn-colony-lakes-missouri-city-interior-accent-wall
 **Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City**
 
-Sources: Video testimonial (Karmyn, old testimonials page); QuickBooks invoice Aug 2024; Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)
+Sources: Video testimonial (Karmyn, old testimonials page); QuickBooks invoice Aug 2024; Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes); Photos: CompanyCam project 69069128 (Aug 15, 2024)
 
 - [ ] Photos (2–6 before/after)
 - [ ] The old testimonials page says Riverstone; county record says Water's Edge at Colony Lakes. Confirm
 - [ ] Which rooms? Accent wall color?
+- [ ] CompanyCam only has before photos (Aug 15, 2024 walkthrough). Any after photos of the bedroom and accent wall? Was the wall behind the bed the accent wall?
 
 ## kerry-sugar-land-full-interior
 **Kerry's Full Interior Repaint in Sugar Land**
@@ -244,11 +245,12 @@ Sources: Google review (Morgan Fritchie); QuickBooks invoice Sep 2025; Neighborh
 ## morris-lake-olympia-missouri-city-exterior-carpentry
 **Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City**
 
-Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Old testimonials page (Morris, exterior painting and carpentry); QuickBooks invoice Aug 2024 (carpentry repairs only); Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)
+Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Old testimonials page (Morris, exterior painting and carpentry); QuickBooks invoice Aug 2024 (carpentry repairs only); Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia); Photos: CompanyCam project 69147031 (Aug 16, 2024)
 
 - [ ] Photos (2–6 before/after)
 - [ ] QuickBooks only shows $689 of carpentry repairs. When was the exterior painting, and roughly what did it cost?
 - [ ] What carpentry was repaired?
+- [ ] CompanyCam only has before photos (Aug 16, 2024): rotted wood at a patio cover corner and a damaged patio beam. Any after photos of the repaired and painted patio cover?
 
 ## nehemiah-community-church-sugar-land-exterior
 **Nehemiah Community Church: Exterior Painting in Sugar Land**
@@ -339,12 +341,12 @@ Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks i
 ## sue-ellen-austin-park-sugar-land-interior
 **Sue Ellen's Interior Repaint in Austin Park, Sugar Land**
 
-Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from owner); Old testimonials page (Sue Ellen); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park)
+Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from owner); Old testimonials page (Sue Ellen); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park); CompanyCam project 69399877: paint-can photos only. Duration Home interior satin, custom dark grey for a bedroom, label dated 11/14/23 (matches the Nov 2023 invoice)
 
 - [ ] Photos (2–6 before/after)
 - [ ] The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?
 - [ ] Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)
-- [ ] Colors and products
+- [ ] Colors (products found: Duration Home interior satin; a dark grey custom color in a bedroom)
 
 ## travis-briarwood-crossing-rosenberg-interior
 **The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
