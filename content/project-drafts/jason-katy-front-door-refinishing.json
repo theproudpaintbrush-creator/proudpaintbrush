@@ -5,10 +5,10 @@
       "Google review (Jason Ceyanes)",
       "QuickBooks invoice Dec 2025",
       "Neighborhood: Fort Bend CAD property record (subdivision)",
-      "Owner: door jobs fall under the $1,950 minimum; before photo"
+      "Owner: door jobs fall under the $1,950 minimum; before photo",
+      "Photos: Google Drive Jobsite Media/Portfolio/Interior/2026/falling water (matches the QuickBooks address on Falling Water Ln), Jan 2026"
     ],
     "todo": [
-      "Add after photos (1 before photo so far)",
       "Stain color and products (optional)"
     ]
   },
@@ -31,11 +31,11 @@
     "/exterior-painting",
     "/exterior-painting#add-ons"
   ],
-  "summary": "Jason's front door in Katy was badly sun-damaged. He wanted it refinished as a surprise for his wife, so we scheduled the work while they were traveling. When they got home, the door looked brand new. A job like this falls under our $1,950 project minimum.",
+  "summary": "Jason's wood double front doors in Katy were badly sun-damaged: bleached and blotchy. He wanted it refinished as a surprise for his wife, so we scheduled the work while they were traveling. When they got home, the doors looked brand new. A job like this falls under our $1,950 project minimum.",
   "facts": [
     {
       "label": "Problem",
-      "value": "Badly sun-damaged wood front door"
+      "value": "Sun-damaged wood double front doors"
     },
     {
       "label": "Scheduling",
@@ -47,9 +47,9 @@
     }
   ],
   "narrative": [
-    "Texas sun is hard on a wood front door, and Jason's had taken a beating.",
-    "He wanted the door fixed, and he wanted it to be a surprise for his wife. We scheduled the work for while the two of them were traveling.",
-    "We refinished the door while they were away. When they got home, it looked brand new.",
+    "Texas sun is hard on a wood front door, and Jason's double doors on Falling Water in Katy had taken a beating. The finish was bleached and blotchy across both doors.",
+    "He wanted the doors fixed, and he wanted it to be a surprise for his wife. We scheduled the work for while the two of them were traveling.",
+    "We taped off every pane of glass and refinished both doors, inside and out, in a dark stain. When they got home, the doors looked brand new.",
     "Jason said: \"Their professionalism throughout the process, from the initial quote through the finished project, was amazing.\""
   ],
   "faqs": [
@@ -69,8 +69,23 @@
   "photos": [
     {
       "src": "/images/projects/jason-katy-front-door-before.webp",
-      "alt": "Stained wood front door with wrought iron glass insert and a wreath, before refinishing, in Katy, TX",
-      "caption": "Before: the sun-damaged front door"
+      "alt": "Sun-faded and blotchy wood double front doors before refinishing in Katy, TX",
+      "caption": "Before: the sun had bleached and blotched both doors"
+    },
+    {
+      "src": "/images/projects/jason-katy-front-door-during.webp",
+      "alt": "Painter applying dark stain to a wood double front door with the glass taped off in Katy, TX",
+      "caption": "During: glass taped off, dark stain going on"
+    },
+    {
+      "src": "/images/projects/jason-katy-front-door-after.webp",
+      "alt": "Wood double front doors refinished in a dark stain on a brick home in Katy, TX",
+      "caption": "After: both doors refinished in a dark stain"
+    },
+    {
+      "src": "/images/projects/jason-katy-front-door-after-inside.webp",
+      "alt": "Refinished dark-stained wood double doors seen from inside the entry in Katy, TX",
+      "caption": "After, from inside the entry"
     }
   ],
   "products": []

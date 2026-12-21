@@ -14,14 +14,14 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 0 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land](#hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
-| 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 2 |
+| 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
 | 10 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 0 |
 | 11 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
 | 12 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
 | 13 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
 | 14 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
 | 15 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
-| 16 | [Mrs. McMillan's Exterior Repaint in Sienna, Missouri City](#mcmillan-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
+| 16 | [Mrs. McMillan's Exterior Repaint in Sienna, Missouri City](#mcmillan-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 17 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
 | 18 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 19 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
@@ -105,10 +105,9 @@ Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025
 ## jason-katy-front-door-refinishing
 **Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy**
 
-Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision); Owner: door jobs fall under the $1,950 minimum; before photo
+Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision); Owner: door jobs fall under the $1,950 minimum; before photo; Photos: Google Drive Jobsite Media/Portfolio/Interior/2026/falling water (matches the QuickBooks address on Falling Water Ln), Jan 2026
 
 - [ ] Photos (2–6 before/after)
-- [ ] Add after photos (1 before photo so far)
 - [ ] Stain color and products (optional)
 
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
@@ -169,11 +168,12 @@ Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillip
 ## mcmillan-sienna-missouri-city-exterior
 **Mrs. McMillan's Exterior Repaint in Sienna, Missouri City**
 
-Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)
+Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing); Photos: Google Drive Jobsite Media/Portfolio/Exterior/Five Oaks Ct (matches the QuickBooks address), Mar 18, 2026
 
 - [ ] Photos (2–6 before/after)
 - [ ] Siding type, colors, repairs
-- [ ] Which video ID is Mrs. McMillan's?
+- [ ] Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)
+- [ ] A before photo, if you have one (optional)
 
 ## mei-sugar-land-exterior-repaint
 **Mei's Exterior Repaint in Sugar Land**

@@ -4,12 +4,13 @@
     "sources": [
       "Video testimonial (Mrs. McMillan, old testimonials page)",
       "QuickBooks invoice Mar 2026",
-      "Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)"
+      "Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)",
+      "Photos: Google Drive Jobsite Media/Portfolio/Exterior/Five Oaks Ct (matches the QuickBooks address), Mar 18, 2026"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Siding type, colors, repairs",
-      "Which video ID is Mrs. McMillan's?"
+      "Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)",
+      "A before photo, if you have one (optional)"
     ]
   },
   "slug": "mcmillan-sienna-missouri-city-exterior",
@@ -56,6 +57,27 @@
       "a": "Yes. Mrs. McMillan's home in Sienna's Village of Shipmans Landing is one of several Sienna exteriors we've painted."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-back-siding-trim.webp",
+      "alt": "Back of a two-story brick and lap-siding home with freshly painted white siding and trim in Sienna, Missouri City, TX",
+      "caption": "After: siding and trim on the back of the house"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-front-brick-white-trim.webp",
+      "alt": "Two-story brick home with freshly painted white trim, gutters and siding in Sienna, Missouri City, TX",
+      "caption": "After: white trim and gutters against the brick"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-upper-siding-eaves.webp",
+      "alt": "Freshly painted upper lap siding, eaves and window trim on a brick home in Missouri City, TX",
+      "caption": "After: upper siding, eaves and window trim"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-side-door.webp",
+      "alt": "Freshly painted white side door and trim set in red brick in Missouri City, TX",
+      "caption": "After: the side door and door trim"
+    }
+  ],
   "products": []
 }
