@@ -32,7 +32,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 24 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 2 |
 | 25 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 3 |
 | 26 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
-| 27 | [Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land](#tepper-avalon-riverstone-sugar-land-exterior) | Avalon at Riverstone, Sugar Land, TX | 2 |
+| 27 | [Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land](#tepper-avalon-riverstone-sugar-land-exterior) | Avalon at Riverstone, Sugar Land, TX | 1 |
 | 28 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
 | 29 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 4 |
 | 30 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
@@ -310,12 +310,11 @@ Sources: Video testimonial (Sue Ellen, old testimonials page); QuickBooks invoic
 ## tepper-avalon-riverstone-sugar-land-exterior
 **Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land**
 
-Sources: Video testimonial (Dr. Tepper, old testimonials page); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone)
+Sources: Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] Siding/trim materials, colors and any repairs
-- [ ] Which video ID is Dr. Tepper's?
 
 ## travis-briarwood-crossing-rosenberg-interior
 **The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**

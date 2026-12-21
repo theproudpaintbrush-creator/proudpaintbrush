@@ -2,15 +2,14 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Dr. Tepper, old testimonials page)",
+      "Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner)",
       "QuickBooks invoice Dec 2025",
       "Neighborhood: Fort Bend CAD (Avalon at Riverstone)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Siding/trim materials, colors and any repairs",
-      "Which video ID is Dr. Tepper's?"
+      "Siding/trim materials, colors and any repairs"
     ]
   },
   "slug": "tepper-avalon-riverstone-sugar-land-exterior",
@@ -31,7 +30,7 @@
   "servicePaths": [
     "/exterior-painting"
   ],
-  "summary": "Dr. Tepper hired us to repaint the exterior of his home in Avalon at Riverstone after a neighbor referred us. His review of the finished job: \"You guys did great.\" An exterior like this typically runs $10,000–$12,500.",
+  "summary": "Dr. Tepper hired us to repaint the exterior of his home in Avalon at Riverstone. He found us because we were painting a neighbor's house down the street. His verdict: \"You guys did great.\" Would he recommend us? \"Without reservation.\" An exterior like this typically runs $10,000–$12,500.",
   "facts": [
     {
       "label": "Our scope",
@@ -39,7 +38,7 @@
     },
     {
       "label": "How he found us",
-      "value": "Referral from a neighbor"
+      "value": "Saw us painting a neighbor's house down the street"
     },
     {
       "label": "Typical investment",
@@ -47,14 +46,15 @@
     }
   ],
   "narrative": [
-    "Dr. Tepper's home is in Avalon at Riverstone, one of the Riverstone neighborhoods in Sugar Land. He found us the way a lot of our Riverstone clients do: a neighbor had used us and passed our name along.",
-    "We repainted the exterior of the house.",
-    "When we asked whether we had done everything we said we would, his answer was simple: \"You guys did great.\""
+    "Dr. Tepper's home is in Avalon at Riverstone in Sugar Land. He found us the way a lot of our Riverstone clients do: we were painting his neighbor's house just down the street.",
+    "We repainted the exterior of his house.",
+    "When we asked whether we did everything we said we would, he said: \"Absolutely.\" His overall verdict: \"You guys did great.\"",
+    "Asked how likely he'd be to recommend us to friends, his answer was: \"Without reservation.\""
   ],
   "faqs": [
     {
       "q": "Do you paint homes in Riverstone?",
-      "a": "Yes. Dr. Tepper's home in Avalon at Riverstone is one of several Riverstone exteriors we've painted, and many of those clients were referred by neighbors."
+      "a": "Yes. Dr. Tepper's home in Avalon at Riverstone is one of several Riverstone exteriors we've painted. He found us while we were painting a neighbor's house down the street."
     }
   ],
   "photos": [],

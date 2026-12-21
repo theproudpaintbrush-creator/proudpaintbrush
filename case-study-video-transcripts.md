@@ -6,6 +6,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 |---|---|---|---|---|
 | 5rhZR2sQC2g | It Was Fantastic! | Morris (first name) | Probably Morris Lasris, Missouri City (old testimonials page: Olympic Village, exterior + carpentry); QuickBooks Aug 2024 carpentry repairs | (none yet) |
 | 3rIAxmF9ow0 | You Did Awesome! | Jeff Durlein (confirmed) | Sugar Creek, Sugar Land: stucco exterior + interior rebuild | jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild |
+| -bnDu_8HApE | January 8, 2026 | Dr. Tepper | Eric Tepper, exterior, Avalon at Riverstone, Dec 2025 | tepper-avalon-riverstone-sugar-land-exterior |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -20,3 +21,7 @@ Found us: networking group (BNI). Would recommend: "Oh, absolutely."
 Found us: "I did a Google search and found wonderful reviews."
 > Your team was fantastic with all of my pickiness and pivoting when necessary, and they worked around us and our stuff and helped us stay out of the way, so it was a really amazing experience, as good as it can be when your entire house is being painted.
 Recommend score: 10.
+
+## -bnDu_8HApE: Dr. Tepper (transcript from owner)
+> You guys did great.
+Did everything promised: "Absolutely." Found us: "from my neighbor who was having his house painted" (we were painting the house down the street). Recommend: "Without reservation."
