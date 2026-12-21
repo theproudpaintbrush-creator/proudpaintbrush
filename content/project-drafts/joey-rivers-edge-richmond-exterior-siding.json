@@ -3,13 +3,12 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo",
-      "QuickBooks invoice Aug 2025",
+      "DripJobs proposal #1987374 (Aug 22, 2025): front of house; change order #71252 (accepted Oct 4, 2025): back, right and left sides with pressure washing; QuickBooks total $3,053.95",
       "Neighborhood: Fort Bend CAD (Rivers Edge)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "What did the itemized quote cover besides the front of the house?",
-      "Colors and products"
+      "Colors (optional)"
     ]
   },
   "slug": "joey-rivers-edge-richmond-exterior-siding",
@@ -18,8 +17,8 @@
   "h1": "Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond",
   "neighborhood": "Rivers Edge",
   "city": "Richmond, TX",
-  "completed": "August 2025",
-  "date": "2025-08-22",
+  "completed": "October 2025",
+  "date": "2025-10-04",
   "services": [
     "Exterior Painting",
     "Pressure Washing",
@@ -33,15 +32,27 @@
     "/exterior-painting",
     "/exterior-painting/pressure-washing"
   ],
-  "summary": "Joey's home in Rivers Edge, Richmond had become faded and dirty over the years. We pressure washed it, repaired parts of the siding and repainted the exterior. In Joey's words: \"They did an A+ job and I would use them again in a heartbeat.\" A project like this typically runs $2,800–$3,400.",
+  "summary": "Joey's home in Rivers Edge, Richmond had become faded and dirty over the years. He started with just the front of the house. Once he saw it, he added the back and both sides. We pressure washed each side, repaired parts of the siding and repainted in Sherwin-Williams satin. In Joey's words: \"They did an A+ job and I would use them again in a heartbeat.\" A project like this typically runs $2,800–$3,400.",
   "facts": [
     {
       "label": "Before",
       "value": "Off-color and dirty after years of weather"
     },
     {
-      "label": "Our scope",
-      "value": "Pressure washing, siding repairs and exterior paint"
+      "label": "Phase 1",
+      "value": "Front of the house"
+    },
+    {
+      "label": "Phase 2",
+      "value": "Back, right and left sides, priced side by side and pressure washed first"
+    },
+    {
+      "label": "Prep",
+      "value": "Pressure wash, scrape and sand loose paint, caulk cracks in the wood trim, spot-prime bare spots, re-caulk and tape the windows"
+    },
+    {
+      "label": "Paint",
+      "value": "Sherwin-Williams Resilience or SuperPaint, satin, on the body, trim and garage door"
     },
     {
       "label": "Typical investment",
@@ -50,16 +61,23 @@
   ],
   "narrative": [
     "Joey's home in Rivers Edge, Richmond had become \"very off-color and dirty over the years.\"",
-    "We started by pressure washing the house so the new paint would bond to a clean surface.",
-    "We repaired the damaged parts of the siding, then repainted, including the front of the house.",
-    "Joey said we took care of the details beyond just the painting, \"all of it for a very reasonable price.\""
+    "He started small: in August 2025 he hired us to paint just the front of the house. We pressure washed it, scraped and sanded the loose paint, caulked the cracks in the wood trim, spot-primed bare spots, and re-caulked and taped the windows for straight lines before painting.",
+    "Once he saw the front, he asked for the rest. We gave him an itemized quote for each side, with the back, right and left priced separately, each with its own pressure washing. He approved all three in early October.",
+    "We repaired the damaged parts of the siding and repainted the body, trim and garage door in Sherwin-Williams satin.",
+    "Joey said we took care of the details beyond just the painting, \"all of it for a very reasonable price.\" His verdict: \"They did an A+ job and I would use them again in a heartbeat.\""
   ],
   "faqs": [
     {
       "q": "Do you pressure wash and repair siding before painting?",
       "a": "Yes. On Joey's home we pressure washed, repaired parts of the siding, and then painted."
+    },
+    {
+      "q": "Can I paint just part of my house's exterior?",
+      "a": "Yes. Joey started with only the front, then added the back and both sides once he saw the result. We priced each side separately so he could choose."
     }
   ],
   "photos": [],
-  "products": []
+  "products": [
+    "Sherwin-Williams Resilience or SuperPaint, satin"
+  ]
 }

@@ -21,7 +21,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 13 | [Jason's Ceiling Repair and Door Painting in Fieldstone, Richmond](#jason-fieldstone-richmond-ceiling-drywall-repair) | Fieldstone, Richmond, TX | 5 |
 | 14 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
 | 15 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 0 |
-| 16 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 2 |
+| 16 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 1 |
 | 17 | [Jon's Fence Painting in Sugar Land](#jon-sugar-land-fence-painting) | Sugar Land, TX | 6 |
 | 18 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
 | 19 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
@@ -192,11 +192,10 @@ Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024,
 ## joey-rivers-edge-richmond-exterior-siding
 **Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond**
 
-Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Rivers Edge)
+Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; DripJobs proposal #1987374 (Aug 22, 2025): front of house; change order #71252 (accepted Oct 4, 2025): back, right and left sides with pressure washing; QuickBooks total $3,053.95; Neighborhood: Fort Bend CAD (Rivers Edge)
 
 - [ ] Photos (2–6 before/after)
-- [ ] What did the itemized quote cover besides the front of the house?
-- [ ] Colors and products
+- [ ] Colors (optional)
 
 ## jon-sugar-land-fence-painting
 **Jon's Fence Painting in Sugar Land**
