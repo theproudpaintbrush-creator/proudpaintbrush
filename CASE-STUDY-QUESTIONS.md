@@ -2,7 +2,7 @@
 
 Generated from `content/project-drafts/` by `node scripts/case-study-questions.mjs`. Don't edit by hand: answer a question and Claude updates the draft, then regenerates this file.
 
-Every draft also needs: **2–6 before/after photos** and the **customer's OK** to be named by first name + neighborhood.
+Every draft also needs **2–6 before/after photos**. All customers have consented to being named.
 
 | # | Draft | Location | Specific questions |
 |---|---|---|---|
@@ -44,7 +44,6 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job); Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] What was the carpentry work? (optional)
 
 ## cathy-katy-kitchen-cabinet-painting
@@ -53,7 +52,6 @@ Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD
 Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025; Owner: oak grain filled before painting; pulls installed on doors and drawers; customer OK to be named; 2 before photos (family name on decor blurred); Owner: YouTube video sxYXpWED4c4 'How We Paint Cabinets' shows the spraying on this job
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Add 2–4 AFTER photos of the painted kitchen and cabinets (the 2 before photos are in)
 
 ## clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing
@@ -62,7 +60,6 @@ Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025; Owner: o
 Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJobs proposal #564221 (Feb 7, 2024, signed Mar 12, 2024, completed): cabinet refinishing, 36 drawer pulls, kitchen walls; $5,880 after discount; 4 days; QuickBooks customer #473: earlier walls job, 3 paid $570 invoices, Feb 2024; Neighborhood: Fort Bend CAD (Ashford Lakes)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Cabinet color (optional)
 
 ## derrick-friendswood-exterior-limewash-stone
@@ -71,7 +68,6 @@ Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJob
 Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] What was the 'Additional Painting' line?
 - [ ] Limewash product and colors
 - [ ] Outside the service area: publish this one anyway, or drop it?
@@ -82,7 +78,6 @@ Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
 Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page; Neighborhood: owner (Del Webb)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
@@ -90,7 +85,6 @@ Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBo
 Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025; Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Colors and products (optional)
 
 ## gomez-the-orchard-sugar-land-exterior
@@ -99,7 +93,6 @@ Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Ol
 Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration; Owner: video filmed in front of the finished 2025 exterior
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 
 ## hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron
 **Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land**
@@ -107,7 +100,6 @@ Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner)
 Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025, completed): wood fence staining 155 lf, picket replacement, wrought iron 95 lf both sides; $1,709.85; Neighborhood: Fort Bend CAD (Quiet Cove at Imperial)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Stain color and iron paint color (optional)
 
 ## jason-katy-front-door-refinishing
@@ -116,7 +108,6 @@ Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025
 Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD property record (subdivision); Owner: door jobs fall under the $1,950 minimum; before photo
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Add after photos (1 before photo so far)
 - [ ] Stain color and products (optional)
 
@@ -126,7 +117,6 @@ Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhoo
 Sources: Google review (Jeff Deurlein); QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Confirm which rooms were rebuilt and how long it took
 - [ ] Plantation shutters: did we install them ourselves?
 - [ ] The stucco exterior isn't in QuickBooks: when was it done and roughly what did it cost (for the price range)?
@@ -137,7 +127,6 @@ Sources: Google review (Jeff Deurlein); QuickBooks invoices Oct 2024 + Oct 2025;
 Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Rivers Edge)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] What did the itemized quote cover besides the front of the house?
 - [ ] Colors and products
 
@@ -147,7 +136,6 @@ Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; QuickBooks
 Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invoice Jun 2026
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Which rooms? Colors and products
 - [ ] Is Judy's job related to the existing Lake House Landing painted brick page (Nick)?
 - [ ] Transcribe or watch the video and add her quote
@@ -158,7 +146,6 @@ Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invo
 Sources: Video testimonial (Karmyn, old testimonials page); QuickBooks invoice Aug 2024; Neighborhood: Fort Bend CAD (Water's Edge at Colony Lakes)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] The old testimonials page says Riverstone; county record says Water's Edge at Colony Lakes. Confirm
 - [ ] Which rooms? Accent wall color?
 
@@ -168,7 +155,6 @@ Sources: Video testimonial (Karmyn, old testimonials page); QuickBooks invoice A
 Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBooks
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
 - [ ] Neighborhood
 - [ ] Which rooms? Colors and products
@@ -180,7 +166,6 @@ Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBoo
 Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
 - [ ] Limewash product and color
 
@@ -190,7 +175,6 @@ Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillip
 Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Siding type, colors, repairs
 - [ ] Which video ID is Mrs. McMillan's?
 
@@ -200,7 +184,6 @@ Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks in
 Sources: Video testimonial W96cOO6v1LA (Mei); Old testimonials page notes; QuickBooks invoices Feb 2024 (exterior); Neighborhood: Fort Bend CAD property record (subdivision)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] The video mentions several projects (cabinets, drywall, carpentry) but QuickBooks only shows exterior work in Feb 2024. Which job should this page cover?
 - [ ] Neighborhood, colors, siding type
 
@@ -210,7 +193,6 @@ Sources: Video testimonial W96cOO6v1LA (Mei); Old testimonials page notes; Quick
 Sources: Video testimonial jF9-nlPZAYE 'Beyond Expectations!' (transcript from owner); Old testimonials page (Michael, Sienna, Missouri City, exterior painting); Not found in QuickBooks (no Michael/Mike in Sienna; the transcript mentions a Janice, maybe billed under her name?)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost? Was it billed under Janice's name?
 - [ ] Which part of Sienna? Siding, colors and repairs
 
@@ -220,7 +202,6 @@ Sources: Video testimonial jF9-nlPZAYE 'Beyond Expectations!' (transcript from o
 Sources: Google review (Morgan Fritchie); QuickBooks invoice Sep 2025; Neighborhood: Fort Bend CAD property record (subdivision)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] What happened in phase 1 and phase 2?
 - [ ] Texture type
 
@@ -230,7 +211,6 @@ Sources: Google review (Morgan Fritchie); QuickBooks invoice Sep 2025; Neighborh
 Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Old testimonials page (Morris, exterior painting and carpentry); QuickBooks invoice Aug 2024 (carpentry repairs only); Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] QuickBooks only shows $689 of carpentry repairs. When was the exterior painting, and roughly what did it cost?
 - [ ] What carpentry was repaired?
 
@@ -240,7 +220,6 @@ Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Ol
 Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?
 - [ ] What interior work was done?
 - [ ] Confirm the church is OK being featured
@@ -251,7 +230,6 @@ Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme 
 Sources: Video testimonial AnJpFabDhOw 'Fantastic Job!' (Rebecca); Video testimonial 4K_j8zfo2zQ 'The Olsons' (not yet transcribed); QuickBooks invoice Jan 2025
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Confirm the colors and products used
 - [ ] Watch the 'The Olsons' video and add a quote if it is better
 
@@ -261,7 +239,6 @@ Sources: Video testimonial AnJpFabDhOw 'Fantastic Job!' (Rebecca); Video testimo
 Sources: Video testimonial (Rebecca & Brandon, old testimonials page); Not found in QuickBooks
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
 - [ ] Last name? (to tell this Rebecca apart from Rebecca Olson, also in Sienna)
 - [ ] Siding, colors and repairs
@@ -272,7 +249,6 @@ Sources: Video testimonial (Rebecca & Brandon, old testimonials page); Not found
 Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Jul 2026 invoice: was this a second phase or a separate job?
 - [ ] Outside the service area: publish this one anyway, or drop it?
 
@@ -282,7 +258,6 @@ Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
 Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner); Old testimonials page (Shih Fen); QuickBooks invoice Nov 2024; Neighborhood: Fort Bend CAD (Riverstone North)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?
 - [ ] What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice
 
@@ -292,7 +267,6 @@ Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript
 Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Confirm the 'Steve H.' review is Steve Haas
 - [ ] Which rooms? Cabinet color and products
 - [ ] What was the non-painting issue Chris referred him for?
@@ -303,7 +277,6 @@ Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks i
 Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from owner); Old testimonials page (Sue Ellen); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?
 - [ ] Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)
 - [ ] Colors and products
@@ -314,7 +287,6 @@ Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from
 Sources: Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Siding/trim materials, colors and any repairs
 
 ## travis-briarwood-crossing-rosenberg-interior
@@ -323,7 +295,6 @@ Sources: Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner); Qui
 Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Which rooms downstairs and upstairs? Colors and products
 - [ ] What is the '5 year warranty/paint upgrade'? Confirm wording for the page
 
@@ -333,7 +304,6 @@ Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior
 Sources: Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner); Old testimonials page (Vanessa, Southwest Houston, interior painting and drywall); Not found in QuickBooks
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
 - [ ] Neighborhood within Southwest Houston
 - [ ] What drywall work and which rooms?
@@ -344,6 +314,5 @@ Sources: Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner)
 Sources: Video testimonial Z208PaNZY4U (June 3, 2024; transcript from owner); Old testimonials page (Mr. & Mrs. Williams, New Territory, whole-house interior); Not found in QuickBooks under Williams (maybe billed under another name?)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Customer OK to be named
 - [ ] The video is June 3, 2024, but no Williams interior is in QuickBooks then. Was it billed under another name? Roughly what did it cost (for the price range)?
 - [ ] Which part of New Territory? Rooms, colors and products

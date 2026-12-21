@@ -9,7 +9,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
       "The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?",
       "What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice"
     ]
@@ -69,5 +68,11 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "SItjnyqD0o8",
+      "title": "Shih Fen's video testimonial: Riverstone, Sugar Land"
+    }
+  ]
 }

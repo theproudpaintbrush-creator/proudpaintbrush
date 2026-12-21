@@ -9,7 +9,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
       "Confirm which rooms were rebuilt and how long it took",
       "Plantation shutters: did we install them ourselves?",
       "The stucco exterior isn't in QuickBooks: when was it done and roughly what did it cost (for the price range)?"
@@ -82,5 +81,11 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "3rIAxmF9ow0",
+      "title": "Jeff's video testimonial: Sugar Creek, Sugar Land"
+    }
+  ]
 }

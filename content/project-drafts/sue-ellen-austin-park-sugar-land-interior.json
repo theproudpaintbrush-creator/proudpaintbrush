@@ -9,7 +9,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
       "The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?",
       "Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)",
       "Colors and products"
@@ -76,5 +75,11 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "yrbeE2EwCcA",
+      "title": "Sue Ellen's video testimonial: Austin Park, Sugar Land"
+    }
+  ]
 }

@@ -8,7 +8,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
       "Confirm the colors and products used",
       "Watch the 'The Olsons' video and add a quote if it is better"
     ]
@@ -78,5 +77,15 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "AnJpFabDhOw",
+      "title": "The Olsons' video testimonial: Sienna, Missouri City"
+    },
+    {
+      "youtubeId": "4K_j8zfo2zQ",
+      "title": "The Olsons' video testimonial: Sienna, Missouri City"
+    }
+  ]
 }

@@ -8,7 +8,6 @@
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Confirm the customer is OK being named by first name + neighborhood",
       "The video is June 3, 2024, but no Williams interior is in QuickBooks then. Was it billed under another name? Roughly what did it cost (for the price range)?",
       "Which part of New Territory? Rooms, colors and products"
     ]
@@ -51,5 +50,11 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "Z208PaNZY4U",
+      "title": "Mr. and Mrs. Williams' video testimonial: New Territory, Sugar Land"
+    }
+  ]
 }
