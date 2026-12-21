@@ -50,11 +50,11 @@ Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD
 ## cathy-katy-kitchen-cabinet-painting
 **Cathy's Kitchen and Cabinet Painting in Katy**
 
-Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025
+Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025; Owner: oak grain filled before painting; pulls installed on doors and drawers; customer OK to be named; 2 before photos (family name on decor blurred)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Cabinet color and products
+- [ ] Add 2–4 AFTER photos of the painted kitchen and cabinets (the 2 before photos are in)
 
 ## clement-sugar-land-cabinet-painting
 **Clement's Cabinet Painting in Sugar Land**
