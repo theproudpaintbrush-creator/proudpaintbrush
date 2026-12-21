@@ -4,7 +4,8 @@
     "sources": [
       "Google review (Catherine Harter)",
       "QuickBooks invoice Jan 2025",
-      "Owner: oak grain filled before painting; pulls installed on doors and drawers; customer OK to be named; 2 before photos (family name on decor blurred)"
+      "Owner: oak grain filled before painting; pulls installed on doors and drawers; customer OK to be named; 2 before photos (family name on decor blurred)",
+      "Owner: YouTube video sxYXpWED4c4 'How We Paint Cabinets' shows the spraying on this job"
     ],
     "todo": [
       "Add 2–4 AFTER photos of the painted kitchen and cabinets (the 2 before photos are in)"
@@ -92,5 +93,12 @@
       "caption": "Before: oak upper cabinets and orange-red walls"
     }
   ],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "sxYXpWED4c4",
+      "title": "How We Paint Cabinets",
+      "caption": "Watch the spraying process on Cathy's cabinets"
+    }
+  ]
 }

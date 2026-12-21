@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getProject, getProjectSlugs } from "@/lib/projects";
 import { SITE_URL, BOOKING_URL } from "@/lib/site";
+import LiteYouTube from "@/components/LiteYouTube";
 
 type RouteParams = { slug: string };
 
@@ -150,6 +151,20 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
               <p key={i} className="text-gray-700 leading-relaxed mb-5 text-lg">{p}</p>
             ))}
           </div>
+
+          {/* VIDEOS (optional) */}
+          {project.videos && project.videos.length > 0 && (
+            <div className="grid grid-cols-1 gap-6 mb-12">
+              {project.videos.map((v) => (
+                <figure key={v.youtubeId} className="m-0">
+                  <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-black">
+                    <LiteYouTube id={v.youtubeId} label={v.title} />
+                  </div>
+                  {v.caption && <figcaption className="text-sm text-gray-500 mt-2">{v.caption}</figcaption>}
+                </figure>
+              ))}
+            </div>
+          )}
 
           {/* PHOTOS */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">

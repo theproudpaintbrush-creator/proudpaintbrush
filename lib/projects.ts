@@ -21,6 +21,7 @@ export type Project = {
   summary?: string; // one-paragraph answer shown above the story
   facts?: { label: string; value: string }[]; // "At a glance": timeline, price range, colors…
   faqs?: { q: string; a: string }[]; // rendered on the page and as FAQPage schema
+  videos?: { youtubeId: string; title: string; caption?: string }[]; // process or testimonial videos, shown after the story
   // Optional cross-linking: which service and city pages list this case study.
   kind?: "interior" | "exterior" | "cabinet";
   cities?: string[]; // city slugs, e.g. "sugar-land"
