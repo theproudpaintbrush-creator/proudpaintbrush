@@ -4,14 +4,13 @@
     "sources": [
       "Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner)",
       "Old testimonials page (Eleanor, Sweetwater)",
-      "QuickBooks invoices Feb + Jun 2025"
+      "QuickBooks invoices Feb + Jun 2025",
+      "Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos (owner checking; has video)",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Confirm the neighborhood is Sweetwater (county lookup failed)",
-      "What were the June 2025 exterior repairs?",
-      "Colors and products"
+      "Colors and products (optional)"
     ]
   },
   "slug": "eleanor-sweetwater-sugar-land-exterior",
@@ -24,7 +23,7 @@
   "date": "2025-02-10",
   "services": [
     "Exterior Painting",
-    "Exterior Repairs"
+    "Wood Rot Repair"
   ],
   "kind": "exterior",
   "cities": [
@@ -37,7 +36,7 @@
   "facts": [
     {
       "label": "Our scope",
-      "value": "Full exterior body repaint, plus exterior repairs"
+      "value": "Full exterior repaint in February, wood rot repair that summer"
     },
     {
       "label": "How she found us",
@@ -51,15 +50,25 @@
   "narrative": [
     "Eleanor's home is in Sweetwater in Sugar Land. She was referred to us by the staff at Sherwin-Williams, the paint store where we buy most of our exterior paint. They gave her our card.",
     "We broke the estimate down side by side, front, back, left and right, so she could see exactly what each part of the house cost.",
-    "We repainted the exterior body of the home in February. A few months later we came back for exterior repairs.",
+    "We did a full exterior repaint in February. That summer she called us back to repair wood rot on the outside of the house.",
     "Asked how we did, she gave us \"two thumbs up.\" Did we do everything we said we would? \"Absolutely, and then more.\" Would she recommend us? \"100%.\""
   ],
   "faqs": [
     {
       "q": "Do you break down an exterior estimate?",
       "a": "Yes. Eleanor's estimate was broken down by each side of the house, so she could see what each part cost."
+    },
+    {
+      "q": "Do you repair wood rot?",
+      "a": "Yes. We came back to Eleanor's home in Sweetwater a few months after her exterior repaint to repair wood rot."
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "B3mAxVXwDoM",
+      "title": "Eleanor's video testimonial: exterior repaint in Sweetwater, Sugar Land"
+    }
+  ]
 }

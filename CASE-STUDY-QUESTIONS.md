@@ -11,7 +11,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 3 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 2 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
 | 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 1 |
-| 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 3 |
+| 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 2 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land](#hassan-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
 | 9 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
@@ -89,13 +89,11 @@ Sources: Video testimonial sbTOOc-S7nE (Ed), not yet transcribed; QuickBooks inv
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
 
-Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025
+Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025; Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Confirm the neighborhood is Sweetwater (county lookup failed)
-- [ ] What were the June 2025 exterior repairs?
-- [ ] Colors and products
+- [ ] Colors and products (optional)
 
 ## gomez-the-orchard-sugar-land-exterior
 **The Gomez Family's Exterior Repaint in The Orchard, Sugar Land**
