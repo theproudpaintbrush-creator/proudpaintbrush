@@ -2,7 +2,8 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Vanessa, old testimonials page)",
+      "Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner)",
+      "Old testimonials page (Vanessa, Southwest Houston, interior painting and drywall)",
       "Not found in QuickBooks"
     ],
     "todo": [
@@ -10,8 +11,7 @@
       "Confirm the customer is OK being named by first name + neighborhood",
       "Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?",
       "Neighborhood within Southwest Houston",
-      "What drywall work and which rooms?",
-      "Which video ID is Vanessa's?"
+      "What drywall work and which rooms?"
     ]
   },
   "slug": "vanessa-southwest-houston-interior-drywall",
@@ -34,17 +34,22 @@
     "/interior-painting",
     "/interior-painting/drywall-repair"
   ],
-  "summary": "Vanessa hired us for interior painting and drywall work at her home in Southwest Houston. Her verdict: \"Really pleased... I will absolutely recommend you.\"",
+  "summary": "Vanessa heard about Chris through her brother, who is in the same business group, and hired us for drywall work and interior painting at her home in Southwest Houston. Did we do everything we said we would? \"Yes you did. Really pleased.\"",
   "facts": [
     {
       "label": "Our scope",
       "value": "Drywall work and interior painting"
+    },
+    {
+      "label": "How she found us",
+      "value": "Her brother, through the same business group"
     }
   ],
   "narrative": [
-    "Vanessa's home is in Southwest Houston. She hired us for drywall work and interior painting.",
-    "We repaired the drywall first so the paint would go on smooth walls, then painted.",
-    "Her verdict: \"Really pleased... I will absolutely recommend you.\""
+    "Vanessa's home is in Southwest Houston. She heard about Chris through her brother, who belongs to the same business group.",
+    "She hired us for drywall work and interior painting. We repaired the drywall first so the paint would go on smooth walls, then painted.",
+    "Did we do everything we said we would? \"Yes you did. Really pleased.\"",
+    "Would she recommend us to family and friends? \"Yes, I will, absolutely.\""
   ],
   "faqs": [
     {

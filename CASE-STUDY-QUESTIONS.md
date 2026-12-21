@@ -35,7 +35,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 27 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
 | 28 | [Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land](#tepper-avalon-riverstone-sugar-land-exterior) | Avalon at Riverstone, Sugar Land, TX | 1 |
 | 29 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
-| 30 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 4 |
+| 30 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
 | 31 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
 ## amy-cinco-ranch-west-katy-interior-drywall-carpentry
@@ -340,14 +340,13 @@ Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior
 ## vanessa-southwest-houston-interior-drywall
 **Vanessa's Interior Painting and Drywall Work in Southwest Houston**
 
-Sources: Video testimonial (Vanessa, old testimonials page); Not found in QuickBooks
+Sources: Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner); Old testimonials page (Vanessa, Southwest Houston, interior painting and drywall); Not found in QuickBooks
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
 - [ ] Neighborhood within Southwest Houston
 - [ ] What drywall work and which rooms?
-- [ ] Which video ID is Vanessa's?
 
 ## williams-new-territory-sugar-land-whole-house-interior
 **Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land**
