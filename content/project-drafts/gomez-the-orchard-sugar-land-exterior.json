@@ -2,15 +2,15 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Mr. & Mrs. Gomez, old testimonials page)",
+      "Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez), not yet transcribed",
       "QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door)",
-      "Neighborhood: Fort Bend CAD (The Orchard)"
+      "Neighborhood: Fort Bend CAD (The Orchard)",
+      "Owner: side door; Sherwin-Williams Loxon + Duration"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos (owner getting them)",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Which door was refinished? Colors and products",
-      "Confirm the video is from the 2025 exterior job"
+      "Transcribe the Gomez video (6P4_4GHaYP8): confirm it's from the 2025 exterior job and pull a quote (queued for the nightly run)"
     ]
   },
   "slug": "gomez-the-orchard-sugar-land-exterior",
@@ -33,11 +33,15 @@
     "/exterior-painting",
     "/exterior-painting#add-ons"
   ],
-  "summary": "The Gomez family found us on Google and first hired us for interior walls in 2023. In 2025 they came back for the outside: a full exterior repaint and a door refinish. When we asked whether we did everything we promised, they said: \"Yes, you did, and more.\" An exterior like this typically runs $12,500–$14,500.",
+  "summary": "The Gomez family found us on Google and first hired us for interior walls in 2023. In 2025 they came back for the outside: a full exterior repaint and a side door refinish. When we asked whether we did everything we promised, they said: \"Yes, you did, and more.\" An exterior like this typically runs $12,500–$14,500.",
   "facts": [
     {
       "label": "Our scope",
-      "value": "Full exterior repaint plus a door refinish"
+      "value": "Full exterior repaint plus a side door refinish"
+    },
+    {
+      "label": "Products",
+      "value": "Sherwin-Williams Loxon and Duration"
     },
     {
       "label": "Client",
@@ -55,7 +59,7 @@
   "narrative": [
     "Mr. and Mrs. Gomez live in The Orchard in Sugar Land. They found us on Google and first hired us in 2023 to paint interior walls.",
     "In 2025 they called us back for the outside of the house.",
-    "We repainted the full exterior and refinished a door.",
+    "We repainted the full exterior using Sherwin-Williams Loxon and Duration, and refinished the side door.",
     "Asked whether we did everything we said we would, their answer was: \"Yes, you did, and more.\""
   ],
   "faqs": [
@@ -65,5 +69,14 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [
+    "Sherwin-Williams Loxon",
+    "Sherwin-Williams Duration Exterior"
+  ],
+  "videos": [
+    {
+      "youtubeId": "6P4_4GHaYP8",
+      "title": "The Gomez family's video testimonial: exterior repaint in The Orchard, Sugar Land"
+    }
+  ]
 }
