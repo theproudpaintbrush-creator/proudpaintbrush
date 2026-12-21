@@ -4,11 +4,11 @@
     "sources": [
       "Video testimonial W96cOO6v1LA (Mei)",
       "Old testimonials page notes",
-      "QuickBooks invoices Feb 2024 (exterior)"
+      "QuickBooks invoices Feb 2024 (exterior)",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "The video mentions several projects (cabinets, drywall, carpentry) but QuickBooks only shows exterior work in Feb 2024. Which job should this page cover?",
       "Neighborhood, colors, siding type"
@@ -18,7 +18,7 @@
   "title": "Exterior Repaint with Mildew and Insect Treatment, Sugar Land | Proud Paintbrush",
   "metaDescription": "Case study: Mei's Sugar Land home exterior pressure washed and repainted with mildewcide and insecticide additives. A returning client.",
   "h1": "Mei's Exterior Repaint in Sugar Land",
-  "neighborhood": "TODO",
+  "neighborhood": "Chimneystone",
   "city": "Sugar Land, TX",
   "completed": "February 2024",
   "date": "2024-02-15",

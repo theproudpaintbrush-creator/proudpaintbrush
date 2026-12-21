@@ -3,11 +3,11 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Morgan Fritchie)",
-      "QuickBooks invoice Sep 2025"
+      "QuickBooks invoice Sep 2025",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "What happened in phase 1 and phase 2?",
       "Texture type"
@@ -17,7 +17,7 @@
   "title": "Ceiling Leak Repair in Katy | Proud Paintbrush",
   "metaDescription": "Case study: a bedroom ceiling in Katy repaired after a leak, with damaged drywall removed, new drywall installed, texture matched and painted.",
   "h1": "Morgan's Bedroom Ceiling Repair After a Leak in Katy",
-  "neighborhood": "TODO",
+  "neighborhood": "Kelliwood Pointe",
   "city": "Katy, TX",
   "completed": "September 2025",
   "date": "2025-09-16",

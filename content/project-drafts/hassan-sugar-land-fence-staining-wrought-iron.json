@@ -3,11 +3,11 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Hassan Thomas)",
-      "QuickBooks invoice Jul 2025"
+      "QuickBooks invoice Jul 2025",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Stain color/product and iron paint color"
     ]
@@ -16,7 +16,7 @@
   "title": "Wood Fence Staining and Wrought Iron Painting, Sugar Land | Proud Paintbrush",
   "metaDescription": "Case study: Hassan's wood fence stained, with damaged pickets replaced, and his wrought iron fence painted in Sugar Land.",
   "h1": "Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land",
-  "neighborhood": "TODO",
+  "neighborhood": "Quiet Cove at Imperial",
   "city": "Sugar Land, TX",
   "completed": "July 2025",
   "date": "2025-07-23",

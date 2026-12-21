@@ -3,11 +3,11 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Jason Ceyanes)",
-      "QuickBooks invoice Dec 2025"
+      "QuickBooks invoice Dec 2025",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Door material, stain/paint color and products"
     ]
@@ -16,7 +16,7 @@
   "title": "Sun-Damaged Front Door Refinishing in Katy | Proud Paintbrush",
   "metaDescription": "Case study: Jason's badly sun-damaged front door in Katy refinished while he and his wife were traveling, as a surprise for her return.",
   "h1": "Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy",
-  "neighborhood": "TODO",
+  "neighborhood": "Woodcreek Reserve",
   "city": "Katy, TX",
   "completed": "December 2025",
   "date": "2025-12-19",

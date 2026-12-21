@@ -4,11 +4,11 @@
     "sources": [
       "Google review (Jeff Deurlein)",
       "Video testimonial 3rIAxmF9ow0 'You Did Awesome!'",
-      "QuickBooks invoices Oct 2024 + Oct 2025"
+      "QuickBooks invoices Oct 2024 + Oct 2025",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
-      "Fill in the neighborhood",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Confirm which rooms were rebuilt and how long it took",
       "Plantation shutters: did we install them ourselves?"
@@ -18,7 +18,7 @@
   "title": "Interior Wall Reconstruction, Sugar Land | Proud Paintbrush",
   "metaDescription": "Case study: Jeff's Sugar Land interior walls rebuilt with new drywall, baseboard, crown molding and plantation shutters, then painted.",
   "h1": "Jeff's Interior Wall Reconstruction in Sugar Land",
-  "neighborhood": "TODO",
+  "neighborhood": "Sugar Creek",
   "city": "Sugar Land, TX",
   "completed": "October 2024",
   "date": "2024-10-28",
