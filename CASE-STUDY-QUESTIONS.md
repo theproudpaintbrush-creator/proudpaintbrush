@@ -59,12 +59,12 @@ Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025; Owner: o
 ## clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing
 **Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land**
 
-Sources: Video testimonial (Clement, old testimonials page: cabinet painting, returning client); DripJobs proposal #564221 (Feb 7, 2024, signed Mar 12, 2024, completed): cabinet refinishing, 36 drawer pulls, kitchen walls; $5,880 after discount; 4 days; QuickBooks customer #473: earlier walls job, 3 paid $570 invoices, Feb 2024; Neighborhood: Fort Bend CAD (Ashford Lakes)
+Sources: Video testimonial bzbgrgyHxow (Clement, cabinets), not yet transcribed; DripJobs proposal #564221 (Feb 7, 2024, signed Mar 12, 2024, completed): cabinet refinishing, 36 drawer pulls, kitchen walls; $5,880 after discount; 4 days; QuickBooks customer #473: earlier walls job, 3 paid $570 invoices, Feb 2024; Neighborhood: Fort Bend CAD (Ashford Lakes)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] Cabinet color (optional)
-- [ ] Which video is Clement's? (for the transcript)
+- [ ] Transcribe Clement's video (bzbgrgyHxow) and pull a quote from it (queued for tonight's run)
 
 ## derrick-friendswood-exterior-limewash-stone
 **The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**
