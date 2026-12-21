@@ -1,0 +1,66 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo",
+      "QuickBooks invoice Aug 2025",
+      "Neighborhood: Fort Bend CAD (Rivers Edge)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "What did the itemized quote cover besides the front of the house?",
+      "Colors and products"
+    ]
+  },
+  "slug": "joey-rivers-edge-richmond-exterior-siding",
+  "title": "Exterior Repaint, Pressure Washing and Siding Repair, Richmond | Proud Paintbrush",
+  "metaDescription": "Case study: Joey's faded, dirty exterior in Rivers Edge, Richmond, pressure washed, siding repaired and repainted for a reasonable price.",
+  "h1": "Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond",
+  "neighborhood": "Rivers Edge",
+  "city": "Richmond, TX",
+  "completed": "August 2025",
+  "date": "2025-08-22",
+  "services": [
+    "Exterior Painting",
+    "Pressure Washing",
+    "Siding Repair"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "richmond"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/pressure-washing"
+  ],
+  "summary": "Joey's home in Rivers Edge, Richmond had become faded and dirty over the years. We pressure washed it, repaired parts of the siding and repainted the exterior. In Joey's words: \"They did an A+ job and I would use them again in a heartbeat.\" A project like this typically runs $2,800–$3,400.",
+  "facts": [
+    {
+      "label": "Before",
+      "value": "Off-color and dirty after years of weather"
+    },
+    {
+      "label": "Our scope",
+      "value": "Pressure washing, siding repairs and exterior paint"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$2,800–$3,400 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Joey's home in Rivers Edge, Richmond had become \"very off-color and dirty over the years.\"",
+    "We started by pressure washing the house so the new paint would bond to a clean surface.",
+    "We repaired the damaged parts of the siding, then repainted, including the front of the house.",
+    "Joey said we took care of the details beyond just the painting, \"all of it for a very reasonable price.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you pressure wash and repair siding before painting?",
+      "a": "Yes. On Joey's home we pressure washed, repaired parts of the siding, and then painted."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

@@ -1,0 +1,67 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Shih Fen, old testimonials page)",
+      "QuickBooks invoice Nov 2024",
+      "Neighborhood: Fort Bend CAD (Riverstone North)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?",
+      "What was the change order, and what caused the drywall repair?"
+    ]
+  },
+  "slug": "shih-fen-riverstone-sugar-land-fence-doors-drywall",
+  "title": "Fence Staining, Doors and Drywall Repair, Riverstone, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Shih Fen's fence stained, front and back doors painted, and an unexpected drywall repair handled in Riverstone, Sugar Land.",
+  "h1": "Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land",
+  "neighborhood": "Riverstone",
+  "city": "Sugar Land, TX",
+  "completed": "November 2024",
+  "date": "2024-11-01",
+  "services": [
+    "Fence Staining",
+    "Pressure Washing",
+    "Front Door Painting",
+    "Drywall Repair"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/exterior-painting#add-ons",
+    "/exterior-painting/pressure-washing",
+    "/interior-painting/drywall-repair"
+  ],
+  "summary": "Shih Fen hired us to stain her fence and paint her front and back doors in Riverstone. Partway through, an interior repair came up, and we added a drywall repair to the job. Her reaction: \"You guys did more than that, more than I anticipated.\" A project like this typically runs $3,000–$3,500.",
+  "facts": [
+    {
+      "label": "Outside",
+      "value": "Pressure washing, fence stain, front and back doors painted, including the metal on the front door"
+    },
+    {
+      "label": "Inside",
+      "value": "Drywall repair added mid-project"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$3,000–$3,500 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Shih Fen's project in Riverstone started outside. We pressure washed and stained her fence, then painted her front and back doors, including the metal on the front door.",
+    "While we were there, an interior repair came up that she hadn't planned for. We added a drywall repair to the job and took care of it.",
+    "Her verdict: \"You guys did more than that, more than I anticipated.\""
+  ],
+  "faqs": [
+    {
+      "q": "Can you add work in the middle of a project?",
+      "a": "Yes. On Shih Fen's job an interior drywall repair came up partway through, and we added it with a change order."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

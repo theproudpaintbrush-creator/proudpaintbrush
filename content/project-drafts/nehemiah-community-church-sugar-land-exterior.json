@@ -1,0 +1,68 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Dr. Jamie Russell Sr.)",
+      "Video testimonial (Pastor Jayme Russell, old testimonials page)",
+      "Not found in QuickBooks under the church's name"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "When was the job, and roughly what did it cost (for a price range)?",
+      "What interior work was done?",
+      "Confirm the church is OK being featured"
+    ]
+  },
+  "slug": "nehemiah-community-church-sugar-land-exterior",
+  "title": "Church Exterior Painting, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Nehemiah Community Church's exterior painted in Sugar Land, with interior work and daily walkthroughs with the pastor.",
+  "h1": "Nehemiah Community Church: Exterior Painting in Sugar Land",
+  "neighborhood": "Sugar Land",
+  "city": "Sugar Land, TX",
+  "completed": "TODO",
+  "date": "TODO",
+  "services": [
+    "Commercial Painting",
+    "Church Painting",
+    "Exterior Painting",
+    "Interior Painting"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/commercial-painting",
+    "/exterior-painting"
+  ],
+  "summary": "Nehemiah Community Church in Sugar Land hired us to paint the church's exterior and do some interior work. We walked the job with Pastor Jayme Russell every day. His recommendation: \"If anyone is looking to get their house painted, church painted, or business painted, I definitely recommend this crew.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Church exterior, plus interior work"
+    },
+    {
+      "label": "Communication",
+      "value": "Daily walkthroughs with the pastor"
+    },
+    {
+      "label": "Crew",
+      "value": "Chris and Leo"
+    }
+  ],
+  "narrative": [
+    "Nehemiah Community Church in Sugar Land needed its exterior painted, along with some interior work.",
+    "A church is used every week, so the work had to fit around services and activities. We walked the job with Pastor Jayme Russell every day so he always knew what was done and what was next.",
+    "Chris and Leo led the work. The pastor said they \"did everything necessary to ensure that we were satisfied customers.\"",
+    "His recommendation: \"If anyone is looking to get their house painted, church painted, or business painted, I definitely recommend this crew.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint churches and commercial buildings?",
+      "a": "Yes. We painted the exterior of Nehemiah Community Church in Sugar Land and did interior work there as well."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

@@ -1,0 +1,64 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Eleanor, old testimonials page)",
+      "QuickBooks invoices Feb + Jun 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Confirm the neighborhood is Sweetwater (county lookup failed)",
+      "What were the June 2025 exterior repairs?",
+      "Colors and products"
+    ]
+  },
+  "slug": "eleanor-sweetwater-sugar-land-exterior",
+  "title": "Exterior Repaint in Sweetwater, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Eleanor's exterior repaint in Sweetwater, Sugar Land, priced side by side, with exterior repairs. Referred by Sherwin-Williams.",
+  "h1": "Eleanor's Exterior Repaint in Sweetwater, Sugar Land",
+  "neighborhood": "Sweetwater",
+  "city": "Sugar Land, TX",
+  "completed": "February 2025",
+  "date": "2025-02-10",
+  "services": [
+    "Exterior Painting",
+    "Exterior Repairs"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "Eleanor found us through Sherwin-Williams and hired us to repaint the exterior of her home in Sweetwater. We priced and painted the house side by side: front, back, left and right. We came back that summer for exterior repairs. When we asked if we'd done what we promised, she said: \"Absolutely, and even more!\" An exterior like this typically runs $8,500–$10,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Full exterior body repaint, plus exterior repairs"
+    },
+    {
+      "label": "How she found us",
+      "value": "Referral from Sherwin-Williams"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$8,500–$10,000 for an exterior like this"
+    }
+  ],
+  "narrative": [
+    "Eleanor's home is in Sweetwater in Sugar Land. She was referred to us by Sherwin-Williams, the paint store where we buy most of our exterior paint.",
+    "We broke the estimate down side by side, front, back, left and right, so she could see exactly what each part of the house cost.",
+    "We repainted the exterior body of the home in February. A few months later we came back for exterior repairs.",
+    "Her verdict: \"Absolutely, and even more!\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you break down an exterior estimate?",
+      "a": "Yes. Eleanor's estimate was broken down by each side of the house, so she could see what each part cost."
+    }
+  ],
+  "photos": [],
+  "products": []
+}
