@@ -30,6 +30,15 @@ export const PHONE_TEL = "+18326050493";
 
 export const EMAIL = "sales@theproudpaintbrush.com";
 
+// Published warranty-claim response commitment. Shown on /warranty,
+// /warranty-claim and /warranty-policy (and the PDF) — change it here only.
+export const WARRANTY_REPLY_TIME = "1 business day";
+export const WARRANTY_INSPECTION_TIME = "7 days";
+
+// Downloadable copy of the written warranty policy. Regenerate after editing
+// app/warranty-policy/page.tsx: `node scripts/build-warranty-pdf.mjs` (needs `next start` running).
+export const WARRANTY_PDF_PATH = "/downloads/the-proud-paintbrush-warranty-policy.pdf";
+
 // Standalone-project minimum policy, shown on the contact and booking pages.
 // The same wording also lives in the FAQ page, services page, and drywall
 // pricing page — update all of them together if the minimum changes.

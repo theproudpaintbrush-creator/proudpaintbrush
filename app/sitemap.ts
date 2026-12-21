@@ -25,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/book`, lastModified: lastModified("app/book/page.tsx"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog`, lastModified: latestPost, changeFrequency: "weekly", priority: 0.8 },
     { url: `${BASE_URL}/projects`, lastModified: lastModified("app/projects/page.tsx", ...getAllProjects().map((p) => `content/projects/${p.slug}.json`)), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/warranty-claim`, lastModified: lastModified("app/warranty-claim/page.tsx"), changeFrequency: "yearly", priority: 0.5 },
+    { url: `${BASE_URL}/certificate-of-insurance`, lastModified: lastModified("app/certificate-of-insurance/page.tsx"), changeFrequency: "yearly", priority: 0.5 },
     { url: `${BASE_URL}/checklist`, lastModified: lastModified("app/checklist/page.tsx"), changeFrequency: "monthly", priority: 0.75 },
   ];
 
