@@ -5,10 +5,10 @@
       "Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner)",
       "Old testimonials page (Eleanor, Sweetwater)",
       "QuickBooks invoices Feb + Jun 2025",
-      "Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range"
+      "Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range",
+      "Photos: D:\\TPP Job Photos\\Exterior\\7 St Christopher Ct, Sugar Land (matches the address), Mar 13-14, 2025; photos with the customer left out"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos (owner checking; has video)",
       "Colors and products (optional)"
     ]
   },
@@ -62,7 +62,28 @@
       "a": "Yes. We came back to Eleanor's home in Sweetwater a few months after her exterior repaint to repair wood rot."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/eleanor-sweetwater-sugar-land-exterior-during-entry.webp",
+      "alt": "Two-story stucco home with windows masked in plastic, ladders on the front gable and a lift in the yard in Sugar Land, TX",
+      "caption": "During: windows masked, ladders up on the front gable"
+    },
+    {
+      "src": "/images/projects/eleanor-sweetwater-sugar-land-exterior-after-front.webp",
+      "alt": "Repainted light-colored stucco home with two garage doors and a gray shingle roof in Sugar Land, TX",
+      "caption": "After: the front and garages repainted"
+    },
+    {
+      "src": "/images/projects/eleanor-sweetwater-sugar-land-exterior-after-garage.webp",
+      "alt": "Repainted stucco garage wing with white garage doors and white downspouts in Sugar Land, TX",
+      "caption": "After: garage wing and trim"
+    },
+    {
+      "src": "/images/projects/eleanor-sweetwater-sugar-land-exterior-after-back.webp",
+      "alt": "Back of a repainted stucco home with a second-floor balcony over the patio in Sugar Land, TX",
+      "caption": "After: the back of the house"
+    }
+  ],
   "products": [],
   "videos": [
     {

@@ -6,11 +6,10 @@
       "QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door)",
       "Neighborhood: Fort Bend CAD (The Orchard)",
       "Owner: side door; Sherwin-Williams Loxon + Duration",
-      "Owner: video filmed in front of the finished 2025 exterior"
+      "Owner: video filmed in front of the finished 2025 exterior",
+      "Photos: D:\\TPP Job Photos\\Exterior\\603 Orchard Ln, Sugar Land (matches the address), Sep 29 + Oct 2, 2025 (J150); house-number plaque blurred; May 2026 photos in the same folder are a later visit and were not used"
     ],
-    "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos (owner getting them)"
-    ]
+    "todo": []
   },
   "slug": "gomez-the-orchard-sugar-land-exterior",
   "title": "Exterior Repaint and Door Refinishing, The Orchard, Sugar Land | Proud Paintbrush",
@@ -67,7 +66,28 @@
       "a": "Often. The Gomez family hired us for interior walls in 2023 and came back for their exterior in 2025."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/gomez-the-orchard-sugar-land-exterior-during-side.webp",
+      "alt": "Two-story stucco home with a red tile roof and ladders against the walls during exterior painting in Sugar Land, TX",
+      "caption": "During: ladders up on the side of the house"
+    },
+    {
+      "src": "/images/projects/gomez-the-orchard-sugar-land-exterior-after-side.webp",
+      "alt": "Finished white stucco walls with arched windows, an iron balcony and a red tile roof in Sugar Land, TX",
+      "caption": "After: the same side, finished"
+    },
+    {
+      "src": "/images/projects/gomez-the-orchard-sugar-land-exterior-after-front.webp",
+      "alt": "Front of a white stucco home with a red tile roof, arched windows and an arched entry in Sugar Land, TX",
+      "caption": "After: the front of the house"
+    },
+    {
+      "src": "/images/projects/gomez-the-orchard-sugar-land-exterior-after-pool.webp",
+      "alt": "Back of a white stucco home with a covered patio and pool in Sugar Land, TX",
+      "caption": "After: the back of the house from the pool"
+    }
+  ],
   "products": [
     "Sherwin-Williams Loxon",
     "Sherwin-Williams Duration Exterior"

@@ -3,10 +3,10 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Derrick McCain)",
-      "QuickBooks invoice Mar 2025"
+      "QuickBooks invoice Mar 2025",
+      "Photos: D:\\TPP Job Photos\\Exterior\\2220 Pleasant Hill Dr, Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "What was the 'Additional Painting' line?",
       "Limewash product and colors",
       "Outside the service area: publish this one anyway, or drop it?"
@@ -59,6 +59,27 @@
       "a": "Yes. The McCains' paint and limewash were done as one project by the same crew."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/derrick-friendswood-exterior-during-front.webp",
+      "alt": "Two-story stucco home mid-project with windows masked in plastic, tan stone on the left columns and white limewashed stone on the right columns in Friendswood, TX",
+      "caption": "During: windows masked; left stone still tan, right columns already white"
+    },
+    {
+      "src": "/images/projects/derrick-friendswood-exterior-after-front.webp",
+      "alt": "Finished two-story home with white stucco, dark trim and white limewashed stone at the base in Friendswood, TX",
+      "caption": "After: the front of the house finished"
+    },
+    {
+      "src": "/images/projects/derrick-friendswood-exterior-after-porch-stone.webp",
+      "alt": "Covered garage porch with white stucco columns on white limewashed stone bases in Friendswood, TX",
+      "caption": "After: limewashed stone on the porch columns"
+    },
+    {
+      "src": "/images/projects/derrick-friendswood-exterior-after-side-stone.webp",
+      "alt": "Side of a stucco home with white limewashed stone below the tall windows in Friendswood, TX",
+      "caption": "After: limewashed stone on the side bay"
+    }
+  ],
   "products": []
 }

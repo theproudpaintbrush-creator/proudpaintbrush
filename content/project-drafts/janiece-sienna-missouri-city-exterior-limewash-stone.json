@@ -5,7 +5,8 @@
       "QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied)",
       "QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072",
       "Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6)",
-      "Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/)"
+      "Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/)",
+      "Photos: D:\\TPP Job Photos\\Exterior\\11 Lost Oak Ct, Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out"
     ],
     "todo": [
       "Photos: none found. Drive has no files named for Velardi or Lost Oak, the only limewash photos are an interior fireplace job, and nothing in Portfolio/Exterior/2021-2025/Labeled is marked as limewashed stone. Please add 2–6 before/after photos of the house and the stone.",
@@ -89,7 +90,28 @@
       "a": "We pressure wash it off first, then add a mildewcide to the paint, as we did on the Velardi home."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-porch-ceiling-during.webp",
+      "alt": "Porch ceiling with patched areas and the windows below taped off before painting in Missouri City, TX",
+      "caption": "During: porch ceiling patched, windows taped off"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-siding-during.webp",
+      "alt": "Siding and window trim above a roofline with fresh patches before painting in Missouri City, TX",
+      "caption": "During: patches on the siding and trim"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-exterior-after-front.webp",
+      "alt": "Brick and stone two-story home with tan trim and garage doors in Missouri City, TX",
+      "caption": "After: the front of the house"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-exterior-after-garage.webp",
+      "alt": "Tan garage doors with black hardware between brick and stone in Missouri City, TX",
+      "caption": "After: garage doors and trim"
+    }
+  ],
   "products": [
     "Mildewcide paint additive",
     "Limewash (stone)"

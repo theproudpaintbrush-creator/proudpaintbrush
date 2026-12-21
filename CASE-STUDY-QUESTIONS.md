@@ -63,7 +63,7 @@ Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Ne
 ## amy-cinco-ranch-west-katy-kitchen-refresh
 **Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy**
 
-Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job); Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named
+Sources: QuickBooks invoice Jul 2026 (Amy Ashworth); Neighborhood: Fort Bend CAD (Cinco Ranch West); Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job); Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named; Photos: D:\TPP Job Photos\Cabinets\25502 Claridge Park Court, Katy (matches the address), Aug 14, 2026; after photos only
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the carpentry work? (optional)
@@ -99,7 +99,7 @@ Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; In
 ## derrick-friendswood-exterior-limewash-stone
 **The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**
 
-Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
+Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:\TPP Job Photos\Exterior\2220 Pleasant Hill Dr, Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the 'Additional Painting' line?
@@ -128,7 +128,7 @@ Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBo
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
 
-Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025; Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range
+Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Old testimonials page (Eleanor, Sweetwater); QuickBooks invoices Feb + Jun 2025; Owner: Sweetwater confirmed; June job was wood rot repair; keep the price range; Photos: D:\TPP Job Photos\Exterior\7 St Christopher Ct, Sugar Land (matches the address), Mar 13-14, 2025; photos with the customer left out
 
 - [ ] Photos (2–6 before/after)
 - [ ] Colors and products (optional)
@@ -136,14 +136,14 @@ Sources: Video testimonial B3mAxVXwDoM (Mar 14, 2025; transcript from owner); Ol
 ## gomez-the-orchard-sugar-land-exterior
 **The Gomez Family's Exterior Repaint in The Orchard, Sugar Land**
 
-Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration; Owner: video filmed in front of the finished 2025 exterior
+Sources: Video testimonial 6P4_4GHaYP8 (Mr. & Mrs. Gomez; transcript from owner); QuickBooks invoices Nov 2023 (interior walls) + Aug 2025 (exterior + door); Neighborhood: Fort Bend CAD (The Orchard); Owner: side door; Sherwin-Williams Loxon + Duration; Owner: video filmed in front of the finished 2025 exterior; Photos: D:\TPP Job Photos\Exterior\603 Orchard Ln, Sugar Land (matches the address), Sep 29 + Oct 2, 2025 (J150); house-number plaque blurred; May 2026 photos in the same folder are a later visit and were not used
 
 - [ ] Photos (2–6 before/after)
 
 ## hassan-quiet-cove-imperial-sugar-land-fence-staining-wrought-iron
 **Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Quiet Cove at Imperial, Sugar Land**
 
-Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025, completed): wood fence staining 155 lf, picket replacement, wrought iron 95 lf both sides; $1,709.85; Neighborhood: Fort Bend CAD (Quiet Cove at Imperial)
+Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025, completed): wood fence staining 155 lf, picket replacement, wrought iron 95 lf both sides; $1,709.85; Neighborhood: Fort Bend CAD (Quiet Cove at Imperial); Photos: D:\TPP Job Photos\Exterior\66 Quiet Park Dr, Sugar Land (matches the address), Oct 11, 2025; after photos only
 
 - [ ] Photos (2–6 before/after)
 - [ ] Stain color and iron paint color (optional)
@@ -151,7 +151,7 @@ Sources: Google review (Hassan Thomas); DripJobs proposal #1886121 (Jul 23, 2025
 ## janiece-sienna-missouri-city-exterior-limewash-stone
 **The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City**
 
-Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/)
+Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\11 Lost Oak Ct, Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out
 
 - [ ] Photos (2–6 before/after)
 - [ ] Photos: none found. Drive has no files named for Velardi or Lost Oak, the only limewash photos are an interior fireplace job, and nothing in Portfolio/Exterior/2021-2025/Labeled is marked as limewashed stone. Please add 2–6 before/after photos of the house and the stone.
@@ -185,7 +185,7 @@ Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhoo
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
 **Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land**
 
-Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job); Owner: interior = kitchen, dining room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k
+Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job); Owner: interior = kitchen, dining room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k; Photos: D:\TPP Job Photos\Exterior\103 Medford Ct, Sugar Land (matches the address), Oct 15-Nov 5, 2024 (J040); house number and a crew member blurred; photos with the customer left out
 
 - [ ] Photos (2–6 before/after)
 
@@ -200,13 +200,13 @@ Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; DripJobs p
 ## jon-sugar-land-fence-staining
 **Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence**
 
-Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99; QuickBooks invoice Apr 2026 ($1,498); Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots)
+Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99; QuickBooks invoice Apr 2026 ($1,498); Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots); Photos: D:\TPP Job Photos\Exterior\5707 Patterson Crossing Ln, Sugar Land (matches the address), Mar 19, 2026 estimate visit; before photos only
 
 - [ ] Photos (2–6 before/after)
-- [ ] Photos: export the HEIC job photo as JPG, and a before photo if you have one
 - [ ] Neighborhood (county lookup found no match for the address)
 - [ ] Stain colors (optional)
 - [ ] Did Jon leave a review or video?
+- [ ] Photos: add after photos of the stained fence (only before photos from the estimate visit so far)
 
 ## judy-lake-house-katy-interior
 **Judy's Interior Painting in Lake House, Katy**
@@ -381,7 +381,7 @@ Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript
 ## steve-riverway-estates-sugar-land-interior-cabinets
 **Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land**
 
-Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates)
+Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates); Photos: D:\TPP Job Photos\Interior\2438 Glenholly Park Dr, Sugar Land (matches the address), Sep 6, 2025; after photos only; paint-can label photos not used
 
 - [ ] Photos (2–6 before/after)
 - [ ] Confirm the 'Steve H.' review is Steve Haas

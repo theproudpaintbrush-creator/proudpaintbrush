@@ -4,13 +4,14 @@
     "sources": [
       "DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99",
       "QuickBooks invoice Apr 2026 ($1,498)",
-      "Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots)"
+      "Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots)",
+      "Photos: D:\\TPP Job Photos\\Exterior\\5707 Patterson Crossing Ln, Sugar Land (matches the address), Mar 19, 2026 estimate visit; before photos only"
     ],
     "todo": [
-      "Photos: export the HEIC job photo as JPG, and a before photo if you have one",
       "Neighborhood (county lookup found no match for the address)",
       "Stain colors (optional)",
-      "Did Jon leave a review or video?"
+      "Did Jon leave a review or video?",
+      "Photos: add after photos of the stained fence (only before photos from the estimate visit so far)"
     ]
   },
   "slug": "jon-sugar-land-fence-staining",
@@ -86,6 +87,22 @@
       "a": "Back-brushing works the stain into the wood so it penetrates evenly, instead of drying on the surface where it can peel or look blotchy."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-side-yard.webp",
+      "alt": "Weathered gray wood fence along a side yard before staining in Sugar Land, TX",
+      "caption": "Before: weathered fence along the side yard"
+    },
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-backyard.webp",
+      "alt": "Weathered wood privacy fence around a backyard before staining in Sugar Land, TX",
+      "caption": "Before: the backyard fence line"
+    },
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-back-corner.webp",
+      "alt": "Weathered wood fence in a back corner of the yard before staining in Sugar Land, TX",
+      "caption": "Before: back corner of the fence"
+    }
+  ],
   "products": []
 }

@@ -6,11 +6,10 @@
       "DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025",
       "Neighborhood: Fort Bend CAD property record (subdivision)",
       "Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job)",
-      "Owner: interior = kitchen, dining room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k"
+      "Owner: interior = kitchen, dining room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k",
+      "Photos: D:\\TPP Job Photos\\Exterior\\103 Medford Ct, Sugar Land (matches the address), Oct 15-Nov 5, 2024 (J040); house number and a crew member blurred; photos with the customer left out"
     ],
-    "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos"
-    ]
+    "todo": []
   },
   "slug": "jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild",
   "title": "Stucco Exterior and Interior Rebuild, Sugar Creek | Proud Paintbrush",
@@ -98,7 +97,28 @@
       "a": "Jeff's kitchen, dining room and upstairs common area, with drywall, trim, shutters and paint, took 4 days."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/jeff-sugar-creek-sugar-land-back-during-masked.webp",
+      "alt": "Back of a stucco home with the windows masked in plastic and blue tape beside the pool in Sugar Land, TX",
+      "caption": "During: back windows masked off"
+    },
+    {
+      "src": "/images/projects/jeff-sugar-creek-sugar-land-back-after.webp",
+      "alt": "Back of the same stucco home repainted, with shutters visible in the windows, beside the pool in Sugar Land, TX",
+      "caption": "After: the same view, repainted"
+    },
+    {
+      "src": "/images/projects/jeff-sugar-creek-sugar-land-front-after.webp",
+      "alt": "Front of a two-story stucco home with three arched dormers and an arched entry in Sugar Land, TX",
+      "caption": "After: the front of the house"
+    },
+    {
+      "src": "/images/projects/jeff-sugar-creek-sugar-land-breakfast-room-after.webp",
+      "alt": "Rounded breakfast room with painted walls and white shutters over a dining table in Sugar Land, TX",
+      "caption": "After: the breakfast room"
+    }
+  ],
   "products": [
     "Sherwin-Williams Resilience or SuperPaint, satin (exterior)"
   ],

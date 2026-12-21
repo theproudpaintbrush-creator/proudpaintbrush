@@ -5,10 +5,10 @@
       "QuickBooks invoice Jul 2026 (Amy Ashworth)",
       "Neighborhood: Fort Bend CAD (Cinco Ranch West)",
       "Video testimonial 5EHTLQCh5tM 'Everytime I walk into my kitchen I smile!' (transcript from owner; added to site Aug 25, 2026, right after the Jul 2026 job)",
-      "Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named"
+      "Owner: sheetrock where the old backsplash was removed; colors Site White (walls), Extra White (trim), Snowbound (cabinets); customer OK to be named",
+      "Photos: D:\\TPP Job Photos\\Cabinets\\25502 Claridge Park Court, Katy (matches the address), Aug 14, 2026; after photos only"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "What was the carpentry work? (optional)"
     ]
   },
@@ -82,7 +82,18 @@
       "a": "Often, yes. Amy's kitchen paint was 15-plus years old and out of style. Afterward she said: \"I never thought that something so little could be so big.\""
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/amy-cinco-ranch-west-katy-kitchen-after-wide.webp",
+      "alt": "Kitchen with white painted cabinets, a white island, dark granite counters and black hardware in Katy, TX",
+      "caption": "After: white cabinets and island around dark granite counters"
+    },
+    {
+      "src": "/images/projects/amy-cinco-ranch-west-katy-kitchen-after-cabinets.webp",
+      "alt": "White painted kitchen cabinets with crown molding and black pulls beside a dark stainless refrigerator in Katy, TX",
+      "caption": "After: painted cabinets and walls along the fridge wall"
+    }
+  ],
   "products": [
     "Sherwin-Williams Site White (SW 7070), walls",
     "Sherwin-Williams Extra White (SW 7006), trim",

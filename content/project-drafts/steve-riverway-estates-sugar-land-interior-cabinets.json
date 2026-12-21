@@ -4,10 +4,10 @@
     "sources": [
       "Google review (Steve H.) - matched to Steve Haas, confirm",
       "QuickBooks invoice Aug 2025",
-      "Neighborhood: Fort Bend CAD (Riverway Estates)"
+      "Neighborhood: Fort Bend CAD (Riverway Estates)",
+      "Photos: D:\\TPP Job Photos\\Interior\\2438 Glenholly Park Dr, Sugar Land (matches the address), Sep 6, 2025; after photos only; paint-can label photos not used"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the 'Steve H.' review is Steve Haas",
       "Which rooms? Cabinet color and products",
       "What was the non-painting issue Chris referred him for?"
@@ -61,6 +61,22 @@
       "a": "That's the goal. Steve said the scope reflected what he wanted and the crew completed it as submitted and on time."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/steve-riverway-estates-sugar-land-kitchen-cabinets-after.webp",
+      "alt": "Kitchen with white painted cabinets, granite counters and stainless appliances in Sugar Land, TX",
+      "caption": "After: white kitchen cabinets"
+    },
+    {
+      "src": "/images/projects/steve-riverway-estates-sugar-land-dining-after.webp",
+      "alt": "Empty dining area with gray walls, white baseboards and a chandelier in Sugar Land, TX",
+      "caption": "After: gray walls in the dining area"
+    },
+    {
+      "src": "/images/projects/steve-riverway-estates-sugar-land-living-after.webp",
+      "alt": "Empty living room with gray walls, white trim and a fireplace in Sugar Land, TX",
+      "caption": "After: the living room"
+    }
+  ],
   "products": []
 }

@@ -4,10 +4,10 @@
     "sources": [
       "Google review (Hassan Thomas)",
       "DripJobs proposal #1886121 (Jul 23, 2025, completed): wood fence staining 155 lf, picket replacement, wrought iron 95 lf both sides; $1,709.85",
-      "Neighborhood: Fort Bend CAD (Quiet Cove at Imperial)"
+      "Neighborhood: Fort Bend CAD (Quiet Cove at Imperial)",
+      "Photos: D:\\TPP Job Photos\\Exterior\\66 Quiet Park Dr, Sugar Land (matches the address), Oct 11, 2025; after photos only"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Stain color and iron paint color (optional)"
     ]
   },
@@ -79,7 +79,23 @@
       "a": "Yes. We replaced Hassan's broken and rotten pickets before staining."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/hassan-quiet-cove-imperial-sugar-land-fence-stained.webp",
+      "alt": "Stained wood privacy fence along a backyard planting bed in Sugar Land, TX",
+      "caption": "After: the stained wood fence"
+    },
+    {
+      "src": "/images/projects/hassan-quiet-cove-imperial-sugar-land-wrought-iron-gate.webp",
+      "alt": "Black wrought iron gate in an arched stucco entry in Sugar Land, TX",
+      "caption": "After: wrought iron gate at the entry"
+    },
+    {
+      "src": "/images/projects/hassan-quiet-cove-imperial-sugar-land-wrought-iron-railing.webp",
+      "alt": "Black wrought iron railings along a patio wall beside a pool in Sugar Land, TX",
+      "caption": "After: wrought iron railings around the patio"
+    }
+  ],
   "products": [
     "Exterior wood stain, one coat",
     "Sherwin-Williams Pro Industrial rust-inhibitive primer (spot-primed)",
