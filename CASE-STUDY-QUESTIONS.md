@@ -281,10 +281,10 @@ Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from
 ## tepper-avalon-riverstone-sugar-land-exterior
 **Dr. Tepper's Exterior Repaint in Avalon at Riverstone, Sugar Land**
 
-Sources: Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone)
+Sources: Video testimonial -bnDu_8HApE (Jan 8, 2026; transcript from owner); QuickBooks invoice Dec 2025; Neighborhood: Fort Bend CAD (Avalon at Riverstone); Photos: Google Drive Jobsite Media/Portfolio/Exterior/Camden springs exterior (owner confirmed it's the Teppers' house); license plate blurred. His neighbor down the street (QuickBooks: Camden Springs Ln, Oct 2025) is the job that led him to us
 
 - [ ] Photos (2–6 before/after)
-- [ ] Siding/trim materials, colors and any repairs
+- [ ] Exact colors, products and any repairs (optional)
 
 ## travis-briarwood-crossing-rosenberg-interior
 **The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
