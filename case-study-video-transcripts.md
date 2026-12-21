@@ -13,6 +13,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | SItjnyqD0o8 | She gave us a 20 out of 10! | Shih Fen | SHIHFEN LI, fence/doors/drywall, Riverstone North, Nov 2024 | shih-fen-riverstone-sugar-land-fence-doors-drywall |
 | tLfUJtXRwss | Really Pleased! | Vanessa | Old page: Southwest Houston interior + drywall; not in QuickBooks | vanessa-southwest-houston-interior-drywall |
 | yrbeE2EwCcA | She Wants To Adopt Us! | Sue Ellen | Sue Ellen Strapp, interior, Austin Park, Nov 2023 | sue-ellen-austin-park-sugar-land-interior |
+| gzCLxCBP1o0 | September 23, 2024 | Mr. & Mrs. Washington | Frankie Washington, exterior + insecticide + Hardie board, Aug 2024, Houston 77066 (outside service area) | none (out of area) |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -60,3 +61,8 @@ Recommend: "Yes, I will, absolutely."
 > Oh my gosh, if I could adopt painters, you would be on the top of my list. Chris and Leo were beyond my wildest best expectations.
 Recommend: "I would recommend you to any human being that needed a paint job, anywhere, anytime, any day."
 Did everything promised: "That and more. Thank you for fixing the little bits and bobs that my contractors messed up from when you were here before." "Absolutely brilliant job from top to bottom."
+
+## gzCLxCBP1o0: Mr. & Mrs. Washington (transcript from owner)
+Found us: online. Did everything promised: "You did it to satisfaction." "Pleased." Recommend: "about a nine out of 10."
+> I appreciate how you kept in contact with us during the whole process... I like that customer service.
+QuickBooks: Frankie Washington, Aug 2024, Houston 77066, outside the service area, so no draft.
