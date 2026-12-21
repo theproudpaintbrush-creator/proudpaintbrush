@@ -2,7 +2,8 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Sue Ellen, old testimonials page)",
+      "Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from owner)",
+      "Old testimonials page (Sue Ellen)",
       "QuickBooks invoice Nov 2023",
       "Neighborhood: Fort Bend CAD (Austin Park)"
     ],
@@ -10,7 +11,7 @@
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
       "The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?",
-      "What was left behind by the previous contractor?",
+      "Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)",
       "Colors and products"
     ]
   },
@@ -38,7 +39,7 @@
     "/interior-painting/hallway-and-staircase-painting",
     "/interior-painting/drywall-repair"
   ],
-  "summary": "Sue Ellen, a returning client, hired us to repaint two bedrooms, the upstairs hallway and landing, and the kitchen area: walls, ceilings, trim and doors. We also repaired ceiling drywall and fixed problems a previous contractor left behind. In her words: \"Chris and Leo were beyond my wildest best expectations.\" A project like this typically runs $3,400–$4,000.",
+  "summary": "Sue Ellen, a returning client, hired us to repaint two bedrooms, the upstairs hallway and landing, and the kitchen area: walls, ceilings, trim and doors. We also repaired ceiling drywall and fixed the \"little bits and bobs\" her other contractors had messed up. In her words: \"If I could adopt painters, you would be on the top of my list.\" A project like this typically runs $3,400–$4,000.",
   "facts": [
     {
       "label": "Rooms",
@@ -60,13 +61,18 @@
   "narrative": [
     "Sue Ellen had worked with us before, so when it was time to repaint more of her home, she called us back.",
     "The job covered two bedrooms, the upstairs hallway and stair landing, and the kitchen area and hallway. Every room got walls, ceiling, and trim and doors.",
-    "Some of the work wasn't just painting. A previous contractor had left problems behind, and we fixed them along with a ceiling drywall repair before painting.",
-    "Her words: \"Chris and Leo were beyond my wildest best expectations.\""
+    "Some of the work wasn't just painting. Other contractors had left \"little bits and bobs\" behind, and we fixed them along with a ceiling drywall repair before painting.",
+    "Her verdict: \"Chris and Leo were beyond my wildest best expectations.\" And: \"Absolutely brilliant job, from top to bottom.\"",
+    "Would she recommend us? \"I would recommend you to any human being that needed a paint job, anywhere, anytime, any day.\""
   ],
   "faqs": [
     {
       "q": "Can you fix another contractor's work?",
-      "a": "Yes. On Sue Ellen's home we fixed problems a previous contractor left behind before repainting."
+      "a": "Yes. On Sue Ellen's home we fixed the bits and pieces her other contractors had messed up before repainting."
+    },
+    {
+      "q": "Do clients hire you again?",
+      "a": "Often. Sue Ellen is a returning client. In her words: \"If I could adopt painters, you would be on the top of my list.\""
     }
   ],
   "photos": [],

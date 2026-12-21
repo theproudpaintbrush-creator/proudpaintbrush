@@ -12,6 +12,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | B3mAxVXwDoM | March 14, 2025 | Eleanor | Eleanor Lopez, exterior, Sweetwater, Feb 2025 | eleanor-sweetwater-sugar-land-exterior |
 | SItjnyqD0o8 | She gave us a 20 out of 10! | Shih Fen | SHIHFEN LI, fence/doors/drywall, Riverstone North, Nov 2024 | shih-fen-riverstone-sugar-land-fence-doors-drywall |
 | tLfUJtXRwss | Really Pleased! | Vanessa | Old page: Southwest Houston interior + drywall; not in QuickBooks | vanessa-southwest-houston-interior-drywall |
+| yrbeE2EwCcA | She Wants To Adopt Us! | Sue Ellen | Sue Ellen Strapp, interior, Austin Park, Nov 2023 | sue-ellen-austin-park-sugar-land-interior |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -54,3 +55,8 @@ Did everything promised: "You guys did more than that, more than I anticipated."
 Found us: through her brother ("they're with the same business group").
 > Yes you did. Really pleased.
 Recommend: "Yes, I will, absolutely."
+
+## yrbeE2EwCcA: Sue Ellen (transcript from owner)
+> Oh my gosh, if I could adopt painters, you would be on the top of my list. Chris and Leo were beyond my wildest best expectations.
+Recommend: "I would recommend you to any human being that needed a paint job, anywhere, anytime, any day."
+Did everything promised: "That and more. Thank you for fixing the little bits and bobs that my contractors messed up from when you were here before." "Absolutely brilliant job from top to bottom."

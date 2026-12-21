@@ -310,12 +310,12 @@ Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks i
 ## sue-ellen-austin-park-sugar-land-interior
 **Sue Ellen's Interior Repaint in Austin Park, Sugar Land**
 
-Sources: Video testimonial (Sue Ellen, old testimonials page); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park)
+Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from owner); Old testimonials page (Sue Ellen); QuickBooks invoice Nov 2023; Neighborhood: Fort Bend CAD (Austin Park)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] The old testimonials page says Sweetwater; county record says Austin Park. Which name do customers use?
-- [ ] What was left behind by the previous contractor?
+- [ ] Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)
 - [ ] Colors and products
 
 ## tepper-avalon-riverstone-sugar-land-exterior
