@@ -3,12 +3,12 @@
     "status": "draft - not published",
     "sources": [
       "Video testimonial tPna-OleItA (Judy, Lake House, Katy)",
-      "QuickBooks invoice Jun 2026"
+      "QuickBooks invoice Jun 2026",
+      "Spelling: listings for her street describe 'the gated Lake House community of Katy'; the site already uses 'Lake House'"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Which rooms? Colors and products",
-      "Is Judy's job related to the existing Lake House Landing painted brick page (Nick)?",
       "Transcribe or watch the video and add her quote"
     ]
   },
@@ -30,19 +30,19 @@
   "servicePaths": [
     "/interior-painting"
   ],
-  "summary": "Judy hired us to paint the interior of her home in the Lake House community in Katy. A project like this typically runs $1,000–$1,300.",
+  "summary": "Judy hired us to paint the interior of her home in the Lake House community in Katy. A job like this falls under our $1,950 project minimum.",
   "facts": [
     {
       "label": "Our scope",
       "value": "Interior painting"
     },
     {
-      "label": "Typical investment",
-      "value": "$1,000–$1,300 for a project like this"
+      "label": "Investment",
+      "value": "Falls under our $1,950 project minimum"
     }
   ],
   "narrative": [
-    "Judy's home is in Lake House, the newer lake community in Katy.",
+    "Judy's home is in Lake House, the gated lake community in Katy.",
     "We painted the interior of her home.",
     "TODO: add details from Judy's video."
   ],

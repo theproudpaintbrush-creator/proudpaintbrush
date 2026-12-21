@@ -23,7 +23,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 15 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 0 |
 | 16 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 1 |
 | 17 | [Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence](#jon-sugar-land-fence-staining) | Sugar Land, TX | 4 |
-| 18 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
+| 18 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 2 |
 | 19 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
 | 20 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
 | 21 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
@@ -38,7 +38,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 30 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 31 | [Satrice's Exterior Repaint and Siding Repair in Houston](#satrice-houston-exterior-siding-repair) | Houston, TX | 2 |
 | 32 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
-| 33 | [Shawn's Interior Repaint in Lakehouse, Katy](#shawn-lakehouse-katy-interior-repaint) | Lakehouse, Katy, TX | 7 |
+| 33 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
 | 34 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 2 |
 | 35 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 3 |
 | 36 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
@@ -211,11 +211,10 @@ Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, complete
 ## judy-lake-house-katy-interior
 **Judy's Interior Painting in Lake House, Katy**
 
-Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invoice Jun 2026
+Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invoice Jun 2026; Spelling: listings for her street describe 'the gated Lake House community of Katy'; the site already uses 'Lake House'
 
 - [ ] Photos (2–6 before/after)
 - [ ] Which rooms? Colors and products
-- [ ] Is Judy's job related to the existing Lake House Landing painted brick page (Nick)?
 - [ ] Transcribe or watch the video and add her quote
 
 ## karen-sienna-missouri-city-kitchen-cabinet-painting
@@ -357,13 +356,12 @@ Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026,
 - [ ] What does Scotty do (builder, investor, flipper)? The page avoids saying.
 - [ ] Did Scotty leave a review?
 
-## shawn-lakehouse-katy-interior-repaint
-**Shawn's Interior Repaint in Lakehouse, Katy**
+## shawn-lake-house-katy-interior-repaint
+**Shawn's Interior Repaint in Lake House, Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lakehouse' taken from the street name (Lakehouse Landing Dr, Katy 77493); Photos: Google Drive 'Lakehouse Landing Dr, Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)
+Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is Lakehouse Landing Dr) (Lakehouse Landing Dr, Katy 77493); Photos: Google Drive 'Lakehouse Landing Dr, Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Confirm the neighborhood: is this the Lakehouse community in Katy? (Not in Fort Bend CAD, likely Harris County.) Note the Judy draft spells it 'Lake House'; pick one spelling
 - [ ] Which rooms were painted? Walls only, or ceilings, trim and doors too?
 - [ ] Colors and products? (Invoice shows the base color plus 2 additional colors)
 - [ ] Before/after labels are a guess from photo dates: Apr 8 master bedroom = before, Apr 11 office and bedrooms = after. Please confirm, or swap in real before photos (the Apr 1-2 HEIC photos couldn't be converted here)

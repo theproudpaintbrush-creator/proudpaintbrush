@@ -3,12 +3,11 @@
     "status": "draft - not published",
     "sources": [
       "QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied)",
-      "Neighborhood: not found in Fort Bend CAD; 'Lakehouse' taken from the street name (Lakehouse Landing Dr, Katy 77493)",
+      "Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is Lakehouse Landing Dr) (Lakehouse Landing Dr, Katy 77493)",
       "Photos: Google Drive 'Lakehouse Landing Dr, Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026",
       "Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)"
     ],
     "todo": [
-      "Confirm the neighborhood: is this the Lakehouse community in Katy? (Not in Fort Bend CAD, likely Harris County.) Note the Judy draft spells it 'Lake House'; pick one spelling",
       "Which rooms were painted? Walls only, or ceilings, trim and doors too?",
       "Colors and products? (Invoice shows the base color plus 2 additional colors)",
       "Before/after labels are a guess from photo dates: Apr 8 master bedroom = before, Apr 11 office and bedrooms = after. Please confirm, or swap in real before photos (the Apr 1-2 HEIC photos couldn't be converted here)",
@@ -17,11 +16,11 @@
       "Did the customer leave a review or video?"
     ]
   },
-  "slug": "shawn-lakehouse-katy-interior-repaint",
-  "title": "Interior Repaint in Lakehouse, Katy | Proud Paintbrush",
-  "metaDescription": "Case study: Shawn's interior repaint in Lakehouse, Katy, with three wall colors and our extended warranty.",
-  "h1": "Shawn's Interior Repaint in Lakehouse, Katy",
-  "neighborhood": "Lakehouse",
+  "slug": "shawn-lake-house-katy-interior-repaint",
+  "title": "Interior Repaint in Lake House, Katy | Proud Paintbrush",
+  "metaDescription": "Case study: Shawn's interior repaint in Lake House, Katy, with three wall colors and our extended warranty.",
+  "h1": "Shawn's Interior Repaint in Lake House, Katy",
+  "neighborhood": "Lake House",
   "city": "Katy, TX",
   "completed": "March 2026",
   "date": "2026-03-09",
@@ -35,7 +34,7 @@
   "servicePaths": [
     "/interior-painting"
   ],
-  "summary": "Shawn hired us to repaint the interior of his home in Lakehouse, Katy. The job used his main color plus two additional colors, and he added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
+  "summary": "Shawn hired us to repaint the interior of his home in Lake House, Katy. The job used his main color plus two additional colors, and he added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
   "facts": [
     {
       "label": "Our scope",
@@ -55,7 +54,7 @@
     }
   ],
   "narrative": [
-    "Shawn's home is on Lakehouse Landing in Katy. He hired us to repaint the interior.",
+    "Shawn's home is in the Lake House community in Katy. He hired us to repaint the interior.",
     "On top of the main color, Shawn chose two additional colors for the job.",
     "While we worked, the floors were covered with paper held down with blue tape.",
     "Shawn also added our extended warranty to the job."
