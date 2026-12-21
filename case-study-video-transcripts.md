@@ -8,6 +8,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | 3rIAxmF9ow0 | You Did Awesome! | Jeff Durlein (confirmed) | Sugar Creek, Sugar Land: stucco exterior + interior rebuild | jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild |
 | -bnDu_8HApE | January 8, 2026 | Dr. Tepper | Eric Tepper, exterior, Avalon at Riverstone, Dec 2025 | tepper-avalon-riverstone-sugar-land-exterior |
 | a20JwINRrNc | October 6, 2025 | Herman & Lesty | Herman Rodriguez, exterior, Sep 2025, Houston 77004 (outside service area; old page said Sugar Land) | none (out of area) |
+| jF9-nlPZAYE | Beyond Expectations! | Michael | Old page: Sienna exterior; not in QuickBooks | michael-sienna-missouri-city-exterior |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
@@ -31,3 +32,8 @@ Did everything promised: "Absolutely." Found us: "from my neighbor who was havin
 Found us: "from Google review. You guys had some really good reviews online."
 Did everything promised: "Yes. Actually, looks great." Recommend: "100%. Yes."
 QuickBooks: Herman Rodriguez, exterior painting, Sep 2025, Houston 77004, outside the service area, so no draft.
+
+## jF9-nlPZAYE: Michael (transcript from owner)
+Found us: online, Google (mentions "Janice").
+> Absolutely. Yep. You did it and more. ... very pleased.
+Recommend: "100%. Definitely." "If there's anybody that needs a paint job, you need to have Chris do it."
