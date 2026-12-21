@@ -52,7 +52,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
     creator: { "@id": `${SITE_URL}/#business` },
     locationCreated: { "@type": "Place", name: project.city },
     about: project.services,
-    material: project.products,
+    material: project.products.length > 0 ? project.products : undefined,
     associatedMedia: project.photos.map((ph) => ({
       "@type": "ImageObject",
       contentUrl: `${SITE_URL}${ph.src}`,
@@ -117,10 +117,12 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
               <dt className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-2">Services</dt>
               <dd className="text-[#111111]">{project.services.join(", ")}</dd>
             </div>
-            <div>
-              <dt className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-2">Products</dt>
-              <dd className="text-[#111111]">{project.products.join(", ")}</dd>
-            </div>
+            {project.products.length > 0 && (
+              <div>
+                <dt className="text-xs font-semibold uppercase tracking-widest text-gray-500 mb-2">Products</dt>
+                <dd className="text-[#111111]">{project.products.join(", ")}</dd>
+              </div>
+            )}
           </dl>
 
           {/* SUMMARY (optional) */}
