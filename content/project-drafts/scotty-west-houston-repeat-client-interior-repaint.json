@@ -3,13 +3,13 @@
     "status": "draft - not published",
     "sources": [
       "QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026, mixing interior painting, exterior painting, drywall, carpentry and new construction prep",
-      "QuickBooks invoices whose address field reads Burgoyne Dr, Houston 77077: Jan 27, 2026 (Scope Of Work $2,882 + Additions $560 = $3,442); Apr 17, 2026 (Interior Painting Services $962); Jul 27, 2026 (Drywall Services $570)",
-      "Google Drive: Jobsite Media/.../Burgoyne (West Houston): 6 photos and 2 videos, videos dated Feb 24, 2026, uploaded Mar 10, 2026. One photo is named 'interior-painting-fulshear-powder-room.jpg' but shows the same bathroom as the others, so it is from this house.",
+      "QuickBooks invoices whose address field reads [street withheld], Houston 77077: Jan 27, 2026 (Scope Of Work $2,882 + Additions $560 = $3,442); Apr 17, 2026 (Interior Painting Services $962); Jul 27, 2026 (Drywall Services $570)",
+      "Google Drive: Jobsite Media/.../[street withheld] (West Houston): 6 photos and 2 videos, videos dated Feb 24, 2026, uploaded Mar 10, 2026. One photo is named 'interior-painting-fulshear-powder-room.jpg' but shows the same bathroom as the others, so it is from this house.",
       "Neighborhood: Harris County address, so no CAD lookup; 'West Houston' from the Drive folder"
     ],
     "todo": [
       "Photos are all 'after' shots. A before photo of any of these rooms would help.",
-      "Confirm the Jan 2026 invoice ($3,442, 'Scope Of Work' + 'Additions') is the work in the Burgoyne photos, and what that scope was (bedroom, hallway, primary bath, closet, doors and trim?). The price band on the page is based on that invoice alone.",
+      "Confirm the Jan 2026 invoice ($3,442, 'Scope Of Work' + 'Additions') is the work in the [street withheld] photos, and what that scope was (bedroom, hallway, primary bath, closet, doors and trim?). The price band on the page is based on that invoice alone.",
       "Did we do any of the bathroom remodel work (drywall, ceiling), or only the painting? The tile, tub and vanity are new in the photos.",
       "Wall, trim and ceiling colors and products",
       "Which invoice goes with which property? QuickBooks address fields point to several different properties (Richmond, Sugar Land, Houston, Clear Lake area, Fulshear, Rosenberg); please confirm before the page says how many homes.",

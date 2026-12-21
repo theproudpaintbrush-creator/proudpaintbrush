@@ -43,7 +43,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 ## alex-aliana-richmond-exterior-painting
 **Alex's Exterior Painting in Aliana, Richmond**
 
-Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20); Photos: Google Drive folder "Kininvie Crossing, Richmond" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred
+Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20); Photos: Google Drive folder "[street withheld]" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was painted: siding, trim, garage door, shutters? Full exterior or part of it?
@@ -72,7 +72,7 @@ Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJob
 ## daphne-katy-carpentry-interior-painting
 **Daphne's Carpentry and Bedroom Painting in Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive 'Violet Clover Ave, Katy' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped
+Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the carpentry? (27 hours on the invoice: trim, baseboards, doors, repairs?)
@@ -84,7 +84,7 @@ Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; In
 ## derrick-friendswood-exterior-limewash-stone
 **The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**
 
-Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:\TPP Job Photos\Exterior\2220 Pleasant Hill Dr, Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew
+Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:\TPP Job Photos\Exterior\[street withheld], Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the 'Additional Painting' line?
@@ -94,7 +94,7 @@ Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:
 ## donald-hunters-green-missouri-city-interior-painting
 **Donald's Interior Repaint in Hunters Green, Missouri City**
 
-Sources: QuickBooks invoice Mar 5, 2026 (Interior Painting Services $3,502, less $200 discount = $3,302); Neighborhood: Fort Bend CAD property record (subdivision Hunters Green); Photos: Google Drive folder "Sandy Knoll Dr." (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026
+Sources: QuickBooks invoice Mar 5, 2026 (Interior Painting Services $3,502, less $200 discount = $3,302); Neighborhood: Fort Bend CAD property record (subdivision Hunters Green); Photos: Google Drive folder "[street withheld]" (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026
 
 - [ ] Photos (2–6 before/after)
 - [ ] Which rooms were painted? The photos show the open living/dining room, the fireplace wall and the stair and upstairs balcony.
@@ -113,7 +113,7 @@ Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBo
 ## janiece-sienna-missouri-city-exterior-limewash-stone
 **The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City**
 
-Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\11 Lost Oak Ct, Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out
+Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\[street withheld], Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out
 
 - [ ] Photos (2–6 before/after)
 - [ ] Photos: 4 added from D:\TPP Job Photos (May 2025), but the limewash on the stone isn't clearly visible in them. Add a close-up of the limewashed stone if you have one.
@@ -127,7 +127,7 @@ Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and in
 ## jason-fieldstone-richmond-ceiling-drywall-repair
 **Jason's Ceiling Repair and Door Painting in Fieldstone, Richmond**
 
-Sources: QuickBooks invoice Apr 9, 2026 (Drywall Services $740; Interior Painting Services $143; Interior Painting Services 2 x $80 = $160); Neighborhood: Fort Bend CAD property record (subdivision Fieldstone Sec 5); Photos: Google Drive folder "Barchan Point Way, Richmond" (matches the QuickBooks address), uploaded Apr 18, 2026 (22 HEIC + 1 jpg)
+Sources: QuickBooks invoice Apr 9, 2026 (Drywall Services $740; Interior Painting Services $143; Interior Painting Services 2 x $80 = $160); Neighborhood: Fort Bend CAD property record (subdivision Fieldstone Sec 5); Photos: Google Drive folder "[street withheld], Richmond" (matches the QuickBooks address), uploaded Apr 18, 2026 (22 HEIC + 1 jpg)
 
 - [ ] Photos (2–6 before/after)
 - [ ] What caused the ceiling damage around the vent (a leak, condensation)?
@@ -147,7 +147,7 @@ Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; DripJobs p
 ## jon-sugar-land-fence-staining
 **Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence**
 
-Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99; QuickBooks invoice Apr 2026 ($1,498); Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots); Photos: D:\TPP Job Photos\Exterior\5707 Patterson Crossing Ln, Sugar Land (matches the address), Mar 19, 2026 estimate visit; before photos only
+Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99; QuickBooks invoice Apr 2026 ($1,498); Photos: Google Drive Portfolio/Fences/2026/[street withheld] (one real job photo is HEIC; the rest are screenshots); Photos: D:\TPP Job Photos\Exterior\[street withheld], Sugar Land (matches the address), Mar 19, 2026 estimate visit; before photos only
 
 - [ ] Photos (2–6 before/after)
 - [ ] Neighborhood (county lookup found no match for the address)
@@ -167,7 +167,7 @@ Sources: Video testimonial tPna-OleItA (Judy, Lake House, Katy); QuickBooks invo
 ## karen-sienna-missouri-city-kitchen-cabinet-painting
 **Karen's Kitchen Cabinet Painting in Sienna, Missouri City**
 
-Sources: QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint); Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City); Photos: Google Drive 'Chriesman Way' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped
+Sources: QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint); Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City); Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped
 
 - [ ] Photos (2–6 before/after)
 - [ ] Photos: only 1 usable photo (during: cabinet doors off). Add after photos of the cabinets, island and ceiling (could be pulled from the Jan 13-20 videos in the folder)
@@ -207,7 +207,7 @@ Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillip
 ## mcmillan-sienna-missouri-city-exterior
 **Mrs. McMillan's Exterior Repaint in Sienna, Missouri City**
 
-Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing); Photos: Google Drive Jobsite Media/Portfolio/Exterior/Five Oaks Ct (matches the QuickBooks address), Mar 18, 2026
+Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing); Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026
 
 - [ ] Photos (2–6 before/after)
 - [ ] Siding type, colors, repairs
@@ -290,11 +290,11 @@ Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026
 ## scotty-west-houston-repeat-client-interior-repaint
 **Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint**
 
-Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026, mixing interior painting, exterior painting, drywall, carpentry and new construction prep; QuickBooks invoices whose address field reads Burgoyne Dr, Houston 77077: Jan 27, 2026 (Scope Of Work $2,882 + Additions $560 = $3,442); Apr 17, 2026 (Interior Painting Services $962); Jul 27, 2026 (Drywall Services $570); Google Drive: Jobsite Media/.../Burgoyne (West Houston): 6 photos and 2 videos, videos dated Feb 24, 2026, uploaded Mar 10, 2026. One photo is named 'interior-painting-fulshear-powder-room.jpg' but shows the same bathroom as the others, so it is from this house.; Neighborhood: Harris County address, so no CAD lookup; 'West Houston' from the Drive folder
+Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026, mixing interior painting, exterior painting, drywall, carpentry and new construction prep; QuickBooks invoices whose address field reads [street withheld], Houston 77077: Jan 27, 2026 (Scope Of Work $2,882 + Additions $560 = $3,442); Apr 17, 2026 (Interior Painting Services $962); Jul 27, 2026 (Drywall Services $570); Google Drive: Jobsite Media/.../[street withheld] (West Houston): 6 photos and 2 videos, videos dated Feb 24, 2026, uploaded Mar 10, 2026. One photo is named 'interior-painting-fulshear-powder-room.jpg' but shows the same bathroom as the others, so it is from this house.; Neighborhood: Harris County address, so no CAD lookup; 'West Houston' from the Drive folder
 
 - [ ] Photos (2–6 before/after)
 - [ ] Photos are all 'after' shots. A before photo of any of these rooms would help.
-- [ ] Confirm the Jan 2026 invoice ($3,442, 'Scope Of Work' + 'Additions') is the work in the Burgoyne photos, and what that scope was (bedroom, hallway, primary bath, closet, doors and trim?). The price band on the page is based on that invoice alone.
+- [ ] Confirm the Jan 2026 invoice ($3,442, 'Scope Of Work' + 'Additions') is the work in the [street withheld] photos, and what that scope was (bedroom, hallway, primary bath, closet, doors and trim?). The price band on the page is based on that invoice alone.
 - [ ] Did we do any of the bathroom remodel work (drywall, ceiling), or only the painting? The tile, tub and vanity are new in the photos.
 - [ ] Wall, trim and ceiling colors and products
 - [ ] Which invoice goes with which property? QuickBooks address fields point to several different properties (Richmond, Sugar Land, Houston, Clear Lake area, Fulshear, Rosenberg); please confirm before the page says how many homes.
@@ -305,7 +305,7 @@ Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026,
 ## shawn-lake-house-katy-interior-repaint
 **Shawn's Interior Repaint in Lake House, Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is Lakehouse Landing Dr) (Lakehouse Landing Dr, Katy 77493); Photos: Google Drive 'Lakehouse Landing Dr, Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)
+Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Which rooms were painted? Walls only, or ceilings, trim and doors too?
@@ -327,7 +327,7 @@ Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript
 ## steve-riverway-estates-sugar-land-interior-cabinets
 **Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land**
 
-Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates); Photos: D:\TPP Job Photos\Interior\2438 Glenholly Park Dr, Sugar Land (matches the address), Sep 6, 2025; after photos only; paint-can label photos not used
+Sources: Google review (Steve H.) - matched to Steve Haas, confirm; QuickBooks invoice Aug 2025; Neighborhood: Fort Bend CAD (Riverway Estates); Photos: D:\TPP Job Photos\Interior\[street withheld], Sugar Land (matches the address), Sep 6, 2025; after photos only; paint-can label photos not used
 
 - [ ] Photos (2–6 before/after)
 - [ ] Confirm the 'Steve H.' review is Steve Haas
