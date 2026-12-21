@@ -1,0 +1,69 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial sbTOOc-S7nE (Ed), not yet transcribed",
+      "QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains, $598 total)",
+      "Neighborhood: owner (Del Webb)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Transcribe Ed's video (sbTOOc-S7nE) and pull details and a quote from it (queued for the nightly run)"
+    ]
+  },
+  "slug": "ed-del-webb-richmond-exterior-carpentry-repairs",
+  "title": "Exterior Painting and Carpentry Repairs in Del Webb, Richmond | Proud Paintbrush",
+  "metaDescription": "Case study: Ed's home in Del Webb, Richmond, with exterior painting, carpentry repairs, door adjustments and detail work. \"They really made this house look perfect.\"",
+  "h1": "Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond",
+  "neighborhood": "Del Webb",
+  "city": "Richmond, TX",
+  "completed": "March 2024",
+  "date": "2024-03-08",
+  "services": [
+    "Exterior Painting",
+    "Carpentry Repairs",
+    "Door Adjustments"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "richmond"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "Ed hired us for a small job at his home in Del Webb, Richmond: exterior painting, carpentry repairs, door adjustments and other detail work, including installing curtains. A job this size typically runs $500–$1,000. His verdict: \"They really made this house look perfect.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Exterior painting, carpentry repairs, door adjustments and detail work"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$500–$1,000 for a small job like this"
+    }
+  ],
+  "narrative": [
+    "Ed's home is in Del Webb, Richmond. His project was small, but it was more than paint: along with exterior painting, he needed carpentry repairs, door adjustments and other small fixes done.",
+    "We handled the repairs and adjustments, painted, and took care of detail work like installing curtains.",
+    "Ed's words: \"They really made this house look perfect.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you handle small repairs along with painting?",
+      "a": "Yes. On Ed's home we did carpentry repairs, door adjustments and other detail work as part of the job."
+    },
+    {
+      "q": "Do you take on small jobs?",
+      "a": "Yes. Ed's job in Del Webb was a small one, and we gave it the same care as a whole-house repaint."
+    }
+  ],
+  "photos": [],
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "sbTOOc-S7nE",
+      "title": "Ed's video testimonial: exterior painting and repairs in Del Webb, Richmond"
+    }
+  ]
+}

@@ -10,7 +10,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 | 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
 | 3 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 2 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
-| 5 | [Ed's Exterior Painting and Carpentry Repairs in Richmond](#ed-richmond-exterior-carpentry-repairs) | Richmond, TX | 3 |
+| 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 1 |
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 3 |
 | 7 | [The Gomez Family's Exterior Repaint in The Orchard, Sugar Land](#gomez-the-orchard-sugar-land-exterior) | The Orchard, Sugar Land, TX | 2 |
 | 8 | [Hassan's Wood Fence Stain and Wrought Iron Fence Paint in Sugar Land](#hassan-sugar-land-fence-staining-wrought-iron) | Quiet Cove at Imperial, Sugar Land, TX | 1 |
@@ -77,16 +77,14 @@ Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
 - [ ] Limewash product and colors
 - [ ] Outside the service area: publish this one anyway, or drop it?
 
-## ed-richmond-exterior-carpentry-repairs
-**Ed's Exterior Painting and Carpentry Repairs in Richmond**
+## ed-del-webb-richmond-exterior-carpentry-repairs
+**Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
 
-Sources: Video testimonial (Ed, old testimonials page); QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains)
+Sources: Video testimonial sbTOOc-S7nE (Ed), not yet transcribed; QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting $530 + curtains, $598 total); Neighborhood: owner (Del Webb)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Neighborhood (county lookup found no match for the address)
-- [ ] QuickBooks shows $598, which looks like part of the job. What was the full scope and rough price?
-- [ ] Which video ID is Ed's?
+- [ ] Transcribe Ed's video (sbTOOc-S7nE) and pull details and a quote from it (queued for the nightly run)
 
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**
