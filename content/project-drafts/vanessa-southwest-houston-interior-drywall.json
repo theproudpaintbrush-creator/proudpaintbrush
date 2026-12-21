@@ -1,0 +1,67 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner)",
+      "Old testimonials page (Vanessa, Southwest Houston, interior painting and drywall)",
+      "Not found in QuickBooks"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?",
+      "Neighborhood within Southwest Houston",
+      "What drywall work and which rooms?"
+    ]
+  },
+  "slug": "vanessa-southwest-houston-interior-drywall",
+  "title": "Interior Painting and Drywall, Southwest Houston | Proud Paintbrush",
+  "metaDescription": "Case study: Vanessa's interior painting and drywall work in Southwest Houston. \"Really pleased... I will absolutely recommend you.\"",
+  "h1": "Vanessa's Interior Painting and Drywall Work in Southwest Houston",
+  "neighborhood": "Southwest Houston",
+  "city": "Houston, TX",
+  "completed": "TODO",
+  "date": "TODO",
+  "services": [
+    "Interior Painting",
+    "Drywall Repair"
+  ],
+  "kind": "interior",
+  "cities": [
+    "southwest-houston"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/drywall-repair"
+  ],
+  "summary": "Vanessa heard about Chris through her brother, who is in the same business group, and hired us for drywall work and interior painting at her home in Southwest Houston. Did we do everything we said we would? \"Yes you did. Really pleased.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Drywall work and interior painting"
+    },
+    {
+      "label": "How she found us",
+      "value": "Her brother, through the same business group"
+    }
+  ],
+  "narrative": [
+    "Vanessa's home is in Southwest Houston. She heard about Chris through her brother, who belongs to the same business group.",
+    "She hired us for drywall work and interior painting. We repaired the drywall first so the paint would go on smooth walls, then painted.",
+    "Did we do everything we said we would? \"Yes you did. Really pleased.\"",
+    "Would she recommend us to family and friends? \"Yes, I will, absolutely.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you work in Southwest Houston?",
+      "a": "Yes. Vanessa's interior and drywall project is one of our Southwest Houston jobs."
+    }
+  ],
+  "photos": [],
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "tLfUJtXRwss",
+      "title": "Vanessa's video testimonial: Southwest Houston"
+    }
+  ]
+}

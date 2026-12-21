@@ -1,0 +1,91 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial AnJpFabDhOw 'Fantastic Job!' (Rebecca)",
+      "Video testimonial 4K_j8zfo2zQ 'The Olsons' (not yet transcribed)",
+      "QuickBooks invoice Jan 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Confirm the colors and products used",
+      "Watch the 'The Olsons' video and add a quote if it is better"
+    ]
+  },
+  "slug": "olson-sienna-missouri-city-whole-home-interior",
+  "title": "Whole-Home Interior Repaint, Sienna, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: every room of the Olsons' Sienna home painted before they moved in, from the foyer to four closets, while the crew worked around the family.",
+  "h1": "The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City",
+  "neighborhood": "Sienna",
+  "city": "Missouri City, TX",
+  "completed": "January 2025",
+  "date": "2025-01-09",
+  "services": [
+    "Interior Painting",
+    "Wall Painting",
+    "Kitchen Painting",
+    "Bathroom Painting",
+    "Bedroom Painting",
+    "Office Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/wall-painting"
+  ],
+  "summary": "Rebecca Olson and her family hired us to paint their entire home before they unpacked. That was more than 20 spaces: foyer, living and dining rooms, kitchen, pantry, two offices, the primary suite, guest bedrooms, every bathroom, the laundry room, hallways and closets. Rebecca found us through Google reviews and rated us a 10 out of 10. A whole-home interior this size typically runs $20,000–$25,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Every room in the house, 20+ spaces"
+    },
+    {
+      "label": "Rooms",
+      "value": "Foyer, living, dining, kitchen, pantry, 2 offices, common room, primary bedroom/bath/closet, guest bedrooms and baths, Jack-and-Jill bath, laundry, hallways and closets"
+    },
+    {
+      "label": "Timing",
+      "value": "Before the family unpacked"
+    },
+    {
+      "label": "How they found us",
+      "value": "Google search and reviews"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$20,000–$25,000 for a whole-home interior this size"
+    }
+  ],
+  "narrative": [
+    "The Olsons wanted the whole house painted before they unpacked, so it had to be done once and done right.",
+    "Rebecca found us with a Google search, read the reviews and called Chris.",
+    "The list covered more than 20 spaces: the foyer, living room, dining room, kitchen and pantry, two offices, a common room, the primary bedroom, bathroom and closet, the guest bedrooms, the guest and Jack-and-Jill bathrooms, the laundry room, and every hallway and closet. Partway through, a set of add-ons joined the scope.",
+    "Rebecca described herself as picky, and the plan changed more than once. The crew adjusted as they went, worked around the family and their belongings, and kept out of the way.",
+    "Her verdict: \"It was a really amazing experience, as good as it can be when your entire house is being painted.\""
+  ],
+  "faqs": [
+    {
+      "q": "Can you paint the whole house before we move in?",
+      "a": "Yes. For the Olsons we painted every room, more than 20 spaces, so they could unpack into a finished home."
+    },
+    {
+      "q": "What if I change my mind during the project?",
+      "a": "We adjust. Rebecca said the team was \"fantastic with all of my pickiness and pivoting when necessary.\""
+    }
+  ],
+  "photos": [],
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "AnJpFabDhOw",
+      "title": "The Olsons' video testimonial: Sienna, Missouri City"
+    },
+    {
+      "youtubeId": "4K_j8zfo2zQ",
+      "title": "The Olsons' video testimonial: Sienna, Missouri City"
+    }
+  ]
+}

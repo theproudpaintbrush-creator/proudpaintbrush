@@ -1,0 +1,75 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Morgan Fritchie)",
+      "QuickBooks invoice Sep 2025",
+      "Neighborhood: Fort Bend CAD property record (subdivision)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "What happened in phase 1 and phase 2?",
+      "Texture type"
+    ]
+  },
+  "slug": "morgan-katy-ceiling-leak-repair",
+  "title": "Ceiling Leak Repair in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: a bedroom ceiling in Katy repaired after a leak, with damaged drywall removed, new drywall installed, texture matched and painted.",
+  "h1": "Morgan's Bedroom Ceiling Repair After a Leak in Katy",
+  "neighborhood": "Kelliwood Pointe",
+  "city": "Katy, TX",
+  "completed": "September 2025",
+  "date": "2025-09-16",
+  "services": [
+    "Drywall Repair",
+    "Ceiling Repair",
+    "Texture Matching",
+    "Ceiling Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/drywall-repair",
+    "/interior-painting/ceiling-painting"
+  ],
+  "summary": "A small leak damaged the ceiling in one of Morgan's bedrooms. We removed the damaged drywall, installed new drywall, matched the texture and painted, in two phases. Morgan said the repairs look seamless. A ceiling repair like this typically runs $900–$1,500.",
+  "facts": [
+    {
+      "label": "Cause",
+      "value": "A small leak in a bedroom"
+    },
+    {
+      "label": "Our scope",
+      "value": "Remove damaged drywall, install new, texture and paint"
+    },
+    {
+      "label": "Phases",
+      "value": "2"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$900–$1,500 for a ceiling repair like this"
+    }
+  ],
+  "narrative": [
+    "A small leak left a damaged section of ceiling in one of the bedrooms in Morgan's Katy home.",
+    "Once the leak was fixed, we cut out the damaged drywall and installed new drywall in its place.",
+    "The repair was done in two phases. Drywall compound needs time to dry, and rushing it is what makes a patch show.",
+    "We matched the texture to the rest of the ceiling and painted. Morgan said every step happened on time and the repair looks seamless."
+  ],
+  "faqs": [
+    {
+      "q": "Can you fix a ceiling after a leak?",
+      "a": "Yes. On Morgan's ceiling we removed the damaged drywall, installed new drywall, matched the texture and painted."
+    },
+    {
+      "q": "Will the repaired spot show?",
+      "a": "Not if the texture is matched and the compound is allowed to dry. Morgan said the repair looks seamless."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

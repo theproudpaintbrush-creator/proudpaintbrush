@@ -1,0 +1,59 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Kerry, old testimonials page)",
+      "Not found in QuickBooks"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?",
+      "Neighborhood",
+      "Which rooms? Colors and products",
+      "Which video ID is Kerry's?"
+    ]
+  },
+  "slug": "kerry-sugar-land-full-interior",
+  "title": "Full Interior Repaint, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Kerry's full interior repaint in Sugar Land. A particular, demanding project, rated 10 out of 10. Found us on Nextdoor.",
+  "h1": "Kerry's Full Interior Repaint in Sugar Land",
+  "neighborhood": "TODO",
+  "city": "Sugar Land, TX",
+  "completed": "TODO",
+  "date": "TODO",
+  "services": [
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/wall-painting"
+  ],
+  "summary": "Kerry found us on Nextdoor and hired us for a full interior repaint of her Sugar Land home. She described herself as \"very particular and demanding,\" and rated the result a 10 out of 10.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Full interior repaint"
+    },
+    {
+      "label": "How she found us",
+      "value": "Nextdoor"
+    }
+  ],
+  "narrative": [
+    "Kerry found us through Nextdoor and hired us to repaint the entire interior of her Sugar Land home.",
+    "She knew exactly what she wanted, and she held us to it.",
+    "Her verdict: \"We were very particular and demanding, and you rose up and did a great job. 10 out of 10.\""
+  ],
+  "faqs": [
+    {
+      "q": "What if I have very high standards?",
+      "a": "Good. Kerry described herself as very particular and demanding, and rated our work a 10 out of 10."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

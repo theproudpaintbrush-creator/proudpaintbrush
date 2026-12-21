@@ -1,0 +1,70 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Travis Phillips)",
+      "QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Which rooms downstairs and upstairs? Colors and products",
+      "What is the '5 year warranty/paint upgrade'? Confirm wording for the page"
+    ]
+  },
+  "slug": "travis-briarwood-crossing-rosenberg-interior",
+  "title": "Whole-Home Interior Repaint, Rosenberg | Proud Paintbrush",
+  "metaDescription": "Case study: the Phillips family's interior repainted downstairs and up in Briarwood Crossing, Rosenberg, with a paint upgrade and 5-year warranty.",
+  "h1": "The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg",
+  "neighborhood": "Briarwood Crossing",
+  "city": "Rosenberg, TX",
+  "completed": "July 2025",
+  "date": "2025-07-23",
+  "services": [
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "rosenberg"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/wall-painting"
+  ],
+  "summary": "Travis and his family hired us to repaint the inside of their home in Briarwood Crossing, Rosenberg. We started downstairs, then added the upstairs, with a paint upgrade and a 5-year warranty. Travis said the crew was \"nothing short of amazing.\" A project like this typically runs $8,500–$9,500.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Interior repaint downstairs, then upstairs"
+    },
+    {
+      "label": "Paint",
+      "value": "Upgraded paint with a 5-year warranty"
+    },
+    {
+      "label": "Crew",
+      "value": "Chris (crew lead) and Alex"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$8,500–$9,500 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Travis Phillips and his family live in Briarwood Crossing in Rosenberg. They hired us to repaint the inside of their home.",
+    "They chose a paint upgrade that comes with a 5-year warranty. We started with the main interior, and later that month we added the upstairs.",
+    "The family was home during the work. Travis said the crew, led by Chris with his assistant Alex, were \"incredibly hospitable to me and my family, always respectful, kind, and patient,\" and took the time to walk them through every step.",
+    "His verdict: \"We couldn't be happier with the results.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you offer a warranty on interior painting?",
+      "a": "Yes. The Phillips family chose a paint upgrade with a 5-year warranty."
+    },
+    {
+      "q": "Can you paint while we're living in the house?",
+      "a": "Yes. The Phillips family was home throughout, and the crew walked them through each step."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

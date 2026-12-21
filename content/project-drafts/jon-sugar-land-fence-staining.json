@@ -1,0 +1,108 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99",
+      "QuickBooks invoice Apr 2026 ($1,498)",
+      "Photos: Google Drive Portfolio/Fences/2026/[street withheld] (one real job photo is HEIC; the rest are screenshots)",
+      "Photos: D:\\TPP Job Photos\\Exterior\\[street withheld], Sugar Land (matches the address), Mar 19, 2026 estimate visit; before photos only"
+    ],
+    "todo": [
+      "Neighborhood (county lookup found no match for the address)",
+      "Stain colors (optional)",
+      "Did Jon leave a review or video?",
+      "Photos: add after photos of the stained fence (only before photos from the estimate visit so far)"
+    ]
+  },
+  "slug": "jon-sugar-land-fence-staining",
+  "title": "Fence Staining, 303 Feet of 6-Foot Fence, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: about 303 linear feet of 6-foot wood fence repaired and stained in Sugar Land, with popped nails re-set, loose boards secured, pickets replaced and the walkways pressure washed.",
+  "h1": "Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence",
+  "neighborhood": "Sugar Land",
+  "city": "Sugar Land, TX",
+  "completed": "May 2026",
+  "date": "2026-04-27",
+  "services": [
+    "Fence Staining",
+    "Fence Repairs",
+    "Pressure Washing"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting#add-ons",
+    "/exterior-painting/pressure-washing"
+  ],
+  "summary": "Jon's wood fence in Sugar Land, about 303 linear feet and 6 feet tall, needed stain and some fixing. We replaced pickets, re-set popped nails and secured loose boards, then stained his side of the fence plus the street-facing side, back-brushing for even coverage. He added walkway pressure washing and, partway through, a second stain color. A job like this falls under our $1,950 project minimum.",
+  "facts": [
+    {
+      "label": "Fence",
+      "value": "About 303 linear feet of 6-foot wood fence"
+    },
+    {
+      "label": "Sides stained",
+      "value": "One full side plus the street-facing side"
+    },
+    {
+      "label": "Repairs",
+      "value": "Up to two pickets replaced, popped nails re-nailed, loose boards secured"
+    },
+    {
+      "label": "Prep",
+      "value": "Surrounding concrete and landscaping protected, light cleaning, loose material removed, spot sanding"
+    },
+    {
+      "label": "Stain",
+      "value": "Exterior wood stain, back-brushed or back-rolled for even penetration, on pickets, rails, posts and caps"
+    },
+    {
+      "label": "Add-ons",
+      "value": "Pressure washing of the concrete walkways; a second stain color added by change order"
+    },
+    {
+      "label": "Investment",
+      "value": "Falls under our $1,950 project minimum"
+    }
+  ],
+  "narrative": [
+    "Jon's home is in Sugar Land, and his wood fence runs about 303 linear feet at 6 feet tall. It was still in stainable condition, but it had popped nails, a few loose boards and pickets that needed replacing.",
+    "Before any stain went on, we protected the concrete, landscaping and gates around the fence, then inspected it board by board. We replaced pickets, re-nailed popped nails and secured loose boards so the fence would be solid under the new finish.",
+    "Prep was a light cleaning to remove dust and debris, taking off loose material and spot sanding where needed. Then we stained one full side of the fence plus the side that faces the street: pickets, rails, posts and caps, back-brushing as we went so the stain soaked in evenly instead of sitting on the surface.",
+    "Jon also had us pressure wash the concrete walkways. Partway through, he decided he wanted a second stain color, which we added with a small change order."
+  ],
+  "faqs": [
+    {
+      "q": "Do you fix a fence before staining it?",
+      "a": "Minor fixes, yes. On Jon's fence we replaced pickets, re-nailed popped nails and secured loose boards before staining. Major rebuilds or post replacement are quoted separately."
+    },
+    {
+      "q": "Do you stain both sides of a fence?",
+      "a": "Whatever you choose. Jon had us stain his side of the fence plus the street-facing side."
+    },
+    {
+      "q": "Why back-brush fence stain?",
+      "a": "Back-brushing works the stain into the wood so it penetrates evenly, instead of drying on the surface where it can peel or look blotchy."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-side-yard.webp",
+      "alt": "Weathered gray wood fence along a side yard before staining in Sugar Land, TX",
+      "caption": "Before: weathered fence along the side yard"
+    },
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-backyard.webp",
+      "alt": "Weathered wood privacy fence around a backyard before staining in Sugar Land, TX",
+      "caption": "Before: the backyard fence line"
+    },
+    {
+      "src": "/images/projects/jon-sugar-land-fence-before-back-corner.webp",
+      "alt": "Weathered wood fence in a back corner of the yard before staining in Sugar Land, TX",
+      "caption": "Before: back corner of the fence"
+    }
+  ],
+  "products": []
+}

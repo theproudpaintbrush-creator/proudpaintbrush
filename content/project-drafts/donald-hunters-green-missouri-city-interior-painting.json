@@ -1,0 +1,90 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Mar 5, 2026 (Interior Painting Services $3,502, less $200 discount = $3,302)",
+      "Neighborhood: Fort Bend CAD property record (subdivision Hunters Green)",
+      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026"
+    ],
+    "todo": [
+      "Which rooms were painted? The photos show the open living/dining room, the fireplace wall and the stair and upstairs balcony.",
+      "Were the walls, trim, crown molding, mantel and stair balusters all part of the scope, or walls only?",
+      "Colors and products?",
+      "A true before photo (all 5 Drive photos look like finished work)",
+      "Did the customer leave a review or video?"
+    ]
+  },
+  "slug": "donald-hunters-green-missouri-city-interior-painting",
+  "title": "Interior Painting in Hunters Green, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: an interior repaint for Donald's home in Hunters Green, Missouri City, covering the open living and dining room and the stairwell.",
+  "h1": "Donald's Interior Repaint in Hunters Green, Missouri City",
+  "neighborhood": "Hunters Green",
+  "city": "Missouri City, TX",
+  "completed": "March 2026",
+  "date": "2026-03-05",
+  "services": [
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/wall-painting"
+  ],
+  "summary": "We painted the interior of Donald's two-story home in Hunters Green, Missouri City. The photos show the long open living and dining room, the brick fireplace wall and the stairwell up to the balcony. An interior job like this typically runs $3,000–$3,600.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Interior painting"
+    },
+    {
+      "label": "Areas shown",
+      "value": "Open living and dining room, fireplace wall, stairwell and balcony"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$3,000–$3,600 for an interior like this"
+    }
+  ],
+  "narrative": [
+    "Donald's home is in Hunters Green, a neighborhood in Missouri City. He hired us to paint the interior.",
+    "The main room is long and open, with the living area and fireplace at one end and the dining table at the other. Big windows run along the back wall, so the walls get a lot of daylight.",
+    "Furniture was pulled to the center of the room and the dining chairs went up on the table, which kept the walls clear to work.",
+    "The photos also show the stairwell and the upstairs balcony, with white balusters and trim against the walls."
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint interiors in Hunters Green?",
+      "a": "Yes. Donald's home in Hunters Green, Missouri City, is one example."
+    },
+    {
+      "q": "Do I need to move my furniture out before you paint?",
+      "a": "No. In Donald's home we moved furniture to the middle of the room and stacked the dining chairs on the table, so the walls were clear to paint."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/donald-hunters-green-living-room-fireplace.webp",
+      "alt": "Freshly painted living room walls around a red brick fireplace with a white mantel in Missouri City, TX",
+      "caption": "After: the living room and fireplace wall"
+    },
+    {
+      "src": "/images/projects/donald-hunters-green-open-living-dining.webp",
+      "alt": "Long open living and dining room with freshly painted walls and white window trim in Missouri City, TX",
+      "caption": "After: the open living and dining room"
+    },
+    {
+      "src": "/images/projects/donald-hunters-green-fireplace-wall-corner.webp",
+      "alt": "Painted walls, white crown molding and window trim next to a brick fireplace in Missouri City, TX",
+      "caption": "After: walls and trim beside the fireplace"
+    },
+    {
+      "src": "/images/projects/donald-hunters-green-stair-balcony-balusters.webp",
+      "alt": "Stairwell and upstairs balcony with white balusters and painted walls in Missouri City, TX",
+      "caption": "After: the stairwell and balcony"
+    }
+  ],
+  "products": []
+}

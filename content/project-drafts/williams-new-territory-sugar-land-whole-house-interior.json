@@ -1,0 +1,60 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial Z208PaNZY4U (June 3, 2024; transcript from owner)",
+      "Old testimonials page (Mr. & Mrs. Williams, New Territory, whole-house interior)",
+      "Not found in QuickBooks under Williams (maybe billed under another name?)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "The video is June 3, 2024, but no Williams interior is in QuickBooks then. Was it billed under another name? Roughly what did it cost (for the price range)?",
+      "Which part of New Territory? Rooms, colors and products"
+    ]
+  },
+  "slug": "williams-new-territory-sugar-land-whole-house-interior",
+  "title": "Whole-House Interior Repaint, New Territory, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Mr. and Mrs. Williams's whole-house interior repaint in New Territory, Sugar Land: everything promised \"and beyond.\"",
+  "h1": "Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land",
+  "neighborhood": "New Territory",
+  "city": "Sugar Land, TX",
+  "completed": "June 2024",
+  "date": "2024-06-03",
+  "services": [
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/wall-painting"
+  ],
+  "summary": "Mr. and Mrs. Williams hired us to repaint the whole interior of their home in New Territory. Asked if we did everything we promised, they said: \"Yes, yes, and beyond.\"",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Whole-house interior repaint"
+    }
+  ],
+  "narrative": [
+    "Mr. and Mrs. Williams live in New Territory in Sugar Land. They hired us to repaint the entire interior of their home.",
+    "TODO: add rooms, colors and details.",
+    "Did we do everything we said we would? \"Yes, yes, and beyond.\" Would they recommend us to friends? \"Definitely.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint whole-house interiors in New Territory?",
+      "a": "Yes. The Williamses' whole-house interior is one of our New Territory projects."
+    }
+  ],
+  "photos": [],
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "Z208PaNZY4U",
+      "title": "Mr. and Mrs. Williams' video testimonial: New Territory, Sugar Land"
+    }
+  ]
+}

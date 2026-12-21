@@ -1,0 +1,90 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Dec 2025 (Cabinet Painting, fine finish roller & brush, full scope text; Interior Wall Painting - Kitchen Island Accent; Living Room Ceiling Repaint)",
+      "Neighborhood: Fort Bend CAD property record (Sienna Village of Shipmans Landing Sec 6, Missouri City)",
+      "Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address), Jan 15, 2026; 9 videos and 1 HEIC skipped"
+    ],
+    "todo": [
+      "Photos: only 1 usable photo (during: cabinet doors off). Add after photos of the cabinets, island and ceiling (could be pulled from the Jan 13-20 videos in the folder)",
+      "Cabinet color, island accent color and products?",
+      "How long did the job take?",
+      "Did the customer leave a review or video?"
+    ]
+  },
+  "slug": "karen-sienna-missouri-city-kitchen-cabinet-painting",
+  "title": "Kitchen Cabinet Painting in Sienna, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: Karen's kitchen cabinets in Sienna, Missouri City, painted with a fine-finish roller and brush, plus a kitchen island accent and a ceiling repaint.",
+  "h1": "Karen's Kitchen Cabinet Painting in Sienna, Missouri City",
+  "neighborhood": "Sienna",
+  "city": "Missouri City, TX",
+  "completed": "December 2025",
+  "date": "2025-12-19",
+  "services": [
+    "Cabinet Painting",
+    "Accent Wall Painting",
+    "Ceiling Painting"
+  ],
+  "kind": "cabinet",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/cabinet-painting",
+    "/interior-painting/accent-wall-painting",
+    "/interior-painting/ceiling-painting"
+  ],
+  "summary": "Karen hired us to paint her kitchen cabinets in Sienna's Village of Shipmans Landing. We used our fine-finish roller and brush method, which costs less than spraying and still leaves a smooth finish. We also painted the kitchen island as an accent and repainted the living room ceiling. A project like this typically runs $4,000–$5,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Kitchen cabinets, kitchen island accent, living room ceiling"
+    },
+    {
+      "label": "Cabinet method",
+      "value": "Fine-finish roller and brush (not sprayed)"
+    },
+    {
+      "label": "Prep",
+      "value": "Doors and drawers removed and labeled, degreased, sanded, filled, bonding primer"
+    },
+    {
+      "label": "Finish",
+      "value": "2 coats of cabinet-grade paint, sanded between coats"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$4,000–$5,000 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Karen's home is in the Village of Shipmans Landing in Sienna, Missouri City. She wanted her kitchen cabinets painted, the kitchen island done as an accent, and the living room ceiling repainted.",
+    "For the cabinets she chose our fine-finish roller and brush method. It costs less than spraying, and with the right rollers and brushes it still leaves a smooth finish with very little roller texture. It's also easier to touch up later than a sprayed finish.",
+    "Prep is most of the work. We covered the floors, countertops and appliances, and masked the walls and backsplash. We took off the doors and drawer fronts, labeled every one so it goes back in the same spot, and removed the hardware. Then we cleaned every surface with degreaser, sanded it, and filled dents and holes with wood filler.",
+    "Next came one coat of bonding primer made for cabinets, a light sanding, and two coats of cabinet-grade paint, with a light sanding between coats. Once the paint had cured, we put the doors, drawers and hardware back, pulled the masking, and did a final walkthrough with Karen.",
+    "Alongside the cabinets, we painted the kitchen island as an accent and repainted the living room ceiling."
+  ],
+  "faqs": [
+    {
+      "q": "Do you have to spray cabinets to get a smooth finish?",
+      "a": "No. Karen's cabinets were done with fine-finish rollers and brushes, sanded between coats. It costs less than spraying and is easier to touch up later. Spraying is available as an upgrade."
+    },
+    {
+      "q": "How do you prep cabinets before painting?",
+      "a": "On Karen's job we removed and labeled the doors and drawers, took off the hardware, degreased and sanded every surface, filled dents and holes, and applied a bonding primer before two finish coats."
+    },
+    {
+      "q": "Can you paint the kitchen island a different color?",
+      "a": "Yes. Karen's kitchen island was painted as an accent, as a separate line on the same job."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/karen-sienna-missouri-city-kitchen-during.webp",
+      "alt": "Open kitchen with cabinet doors removed, a curved gray island and paint samples on the wall in Sienna, Missouri City, TX",
+      "caption": "During: cabinet doors off and paint samples on the wall"
+    }
+  ],
+  "products": []
+}

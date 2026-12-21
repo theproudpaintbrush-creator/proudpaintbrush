@@ -1,0 +1,83 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial (Mrs. McMillan, old testimonials page)",
+      "QuickBooks invoice Mar 2026",
+      "Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)",
+      "Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026"
+    ],
+    "todo": [
+      "Siding type, colors, repairs",
+      "Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)",
+      "A before photo, if you have one (optional)"
+    ]
+  },
+  "slug": "mcmillan-sienna-missouri-city-exterior",
+  "title": "Exterior Repaint in Sienna, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: Mrs. McMillan's exterior repaint in Sienna, Missouri City. A BNI referral, and in her words, everything promised \"and more.\"",
+  "h1": "Mrs. McMillan's Exterior Repaint in Sienna, Missouri City",
+  "neighborhood": "Sienna",
+  "city": "Missouri City, TX",
+  "completed": "March 2026",
+  "date": "2026-03-09",
+  "services": [
+    "Exterior Painting"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "Mrs. McMillan found us through BNI and hired us to repaint the exterior of her home in Sienna's Village of Shipmans Landing. She said the house looked fantastic and that we did everything we said we would, \"and more.\" An exterior like this typically runs $5,500–$6,500.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Full exterior repaint"
+    },
+    {
+      "label": "How she found us",
+      "value": "BNI referral"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$5,500–$6,500 for an exterior like this"
+    }
+  ],
+  "narrative": [
+    "Mrs. McMillan's home is in the Village of Shipmans Landing in Sienna, Missouri City. She found us through BNI, the business networking group we belong to.",
+    "We repainted the exterior of her home.",
+    "At the end of the job she told us: \"Absolutely. And more. Looking really good.\" She also promised to pass our name along: \"To anybody and everybody. We will absolutely get your name and number out.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint exteriors in Sienna?",
+      "a": "Yes. Mrs. McMillan's home in Sienna's Village of Shipmans Landing is one of several Sienna exteriors we've painted."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-back-siding-trim.webp",
+      "alt": "Back of a two-story brick and lap-siding home with freshly painted white siding and trim in Sienna, Missouri City, TX",
+      "caption": "After: siding and trim on the back of the house"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-front-brick-white-trim.webp",
+      "alt": "Two-story brick home with freshly painted white trim, gutters and siding in Sienna, Missouri City, TX",
+      "caption": "After: white trim and gutters against the brick"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-upper-siding-eaves.webp",
+      "alt": "Freshly painted upper lap siding, eaves and window trim on a brick home in Missouri City, TX",
+      "caption": "After: upper siding, eaves and window trim"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-side-door.webp",
+      "alt": "Freshly painted white side door and trim set in red brick in Missouri City, TX",
+      "caption": "After: the side door and door trim"
+    }
+  ],
+  "products": []
+}

@@ -1,0 +1,89 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325)",
+      "Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20)",
+      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred"
+    ],
+    "todo": [
+      "What was painted: siding, trim, garage door, shutters? Full exterior or part of it?",
+      "Was any brick or stone painted, or only siding, trim and garage door?",
+      "Siding type, colors and products?",
+      "A before photo (all 6 Drive photos look like finished work)",
+      "The folder also has a short video (WhatsApp Video 2026-03-19 at 1.53.31 PM.mp4). Is it useful?",
+      "Did the customer leave a review or video?"
+    ]
+  },
+  "slug": "alex-aliana-richmond-exterior-painting",
+  "title": "Exterior Painting in Aliana, Richmond | Proud Paintbrush",
+  "metaDescription": "Case study: exterior painting for Alex's brick and stone home in Aliana, Richmond, with dark siding, light trim and a carriage-style garage door.",
+  "h1": "Alex's Exterior Painting in Aliana, Richmond",
+  "neighborhood": "Aliana",
+  "city": "Richmond, TX",
+  "completed": "March 2026",
+  "date": "2026-03-18",
+  "services": [
+    "Exterior Painting"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "richmond"
+  ],
+  "servicePaths": [
+    "/exterior-painting"
+  ],
+  "summary": "We painted the exterior of Alex's two-story brick and stone home in Aliana, Richmond. The finished photos show dark lap siding on the upper walls, light trim and gutters, and a dark carriage-style garage door. An exterior job like this typically runs $2,100–$2,600.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Exterior painting"
+    },
+    {
+      "label": "Home",
+      "value": "Two-story brick and stone with lap siding"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$2,100–$2,600 for an exterior job like this"
+    }
+  ],
+  "narrative": [
+    "Alex's home is in Aliana, a master-planned community in Richmond. It is a two-story house with brick and stone on the lower walls and lap siding up high.",
+    "We painted the exterior. In the finished photos the siding is dark, and the trim, fascia and gutters are a light color that stands out against it.",
+    "The garage door is a carriage style with X-pattern panels, finished dark to match the siding."
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint homes in Aliana?",
+      "a": "Yes. Alex's home in Aliana, Richmond, is one example."
+    },
+    {
+      "q": "Do you paint homes that are mostly brick and stone?",
+      "a": "Yes. Alex's home has brick and stone on the lower walls and lap siding up high; the finished photos show the siding, trim and garage door."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/alex-aliana-exterior-front-garage.webp",
+      "alt": "Two-story brick and stone home with dark lap siding, light trim and a dark carriage-style garage door in Richmond, TX",
+      "caption": "After: the front of the house and garage"
+    },
+    {
+      "src": "/images/projects/alex-aliana-exterior-garage-door.webp",
+      "alt": "Dark carriage-style garage door with X-pattern panels set in brick and stone in Richmond, TX",
+      "caption": "After: the garage door"
+    },
+    {
+      "src": "/images/projects/alex-aliana-exterior-upper-siding-trim.webp",
+      "alt": "Dark upper lap siding with light fascia and gutters above a brick wall in Richmond, TX",
+      "caption": "After: upper siding, fascia and gutters"
+    },
+    {
+      "src": "/images/projects/alex-aliana-exterior-side-siding.webp",
+      "alt": "Side of a brick home with dark lap siding and light trim along the roof line in Richmond, TX",
+      "caption": "After: siding on the side of the house"
+    }
+  ],
+  "products": []
+}

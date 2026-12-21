@@ -1,0 +1,119 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied)",
+      "QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072",
+      "Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6)",
+      "Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/)",
+      "Photos: D:\\TPP Job Photos\\Exterior\\[street withheld], Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out"
+    ],
+    "todo": [
+      "Photos: 4 added from D:\\TPP Job Photos (May 2025), but the limewash on the stone isn't clearly visible in them. Add a close-up of the limewashed stone if you have one.",
+      "Is 'the Velardis.mp4' on YouTube? If so, which ID? And what did they say in it? (We can quote it once we have the words.)",
+      "Paint colors and products, and the limewash product and color on the stone",
+      "Where is the stone on the house (front elevation, columns, chimney, all around)?",
+      "What were the lights that were removed and reinstalled (exterior fixtures, coach lights)?",
+      "What was painted inside in April 2026 (which rooms)?",
+      "Did they also leave a Google review?"
+    ]
+  },
+  "slug": "janiece-sienna-missouri-city-exterior-limewash-stone",
+  "title": "Exterior Repaint and Limewashed Stone, Sienna, Missouri City | Proud Paintbrush",
+  "metaDescription": "Case study: the Velardis' exterior repaint and limewashed stone in Sienna's Village of Bees Creek, Missouri City. They came back for interior work a year later.",
+  "h1": "The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City",
+  "neighborhood": "Sienna",
+  "city": "Missouri City, TX",
+  "completed": "April 2025",
+  "date": "2025-04-09",
+  "services": [
+    "Exterior Painting",
+    "Limewash",
+    "Stone Limewash",
+    "Caulking",
+    "Pressure Washing"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "missouri-city"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/brick-painting",
+    "/exterior-painting/pressure-washing"
+  ],
+  "summary": "Janiece Velardi and her family hired us to repaint the exterior of their home in Sienna's Village of Bees Creek and to limewash the stone. We pressure washed, caulked, added a mildewcide to the paint, and took the exterior lights down and put them back up so we could paint behind them. A year later they hired us again for interior painting. A project like this typically runs $9,000–$11,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Full exterior repaint plus limewash on the stone"
+    },
+    {
+      "label": "Prep",
+      "value": "Pressure washing (including extra washing) and caulking"
+    },
+    {
+      "label": "Mildew",
+      "value": "Mildewcide additive mixed into the paint"
+    },
+    {
+      "label": "Lights",
+      "value": "Exterior lights removed and reinstalled so we could paint behind them"
+    },
+    {
+      "label": "Repeat work",
+      "value": "Came back for interior painting in April 2026"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$9,000–$11,000 for a project like this"
+    }
+  ],
+  "narrative": [
+    "The Velardis live in the Village of Bees Creek in Sienna, Missouri City. In spring 2025 they wanted two things done to the outside of their home: fresh paint on the house, and limewash on the stone.",
+    "Prep came first. We pressure washed the house, with extra washing where it was needed, and caulked the gaps before any paint went on. In Missouri City's humidity mildew is a constant, so we mixed a mildewcide additive into the paint.",
+    "We took the exterior lights down and put them back up afterward. That way the paint goes all the way behind the fixtures instead of stopping at their edges.",
+    "Then we repainted the exterior and limewashed the stone. Limewash is a mineral coating, not paint. It soaks into the stone and gives it a softer, more even look while letting the stone breathe.",
+    "In April 2026 the Velardis called us back, this time for interior painting."
+  ],
+  "faqs": [
+    {
+      "q": "Can you limewash stone on a house exterior?",
+      "a": "Yes. On the Velardi home in Sienna we limewashed the stone as part of a full exterior repaint."
+    },
+    {
+      "q": "Why take the outside lights down before painting?",
+      "a": "So the new paint goes behind the fixtures instead of leaving an outline of the old color. We removed and reinstalled the Velardis' exterior lights for that reason."
+    },
+    {
+      "q": "What do you do about mildew on Missouri City exteriors?",
+      "a": "We pressure wash it off first, then add a mildewcide to the paint, as we did on the Velardi home."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-porch-ceiling-during.webp",
+      "alt": "Porch ceiling with patched areas and the windows below taped off before painting in Missouri City, TX",
+      "caption": "During: porch ceiling patched, windows taped off"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-siding-during.webp",
+      "alt": "Siding and window trim above a roofline with fresh patches before painting in Missouri City, TX",
+      "caption": "During: patches on the siding and trim"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-exterior-after-front.webp",
+      "alt": "Brick and stone two-story home with tan trim and garage doors in Missouri City, TX",
+      "caption": "After: the front of the house"
+    },
+    {
+      "src": "/images/projects/janiece-sienna-missouri-city-exterior-after-garage.webp",
+      "alt": "Tan garage doors with black hardware between brick and stone in Missouri City, TX",
+      "caption": "After: garage doors and trim"
+    }
+  ],
+  "products": [
+    "Mildewcide paint additive",
+    "Limewash (stone)"
+  ]
+}

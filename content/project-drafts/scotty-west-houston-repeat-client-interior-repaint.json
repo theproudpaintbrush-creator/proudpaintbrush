@@ -1,0 +1,112 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026, mixing interior painting, exterior painting, drywall, carpentry and new construction prep",
+      "QuickBooks invoices whose address field reads [street withheld], Houston 77077: Jan 27, 2026 (Scope Of Work $2,882 + Additions $560 = $3,442); Apr 17, 2026 (Interior Painting Services $962); Jul 27, 2026 (Drywall Services $570)",
+      "Google Drive: Jobsite Media/.../[street withheld] (West Houston): 6 photos and 2 videos, videos dated Feb 24, 2026, uploaded Mar 10, 2026. One photo is named 'interior-painting-fulshear-powder-room.jpg' but shows the same bathroom as the others, so it is from this house.",
+      "Neighborhood: Harris County address, so no CAD lookup; 'West Houston' from the Drive folder"
+    ],
+    "todo": [
+      "Photos are all 'after' shots. A before photo of any of these rooms would help.",
+      "Confirm the Jan 2026 invoice ($3,442, 'Scope Of Work' + 'Additions') is the work in the [street withheld] photos, and what that scope was (bedroom, hallway, primary bath, closet, doors and trim?). The price band on the page is based on that invoice alone.",
+      "Did we do any of the bathroom remodel work (drywall, ceiling), or only the painting? The tile, tub and vanity are new in the photos.",
+      "Wall, trim and ceiling colors and products",
+      "Which invoice goes with which property? QuickBooks address fields point to several different properties (Richmond, Sugar Land, Houston, Clear Lake area, Fulshear, Rosenberg); please confirm before the page says how many homes.",
+      "Is 12 the right project count to publish, or do some invoices belong to the same project?",
+      "What does Scotty do (builder, investor, flipper)? The page avoids saying.",
+      "Did Scotty leave a review?"
+    ]
+  },
+  "slug": "scotty-west-houston-repeat-client-interior-repaint",
+  "title": "A Repeat Client: Interior Repaint in West Houston | Proud Paintbrush",
+  "metaDescription": "Case study: Scotty has hired us again and again since July 2025. Here is one of those projects: a bedroom, hallway, bathroom and closet repaint in West Houston.",
+  "h1": "Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint",
+  "neighborhood": "West Houston",
+  "city": "Houston, TX",
+  "completed": "January 2026",
+  "date": "2026-01-27",
+  "services": [
+    "Interior Painting",
+    "Bedroom Painting",
+    "Bathroom Painting",
+    "Trim and Door Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "west-houston"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/bedroom-painting",
+    "/interior-painting/bathroom-painting",
+    "/interior-painting/hallway-and-staircase-painting"
+  ],
+  "summary": "Scotty first hired us in July 2025 and has hired us again and again since: interior and exterior painting, drywall, carpentry and new construction prep. This one is a West Houston home where we painted a bedroom, the hallway, a remodeled bathroom and a closet, with white doors and trim. A project like this typically runs $3,000–$4,000.",
+  "facts": [
+    {
+      "label": "Client",
+      "value": "Repeat client since July 2025"
+    },
+    {
+      "label": "Work across Scotty's projects",
+      "value": "Interior painting, exterior painting, drywall, carpentry and new construction prep"
+    },
+    {
+      "label": "This project",
+      "value": "Bedroom, hallway, bathroom and closet, plus doors and trim"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$3,000–$4,000 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Scotty first hired us in July 2025. Since then Scotty has kept bringing us projects, some small and some large: interior and exterior painting, drywall finishing and repair, carpentry, and prep work on new construction.",
+    "This page shows one of them, a home in West Houston.",
+    "In the bedroom, the upper walls are a light blue above white beadboard wainscoting, with white crown molding, doors and casings. The hallway walls are a light neutral, with white doors, casings and baseboards.",
+    "The bathroom had just been remodeled with new tile, a freestanding tub and a double vanity. Its walls are an off-white and its six-panel doors are white. We also painted a small closet, walls and built-in shelves, in white."
+  ],
+  "faqs": [
+    {
+      "q": "Do you work with clients who have several properties?",
+      "a": "Yes. Scotty has hired us again and again since July 2025, from single rooms to drywall and new construction prep."
+    },
+    {
+      "q": "Can you paint a bathroom right after a remodel?",
+      "a": "Yes. On this West Houston home we painted a bathroom that had just been remodeled with new tile, a tub and a vanity."
+    },
+    {
+      "q": "Do you paint closets and shelving?",
+      "a": "Yes. In this home we painted a closet's walls and its built-in shelves."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/scotty-west-houston-bedroom-blue-walls-wainscot.webp",
+      "alt": "Bedroom with light blue upper walls, white beadboard wainscoting, white crown molding and white doors in West Houston, Houston, TX",
+      "caption": "After: light blue walls above white wainscoting, with white trim and doors"
+    },
+    {
+      "src": "/images/projects/scotty-west-houston-hallway-white-doors-trim.webp",
+      "alt": "Hallway with light neutral walls, white six-panel doors, casings and baseboards in West Houston, Houston, TX",
+      "caption": "After: the hallway walls, doors and trim"
+    },
+    {
+      "src": "/images/projects/scotty-west-houston-bathroom-off-white-walls.webp",
+      "alt": "Remodeled bathroom with off-white walls, white six-panel doors and a double vanity in West Houston, Houston, TX",
+      "caption": "After: off-white walls and white doors in the remodeled bathroom"
+    },
+    {
+      "src": "/images/projects/scotty-west-houston-bathroom-tub-wall.webp",
+      "alt": "Off-white bathroom wall and ceiling above blue tile and a freestanding tub, with a white six-panel door, in West Houston, Houston, TX",
+      "caption": "After: the wall and ceiling above the new tile and tub"
+    },
+    {
+      "src": "/images/projects/scotty-west-houston-closet-shelving.webp",
+      "alt": "Small closet with walls and built-in shelves painted white in West Houston, Houston, TX",
+      "caption": "After: closet walls and shelves"
+    }
+  ],
+  "products": []
+}

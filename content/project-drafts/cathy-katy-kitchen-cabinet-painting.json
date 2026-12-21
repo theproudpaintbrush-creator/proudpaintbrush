@@ -1,0 +1,104 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Catherine Harter)",
+      "QuickBooks invoice Jan 2025",
+      "Owner: oak grain filled before painting; pulls installed on doors and drawers; customer OK to be named; 2 before photos (family name on decor blurred)",
+      "Owner: YouTube video sxYXpWED4c4 'How We Paint Cabinets' shows the spraying on this job"
+    ],
+    "todo": [
+      "Add 2–4 AFTER photos of the painted kitchen and cabinets (the 2 before photos are in)"
+    ]
+  },
+  "slug": "cathy-katy-kitchen-cabinet-painting",
+  "title": "Kitchen and Cabinet Painting in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: Cathy's whole Katy kitchen painted, cabinets included, with new pulls installed. Finished in a little over a week.",
+  "h1": "Cathy's Kitchen and Cabinet Painting in Katy",
+  "neighborhood": "Katy",
+  "city": "Katy, TX",
+  "completed": "January 2025",
+  "date": "2025-01-23",
+  "services": [
+    "Cabinet Painting",
+    "Oak Grain Filling",
+    "Kitchen Painting",
+    "Hardware Installation"
+  ],
+  "kind": "cabinet",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/cabinet-painting",
+    "/interior-painting/kitchen-painting"
+  ],
+  "summary": "Cathy's Katy kitchen had golden oak cabinets with no hardware, under deep orange-red walls. She wanted it bright and modern without replacing the cabinets. We filled the open oak grain so the painted cabinets would come out smooth, painted the whole kitchen, cabinets included, and installed new pulls on every door and drawer. The job took a little over a week. A kitchen like this typically runs $4,000–$5,500.",
+  "facts": [
+    {
+      "label": "Before",
+      "value": "Golden oak cabinets and island, no hardware, orange-red walls"
+    },
+    {
+      "label": "Cabinet prep",
+      "value": "Open oak grain filled for a smooth painted finish"
+    },
+    {
+      "label": "Our scope",
+      "value": "Whole kitchen painted, cabinets and island included"
+    },
+    {
+      "label": "Hardware",
+      "value": "New pulls installed on the doors and drawers"
+    },
+    {
+      "label": "Timeline",
+      "value": "A little over a week"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$4,000–$5,500 for a kitchen like this"
+    }
+  ],
+  "narrative": [
+    "Cathy's kitchen in Katy had golden oak cabinets and a matching island, with no hardware, under deep orange-red walls. Everything worked, but it felt dated. She wanted it bright and modern without the cost and mess of new cabinets.",
+    "Oak is the hardest wood to paint well. It has a deep, open grain, and paint alone settles into it, so the texture shows through the finished color. Before painting, we filled the oak grain on the cabinet doors, drawer fronts and boxes so the painted finish would come out smooth.",
+    "Then we painted the entire kitchen: walls, cabinets and island.",
+    "With the paint done, we installed new pulls on every door and drawer. The original cabinets had none, and hardware is a small change that makes painted cabinets look new.",
+    "Throughout, Chris kept Cathy up to date on the timeline, arrival times and any changes. The job was finished in a little over a week. Cathy's take: \"Kitchen looks bright and modern.\""
+  ],
+  "faqs": [
+    {
+      "q": "Can you paint oak cabinets without the grain showing?",
+      "a": "Yes, but it takes an extra step. Oak has a deep, open grain that shows through paint. On Cathy's cabinets we filled the grain before painting so the finish came out smooth."
+    },
+    {
+      "q": "How long does it take to paint a kitchen with cabinets?",
+      "a": "Cathy's whole kitchen, cabinets and island included, took a little over a week."
+    },
+    {
+      "q": "Can you install new cabinet hardware?",
+      "a": "Yes. Cathy's cabinets had no pulls, so we installed new ones on every door and drawer after painting."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/cathy-katy-kitchen-before-oak-island.webp",
+      "alt": "Kitchen island with golden oak cabinets and no hardware before painting in Katy, TX",
+      "caption": "Before: golden oak island, no hardware"
+    },
+    {
+      "src": "/images/projects/cathy-katy-kitchen-before-oak-upper-cabinets.webp",
+      "alt": "Golden oak upper kitchen cabinets under orange-red walls before painting in Katy, TX",
+      "caption": "Before: oak upper cabinets and orange-red walls"
+    }
+  ],
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "sxYXpWED4c4",
+      "title": "How We Paint Cabinets",
+      "caption": "Watch the spraying process on Cathy's cabinets"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648)",
+      "Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only",
+      "Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped"
+    ],
+    "todo": [
+      "What was the carpentry? (27 hours on the invoice: trim, baseboards, doors, repairs?)",
+      "Was the painting just the blue bedroom, or other rooms too? Color and product?",
+      "Neighborhood / subdivision name? (not in Fort Bend CAD)",
+      "Photos: only 2 after photos of the bedroom, no before photos and nothing of the carpentry. Add before and carpentry photos if you have them",
+      "Did the customer leave a review or video?"
+    ]
+  },
+  "slug": "daphne-katy-carpentry-interior-painting",
+  "title": "Carpentry and Bedroom Painting in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: carpentry work and interior painting for Daphne's home in Katy, with a bedroom painted a bright sky blue.",
+  "h1": "Daphne's Carpentry and Bedroom Painting in Katy",
+  "city": "Katy, TX",
+  "completed": "March 2026",
+  "date": "2026-03-27",
+  "services": [
+    "Carpentry",
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/interior-painting/bedroom-painting"
+  ],
+  "summary": "Daphne hired us for carpentry and interior painting at her home in Katy. Carpentry was the bigger part of the job, and the painting included a bedroom in a bright sky blue. A job like this typically runs $4,000–$5,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Carpentry plus interior painting"
+    },
+    {
+      "label": "Biggest part",
+      "value": "Carpentry, about 27 hours of work"
+    },
+    {
+      "label": "Painting",
+      "value": "Bedroom walls painted blue"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$4,000–$5,000 for a job like this"
+    }
+  ],
+  "narrative": [
+    "Daphne's home is in Katy. She hired us for two things: carpentry work and interior painting.",
+    "Carpentry was most of the job, about 27 hours of work.",
+    "On the painting side, we painted a bedroom in a bright sky blue, with the white doors and baseboards crisp against it."
+  ],
+  "faqs": [
+    {
+      "q": "Do you do carpentry as well as painting?",
+      "a": "Yes. Daphne's job was mostly carpentry, about 27 hours of it, plus interior painting."
+    },
+    {
+      "q": "Can you paint a single bedroom?",
+      "a": "Yes, as part of a larger job. Daphne's bedroom was painted alongside her carpentry work. Very small jobs fall under our $1,950 project minimum."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/daphne-katy-bedroom-after-blue-walls.webp",
+      "alt": "Bedroom with sky blue walls, white double doors and a wood sleigh bed in Katy, TX",
+      "caption": "After: sky blue walls with the white doors and baseboards kept clean"
+    },
+    {
+      "src": "/images/projects/daphne-katy-bedroom-after-windows.webp",
+      "alt": "Bedroom with sky blue walls, two bright windows and wood furniture in Katy, TX",
+      "caption": "After: the window wall in the same blue"
+    }
+  ],
+  "products": []
+}
