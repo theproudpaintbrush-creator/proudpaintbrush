@@ -22,7 +22,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 14 | [Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy](#jason-katy-front-door-refinishing) | Woodcreek Reserve, Katy, TX | 1 |
 | 15 | [Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land](#jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild) | Sugar Creek, Sugar Land, TX | 0 |
 | 16 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 1 |
-| 17 | [Jon's Fence Painting in Sugar Land](#jon-sugar-land-fence-painting) | Sugar Land, TX | 6 |
+| 17 | [Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence](#jon-sugar-land-fence-staining) | Sugar Land, TX | 4 |
 | 18 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 3 |
 | 19 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
 | 20 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
@@ -197,17 +197,15 @@ Sources: Google review (Joey D'Eramo) - QuickBooks name Joseph Eramo; DripJobs p
 - [ ] Photos (2–6 before/after)
 - [ ] Colors (optional)
 
-## jon-sugar-land-fence-painting
-**Jon's Fence Painting in Sugar Land**
+## jon-sugar-land-fence-staining
+**Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence**
 
-Sources: QuickBooks invoice Apr 27, 2026: Exterior Painting Services $1,100, Additional Color $99, Exterior Painting Services $299; total $1,498; Google Drive: Jobsite Media/Portfolio/Fences/2026/"Patterson Crossing Ln, Sugar Land" (5 files). The folder is in Fences, so this draft calls it fence painting.; Neighborhood: Fort Bend CAD search found no match for the address; city only
+Sources: DripJobs proposal #2606164 (Mar 19, 2026, signed Apr 27, 2026, completed): fence staining 303 lf x 6 ft, $1,100; additional pressure washing (walkways), $299; change order #97385 (signed May 9, 2026): additional color, $99; QuickBooks invoice Apr 2026 ($1,498); Photos: Google Drive Portfolio/Fences/2026/Patterson Crossing Ln (one real job photo is HEIC; the rest are screenshots)
 
 - [ ] Photos (2–6 before/after)
-- [ ] Photos: none used. The only real job photo in the Drive folder (sugar-land-tx-fence-painting.jpg) is HEIC and could not be converted here; the other 4 files are screenshots renamed with other city names (Katy, Richmond, Missouri City, Rosenberg). Please export the HEIC as JPG, and add a before photo if you have one.
-- [ ] Confirm this was fence painting (the invoice lines just say Exterior Painting Services). Paint or stain? About how many feet of fence?
-- [ ] What was the second exterior line ($299)? Gate, extra section, the other side of the fence, something else?
-- [ ] The invoice has an Additional Color line: which two colors, and where did each go?
-- [ ] Which subdivision is the home in? (Fort Bend CAD lookup found no match)
+- [ ] Photos: export the HEIC job photo as JPG, and a before photo if you have one
+- [ ] Neighborhood (county lookup found no match for the address)
+- [ ] Stain colors (optional)
 - [ ] Did Jon leave a review or video?
 
 ## judy-lake-house-katy-interior
