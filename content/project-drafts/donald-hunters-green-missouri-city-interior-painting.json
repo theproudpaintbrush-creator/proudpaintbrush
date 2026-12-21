@@ -4,13 +4,14 @@
     "sources": [
       "QuickBooks invoice Mar 5, 2026 (Interior Painting Services $3,502, less $200 discount = $3,302)",
       "Neighborhood: Fort Bend CAD property record (subdivision Hunters Green)",
-      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026"
+      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026",
+      "Photos: CompanyCam project 99620027 (Feb 25, 2026)"
     ],
     "todo": [
       "Which rooms were painted? The photos show the open living/dining room, the fireplace wall and the stair and upstairs balcony.",
       "Were the walls, trim, crown molding, mantel and stair balusters all part of the scope, or walls only?",
       "Colors and products?",
-      "A true before photo (all 5 Drive photos look like finished work)",
+      "Before photos: CompanyCam has a sharp before of the stairwell and balcony (added). Its living-room/fireplace before is too blurry to use, so a usable before of the living room, fireplace wall or dining room is still missing.",
       "Did the customer leave a review or video?"
     ]
   },
@@ -65,6 +66,11 @@
     }
   ],
   "photos": [
+    {
+      "src": "/images/projects/donald-hunters-green-before-stair-balcony.webp",
+      "alt": "Upstairs balcony with a wood handrail and white balusters overlooking the front entry, before painting, in Missouri City, TX",
+      "caption": "Before: the balcony and stairwell before painting"
+    },
     {
       "src": "/images/projects/donald-hunters-green-living-room-fireplace.webp",
       "alt": "Freshly painted living room walls around a red brick fireplace with a white mantel in Missouri City, TX",

@@ -5,12 +5,12 @@
       "Video testimonial (Mrs. McMillan, old testimonials page)",
       "QuickBooks invoice Mar 2026",
       "Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)",
-      "Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026"
+      "Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026",
+      "Photos: CompanyCam project 97607136 (Jan 21, 2026)"
     ],
     "todo": [
       "Siding type, colors, repairs",
-      "Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)",
-      "A before photo, if you have one (optional)"
+      "Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)"
     ]
   },
   "slug": "mcmillan-sienna-missouri-city-exterior",
@@ -58,6 +58,16 @@
     }
   ],
   "photos": [
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-before-back-siding.webp",
+      "alt": "Back of a two-story home with weathered lap siding and green mildew along the bottom boards, before painting, in Sienna, Missouri City, TX",
+      "caption": "Before: mildew along the lower siding on the back of the house"
+    },
+    {
+      "src": "/images/projects/mcmillan-sienna-exterior-before-side-door.webp",
+      "alt": "Bottom of a white side door with mildew stains and a rotted, peeling door jamb set in brick, before painting, in Missouri City, TX",
+      "caption": "Before: mildew on the side door and a rotted jamb"
+    },
     {
       "src": "/images/projects/mcmillan-sienna-exterior-back-siding-trim.webp",
       "alt": "Back of a two-story brick and lap-siding home with freshly painted white siding and trim in Sienna, Missouri City, TX",

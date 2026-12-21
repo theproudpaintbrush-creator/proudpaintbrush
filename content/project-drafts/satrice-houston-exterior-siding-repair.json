@@ -4,7 +4,8 @@
     "sources": [
       "Google review (Satrice Morris)",
       "QuickBooks invoices Jun 2025 + Jul 2026",
-      "Photos: D:\\TPP Job Photos\\Exterior\\2025-07-19 Houston (J117), Jul 19, 2025; owner confirmed it is Satrice's house; after photos only; house-number plaques blurred; photos with the customer and a second house in the same folder left out"
+      "Photos: D:\\TPP Job Photos\\Exterior\\2025-07-19 Houston (J117), Jul 19, 2025; owner confirmed it is Satrice's house; after photos only; house-number plaques blurred; photos with the customer and a second house in the same folder left out",
+      "Photos: CompanyCam project 84996105 (Jun 13, 2025); before photos of the same house (same tree, porch columns, AC unit and windows as the after photos); 2 added; car plate blurred; customer cropped out of the siding photo"
     ],
     "todo": [
       "Jul 2026 invoice: was this a second phase or a separate job?",
@@ -74,6 +75,16 @@
     }
   ],
   "photos": [
+    {
+      "src": "/images/projects/satrice-houston-exterior-before-front.webp",
+      "alt": "Gray stucco garage front with a white column and white trim under a large tree, with the porch columns at the right, before painting in Houston, TX",
+      "caption": "Before: gray stucco and white trim at the garage"
+    },
+    {
+      "src": "/images/projects/satrice-houston-exterior-before-siding.webp",
+      "alt": "Gray lap siding with white window trim and an AC unit along the side of a two-story home before painting in Houston, TX",
+      "caption": "Before: gray lap siding and white window trim"
+    },
     {
       "src": "/images/projects/satrice-houston-exterior-after-front.webp",
       "alt": "Two-story home with light walls, dark brown columns and a dark garage door in Houston, TX",
