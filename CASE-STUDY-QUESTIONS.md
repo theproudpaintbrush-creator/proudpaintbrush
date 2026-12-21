@@ -8,7 +8,7 @@ Every draft also needs: **2–6 before/after photos** and the **customer's OK** 
 |---|---|---|---|
 | 1 | [Amy's Dated Kitchen, Refreshed in Cinco Ranch West, Katy](#amy-cinco-ranch-west-katy-kitchen-refresh) | Cinco Ranch West, Katy, TX | 1 |
 | 2 | [Cathy's Kitchen and Cabinet Painting in Katy](#cathy-katy-kitchen-cabinet-painting) | Katy, TX | 1 |
-| 3 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 2 |
+| 3 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 1 |
 | 4 | [The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood](#derrick-friendswood-exterior-limewash-stone) | Friendswood, TX | 3 |
 | 5 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 1 |
 | 6 | [Eleanor's Exterior Repaint in Sweetwater, Sugar Land](#eleanor-sweetwater-sugar-land-exterior) | Sweetwater, Sugar Land, TX | 1 |
@@ -59,12 +59,11 @@ Sources: Google review (Catherine Harter); QuickBooks invoice Jan 2025; Owner: o
 ## clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing
 **Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land**
 
-Sources: Video testimonial bzbgrgyHxow (Clement, cabinets), not yet transcribed; DripJobs proposal #564221 (Feb 7, 2024, signed Mar 12, 2024, completed): cabinet refinishing, 36 drawer pulls, kitchen walls; $5,880 after discount; 4 days; QuickBooks customer #473: earlier walls job, 3 paid $570 invoices, Feb 2024; Neighborhood: Fort Bend CAD (Ashford Lakes)
+Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJobs proposal #564221 (Feb 7, 2024, signed Mar 12, 2024, completed): cabinet refinishing, 36 drawer pulls, kitchen walls; $5,880 after discount; 4 days; QuickBooks customer #473: earlier walls job, 3 paid $570 invoices, Feb 2024; Neighborhood: Fort Bend CAD (Ashford Lakes)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
 - [ ] Cabinet color (optional)
-- [ ] Transcribe Clement's video (bzbgrgyHxow) and pull a quote from it (queued for tonight's run)
 
 ## derrick-friendswood-exterior-limewash-stone
 **The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**

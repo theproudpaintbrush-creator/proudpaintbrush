@@ -19,6 +19,7 @@ Transcribed with Scriptivox and matched to QuickBooks jobs. A daily scheduled ta
 | 5EHTLQCh5tM | Everytime I walk into my kitchen I smile! | Amy | Amy Ashworth, kitchen: drywall, carpentry, paint, Cinco Ranch West, Jul 2026 | amy-cinco-ranch-west-katy-kitchen-refresh |
 | AnJpFabDhOw | Fantastic Job! | Rebecca (Olson) | Whole-home interior, Jan 2025 | olson-sienna-missouri-city-whole-home-interior |
 | sbTOOc-S7nE | (Edwin) | Ed Hill (confirmed) | Edwin Hill, exterior painting + curtains, Mar 2024, Del Webb, Richmond | ed-del-webb-richmond-exterior-carpentry-repairs |
+| bzbgrgyHxow | (Clemment) | Clement (confirmed) | Clemment Dennar, cabinets, Mar 2024 (DripJobs #564221), Ashford Lakes, Sugar Land | clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing |
 
 ## 5rhZR2sQC2g: Morris (not Satrice; Chris greets him as "Morris")
 > I think you did fantastic. And what I really love about your service is that from the very beginning, you let me know what was going to happen, when it was going to happen. You told me what day you're coming, what time you'd be here. You told me minutes out that you're going to be here... I love all that that you do and I appreciate all your efforts.
@@ -87,3 +88,8 @@ Pricing competitive; punctual; communication amazing; attention to detail. "I ca
 > Chris and his team... has done a great job for me here at my home in Del Webb... the parts of the work that are really satisfying is that they do almost everything. They've done adequate painting, they've helped me with some doors and hinge problems. They really made this house look perfect from the backyard part of my house.
 > Their energy and personality, you know, can't be beat. I'd certainly recommend this firm.
 > Leo did a great job, hard work. It's hard to imagine from where I was with regard to my need for the [craford?] ceiling to be painted well, which had gaps and all areas of dysfunction, and Leo came and did a great job. Makes it look very professional.
+
+## bzbgrgyHxow: Clement, Ashford Lakes (transcript from owner)
+Found us: returning client. "We like the job you did the first time. Fantastic, fantastic."
+Did everything promised: "Oh yes, you sure did. You came back to follow up too."
+Recommend: "I will tell them if they need somebody to do the job... calling you."
