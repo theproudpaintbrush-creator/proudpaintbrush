@@ -351,9 +351,9 @@ Sources: Video testimonial tLfUJtXRwss 'Really Pleased!' (transcript from owner)
 ## williams-new-territory-sugar-land-whole-house-interior
 **Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land**
 
-Sources: Video testimonial (Mr. & Mrs. Williams, old testimonials page); Not found in QuickBooks (Christallyn Williams is a different, exterior job)
+Sources: Video testimonial Z208PaNZY4U (June 3, 2024; transcript from owner); Old testimonials page (Mr. & Mrs. Williams, New Territory, whole-house interior); Not found in QuickBooks under Williams (maybe billed under another name?)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
+- [ ] The video is June 3, 2024, but no Williams interior is in QuickBooks then. Was it billed under another name? Roughly what did it cost (for the price range)?
 - [ ] Which part of New Territory? Rooms, colors and products

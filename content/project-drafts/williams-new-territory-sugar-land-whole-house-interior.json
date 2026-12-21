@@ -2,13 +2,14 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial (Mr. & Mrs. Williams, old testimonials page)",
-      "Not found in QuickBooks (Christallyn Williams is a different, exterior job)"
+      "Video testimonial Z208PaNZY4U (June 3, 2024; transcript from owner)",
+      "Old testimonials page (Mr. & Mrs. Williams, New Territory, whole-house interior)",
+      "Not found in QuickBooks under Williams (maybe billed under another name?)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?",
+      "The video is June 3, 2024, but no Williams interior is in QuickBooks then. Was it billed under another name? Roughly what did it cost (for the price range)?",
       "Which part of New Territory? Rooms, colors and products"
     ]
   },
@@ -18,8 +19,8 @@
   "h1": "Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land",
   "neighborhood": "New Territory",
   "city": "Sugar Land, TX",
-  "completed": "TODO",
-  "date": "TODO",
+  "completed": "June 2024",
+  "date": "2024-06-03",
   "services": [
     "Interior Painting"
   ],
@@ -41,7 +42,7 @@
   "narrative": [
     "Mr. and Mrs. Williams live in New Territory in Sugar Land. They hired us to repaint the entire interior of their home.",
     "TODO: add rooms, colors and details.",
-    "Their verdict: \"Yes, yes, and beyond.\""
+    "Did we do everything we said we would? \"Yes, yes, and beyond.\" Would they recommend us to friends? \"Definitely.\""
   ],
   "faqs": [
     {
