@@ -1,0 +1,68 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Jason Ceyanes)",
+      "QuickBooks invoice Dec 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Fill in the neighborhood",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Door material, stain/paint color and products",
+      "Confirm whether to show the price"
+    ]
+  },
+  "slug": "jason-katy-front-door-refinishing",
+  "title": "Sun-Damaged Front Door Refinishing in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: Jason's badly sun-damaged front door in Katy refinished while he and his wife were traveling, as a surprise for her return.",
+  "h1": "Jason's Sun-Damaged Front Door, Refinished as a Surprise in Katy",
+  "neighborhood": "TODO",
+  "city": "Katy, TX",
+  "completed": "December 2025",
+  "date": "2025-12-19",
+  "services": [
+    "Front Door Refinishing"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting#add-ons"
+  ],
+  "summary": "Jason's front door in Katy was badly sun-damaged. He wanted it refinished as a surprise for his wife, so we scheduled the work while they were traveling. When they got home, the door looked brand new. Refinishing a front door typically runs $500–$700 per side.",
+  "facts": [
+    {
+      "label": "Problem",
+      "value": "Badly sun-damaged front door"
+    },
+    {
+      "label": "Scheduling",
+      "value": "Done while the homeowners were away, as a surprise"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$500–$700 per side"
+    }
+  ],
+  "narrative": [
+    "Texas sun is hard on a front door, and Jason's had taken a beating.",
+    "He wanted the door fixed, and he wanted it to be a surprise for his wife. We scheduled the work for while the two of them were traveling.",
+    "We refinished the door while they were away. When they got home, it looked brand new.",
+    "Jason said: \"Their professionalism throughout the process, from the initial quote through the finished project, was amazing.\""
+  ],
+  "faqs": [
+    {
+      "q": "Can a sun-damaged front door be refinished instead of replaced?",
+      "a": "Usually, yes. Jason's badly sun-damaged door was refinished and, in his words, \"looks brand new.\""
+    },
+    {
+      "q": "Can you work while I'm away?",
+      "a": "Yes. For Jason we scheduled the door while he and his wife were traveling."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

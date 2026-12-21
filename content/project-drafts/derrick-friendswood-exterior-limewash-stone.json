@@ -1,0 +1,67 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Derrick McCain)",
+      "QuickBooks invoice Mar 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Fill in the neighborhood",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Friendswood isn't one of the site's city pages - confirm you want it shown",
+      "What was the 'Additional Painting' line?",
+      "Limewash product and colors",
+      "Confirm the investment range"
+    ]
+  },
+  "slug": "derrick-friendswood-exterior-limewash-stone",
+  "title": "Exterior Repaint and Limewashed Stone, Friendswood | Proud Paintbrush",
+  "metaDescription": "Case study: the McCain family's Friendswood exterior repainted and the stone limewashed for an updated look.",
+  "h1": "The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood",
+  "neighborhood": "TODO",
+  "city": "Friendswood, TX",
+  "completed": "March 2025",
+  "date": "2025-03-07",
+  "services": [
+    "Exterior Painting",
+    "Limewash",
+    "Stone Limewash"
+  ],
+  "kind": "exterior",
+  "cities": [],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/brick-painting"
+  ],
+  "summary": "The McCain family wanted to update their home's exterior: new paint on the house and limewash on the stone. After a long search for the right contractor, they chose us. We kept them informed from start to finish. A project like this typically runs $10,000–$12,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Full exterior repaint plus limewash on the stone"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$10,000–$12,000 for a project like this"
+    }
+  ],
+  "narrative": [
+    "The McCain family had a clear idea of what they wanted for their Friendswood home: fresh exterior paint, and limewash on the stone to soften and update it.",
+    "They searched for a while before choosing a contractor. Limewash is a different material from paint, and they wanted a crew that had done it before.",
+    "We painted the exterior and limewashed the stone, along with additional painting the family added to the scope.",
+    "Throughout the project, Chris kept the family updated on what was happening and what came next.",
+    "Derrick's words: \"Our family could not be happier with the result, and if you are considering a contractor for similar work you will not be disappointed.\""
+  ],
+  "faqs": [
+    {
+      "q": "Can you limewash stone as well as brick?",
+      "a": "Yes. On the McCain home we limewashed the stone as part of a full exterior repaint."
+    },
+    {
+      "q": "Can you paint the house and limewash in the same project?",
+      "a": "Yes. The McCains' paint and limewash were done as one project by the same crew."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

@@ -1,0 +1,77 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Video testimonial W96cOO6v1LA (Mei)",
+      "Old testimonials page notes",
+      "QuickBooks invoices Feb 2024 (exterior)"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Fill in the neighborhood",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "The video mentions several projects (cabinets, drywall, carpentry) but QuickBooks only shows exterior work in Feb 2024. Which job should this page cover?",
+      "Neighborhood, colors, siding type",
+      "Confirm the investment range"
+    ]
+  },
+  "slug": "mei-sugar-land-exterior-repaint",
+  "title": "Exterior Repaint with Mildew and Insect Treatment, Sugar Land | Proud Paintbrush",
+  "metaDescription": "Case study: Mei's Sugar Land home exterior pressure washed and repainted with mildewcide and insecticide additives. A returning client.",
+  "h1": "Mei's Exterior Repaint in Sugar Land",
+  "neighborhood": "TODO",
+  "city": "Sugar Land, TX",
+  "completed": "February 2024",
+  "date": "2024-02-15",
+  "services": [
+    "Exterior Painting",
+    "Pressure Washing",
+    "Mildewcide Additive",
+    "Insecticide Additive"
+  ],
+  "kind": "exterior",
+  "cities": [
+    "sugar-land"
+  ],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/pressure-washing"
+  ],
+  "summary": "Mei has hired us for more than one project. For this one we pressure washed her Sugar Land home and repainted the exterior, with mildewcide and insecticide additives mixed into the paint. Mei gave us a 10 out of 10, saying that when there's an issue, \"he comes right away to fix it.\" An exterior like this typically runs $3,500–$4,500.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Pressure washing and a full exterior repaint"
+    },
+    {
+      "label": "Additives",
+      "value": "Mildewcide and insecticide in the paint"
+    },
+    {
+      "label": "Client",
+      "value": "Returning, with more than one project"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$3,500–$4,500 for an exterior like this"
+    }
+  ],
+  "narrative": [
+    "Mei is a repeat client. She has called us back for more than one project at her Sugar Land home.",
+    "For this one, we started with pressure washing, so the new paint would bond to a clean surface instead of to dirt and mildew.",
+    "Houston humidity grows mildew, so we mixed a mildewcide additive into the paint, along with an insecticide additive.",
+    "Mei's favorite part was the follow-through: \"He responds quickly. If there's an issue or concern, he comes right away to fix it. 10/10 recommendation.\""
+  ],
+  "faqs": [
+    {
+      "q": "Why add mildewcide to exterior paint?",
+      "a": "Humid Gulf Coast weather grows mildew on painted surfaces. A mildewcide additive helps the new finish resist it."
+    },
+    {
+      "q": "Do you pressure wash before painting?",
+      "a": "Yes. Mei's home was pressure washed first so the paint would bond to a clean surface."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

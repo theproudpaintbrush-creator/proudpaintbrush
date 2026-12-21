@@ -1,0 +1,71 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Kyle Phillips)",
+      "Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm",
+      "QuickBooks invoice Mar 2024"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Fill in the neighborhood",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Confirm the 'Mrs. Phillips' video is this job and add its quote",
+      "Limewash product and color",
+      "Confirm the investment range"
+    ]
+  },
+  "slug": "kyle-heights-houston-brick-limewash",
+  "title": "Brick Limewash in the Heights, Houston | Proud Paintbrush",
+  "metaDescription": "Case study: limewash applied to the Phillips family's brick home in the Houston Heights, plus garage trim painted green on a last-minute request.",
+  "h1": "The Phillips Family's Brick Limewash in the Houston Heights",
+  "neighborhood": "The Heights",
+  "city": "Houston, TX",
+  "completed": "March 2024",
+  "date": "2024-03-16",
+  "services": [
+    "Brick Limewash",
+    "Exterior Painting",
+    "Trim Painting"
+  ],
+  "kind": "exterior",
+  "cities": [],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/brick-painting"
+  ],
+  "summary": "Kyle and his family wanted limewash on their brick home in the Heights. Chris came out the next day to look at the job, and the estimate beat almost every other quote they got. Chris was on site with the crew, they handled a last-minute request to paint the garage trim green, and he did a final walkthrough before the crew left. A limewash like this typically runs $2,000–$3,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Limewash on the brick, plus garage trim painted green"
+    },
+    {
+      "label": "Estimate",
+      "value": "On site the day after the first call"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$2,000–$3,000 for a limewash like this"
+    }
+  ],
+  "narrative": [
+    "Kyle reached out about limewashing the brick on his family's home in the Houston Heights. Chris came out the next day to look at the house and gave them an estimate.",
+    "Limewash soaks into brick instead of sitting on top like paint, which gives it a soft, aged look. Kyle said the estimate beat almost every other vendor they talked to.",
+    "Chris came with the crew on the day of the job and checked in throughout to make sure the family was happy.",
+    "Partway through, they asked whether we could paint the garage trim green too. The crew took care of it the same visit.",
+    "Before the crew left, Chris did a final walkthrough. Kyle's verdict: \"The entire process was very easy, professional and worry free.\""
+  ],
+  "faqs": [
+    {
+      "q": "What's the difference between limewash and painted brick?",
+      "a": "Limewash soaks into the brick and gives a soft, weathered finish, while paint forms a solid film on the surface. The Phillips family chose limewash for their brick home in the Heights."
+    },
+    {
+      "q": "Can I add small items on the day of the job?",
+      "a": "Often, yes. On this project the crew added the garage trim, painted green, at the family's last-minute request."
+    }
+  ],
+  "photos": [],
+  "products": []
+}

@@ -1,0 +1,75 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "Google review (Catherine Harter)",
+      "QuickBooks invoice Jan 2025"
+    ],
+    "todo": [
+      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Fill in the neighborhood",
+      "Confirm the customer is OK being named by first name + neighborhood",
+      "Cabinet color and products",
+      "Confirm the investment range"
+    ]
+  },
+  "slug": "cathy-katy-kitchen-cabinet-painting",
+  "title": "Kitchen and Cabinet Painting in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: Cathy's whole Katy kitchen painted, cabinets included, with new pulls installed. Finished in a little over a week.",
+  "h1": "Cathy's Kitchen and Cabinet Painting in Katy",
+  "neighborhood": "TODO",
+  "city": "Katy, TX",
+  "completed": "January 2025",
+  "date": "2025-01-23",
+  "services": [
+    "Cabinet Painting",
+    "Kitchen Painting",
+    "Hardware Installation"
+  ],
+  "kind": "cabinet",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/cabinet-painting",
+    "/interior-painting/kitchen-painting"
+  ],
+  "summary": "Cathy wanted her Katy kitchen to feel brighter and more modern without replacing the cabinets. We painted the entire kitchen, cabinets included, and installed new pulls on the doors and drawers. The whole job took a little over a week. A kitchen like this typically runs $4,000–$5,500.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Whole kitchen painted, cabinets included"
+    },
+    {
+      "label": "Hardware",
+      "value": "New pulls installed on the doors and drawers"
+    },
+    {
+      "label": "Timeline",
+      "value": "A little over a week"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$4,000–$5,500 for a kitchen like this"
+    }
+  ],
+  "narrative": [
+    "Cathy's kitchen in Katy worked fine, but it felt dated. She wanted it to look bright and modern without the cost and mess of new cabinets.",
+    "We painted the entire kitchen, including the cabinets.",
+    "With the paint done, we installed new pulls on every door and drawer. New hardware is a small change that makes painted cabinets look new.",
+    "Throughout, Chris kept Cathy up to date on the timeline, arrival times and any changes. The job was finished in a little over a week.",
+    "Cathy's take: \"Kitchen looks bright and modern.\""
+  ],
+  "faqs": [
+    {
+      "q": "How long does it take to paint a kitchen with cabinets?",
+      "a": "Cathy's whole kitchen, cabinets included, took a little over a week."
+    },
+    {
+      "q": "Can you install new cabinet hardware?",
+      "a": "Yes. On this project we installed new pulls on the doors and drawers after painting."
+    }
+  ],
+  "photos": [],
+  "products": []
+}
