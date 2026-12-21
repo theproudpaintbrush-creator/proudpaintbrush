@@ -114,7 +114,7 @@ Sources: Google review (Jason Ceyanes); QuickBooks invoice Dec 2025; Neighborhoo
 ## jeff-sugar-creek-sugar-land-stucco-exterior-interior-rebuild
 **Jeff's Stucco Exterior and Interior Rebuild in Sugar Creek, Sugar Land**
 
-Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job); Owner: interior = kitchen, living room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k
+Sources: Google review (Jeff Deurlein); DripJobs proposal #959325 (Aug 15, 2024, signed Sep 27, 2024, completed): exterior painting; QuickBooks invoices Oct 2024 + Oct 2025; Neighborhood: Fort Bend CAD property record (subdivision); Video testimonial 3rIAxmF9ow0 'You Did Awesome!' (confirmed by owner: same job); Owner: interior = kitchen, dining room, upstairs common area, 4 days; we installed the shutters; exterior normally ~$12k (Jeff got a deal), so show $11k–$13k
 
 - [ ] Photos (2–6 before/after)
 
