@@ -80,11 +80,11 @@ Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025
 ## ed-del-webb-richmond-exterior-carpentry-repairs
 **Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
 
-Sources: Video testimonial sbTOOc-S7nE (Ed), not yet transcribed; QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page; Neighborhood: owner (Del Webb)
+Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page; Neighborhood: owner (Del Webb)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Customer OK to be named
-- [ ] Transcribe Ed's video (sbTOOc-S7nE) and pull details and a quote from it (queued for the nightly run)
+- [ ] Which ceiling? Transcript says 'craford ceiling': porch/patio ceiling, or inside?
 
 ## eleanor-sweetwater-sugar-land-exterior
 **Eleanor's Exterior Repaint in Sweetwater, Sugar Land**

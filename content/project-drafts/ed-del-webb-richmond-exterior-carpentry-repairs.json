@@ -2,19 +2,19 @@
   "_draft": {
     "status": "draft - not published",
     "sources": [
-      "Video testimonial sbTOOc-S7nE (Ed), not yet transcribed",
+      "Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner)",
       "QuickBooks invoice Mar 2024 (Edwin Hill; exterior painting + curtains). Owner: leave the price off this page",
       "Neighborhood: owner (Del Webb)"
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
-      "Transcribe Ed's video (sbTOOc-S7nE) and pull details and a quote from it (queued for the nightly run)"
+      "Which ceiling? Transcript says 'craford ceiling': porch/patio ceiling, or inside?"
     ]
   },
   "slug": "ed-del-webb-richmond-exterior-carpentry-repairs",
   "title": "Exterior Painting and Carpentry Repairs in Del Webb, Richmond | Proud Paintbrush",
-  "metaDescription": "Case study: Ed's home in Del Webb, Richmond, with exterior painting, carpentry repairs, door adjustments and detail work. \"They really made this house look perfect.\"",
+  "metaDescription": "Case study: Ed's home in Del Webb, Richmond: exterior painting, a gapped ceiling repaired and painted, and doors with hinge problems fixed. \"They really made this house look perfect.\"",
   "h1": "Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond",
   "neighborhood": "Del Webb",
   "city": "Richmond, TX",
@@ -22,8 +22,8 @@
   "date": "2024-03-08",
   "services": [
     "Exterior Painting",
-    "Carpentry Repairs",
-    "Door Adjustments"
+    "Ceiling Repair and Painting",
+    "Door and Hinge Repairs"
   ],
   "kind": "exterior",
   "cities": [
@@ -32,22 +32,31 @@
   "servicePaths": [
     "/exterior-painting"
   ],
-  "summary": "Ed hired us for a small job at his home in Del Webb, Richmond: exterior painting, carpentry repairs, door adjustments and other detail work, including installing curtains. His verdict: \"They really made this house look perfect.\"",
+  "summary": "Ed hired us for painting and repairs at his home in Del Webb, Richmond: exterior painting on the back of the house, a ceiling that had gaps, and doors with hinge problems. Our painter Leo handled the work. Ed's verdict: \"They really made this house look perfect.\"",
   "facts": [
     {
       "label": "Our scope",
-      "value": "Exterior painting, carpentry repairs, door adjustments and detail work"
+      "value": "Exterior painting on the back of the house, a ceiling repaired and painted, door and hinge fixes, curtain installation"
+    },
+    {
+      "label": "Painter",
+      "value": "Leo"
     }
   ],
   "narrative": [
-    "Ed's home is in Del Webb, Richmond. His project was small, but it was more than paint: along with exterior painting, he needed carpentry repairs, door adjustments and other small fixes done.",
-    "We handled the repairs and adjustments, painted, and took care of detail work like installing curtains.",
-    "Ed's words: \"They really made this house look perfect.\""
+    "Ed Hill's home is in Del Webb, Richmond. He needed more than paint: the back of the house needed painting, a ceiling had gaps and needed to be painted well, and some of his doors had hinge problems.",
+    "Our painter Leo did the work. He filled the gaps and painted the ceiling, painted the back of the house, and fixed the doors and hinges. We also installed curtains for Ed.",
+    "What Ed liked most was that we could do almost everything he needed: \"They do almost everything. They've done adequate painting, they've helped me with some doors and hinge problems. They really made this house look perfect from the backyard part of my house.\"",
+    "On Leo's work: \"It's hard to imagine from where I was... Leo came and did a great job. Makes it look very professional.\" And on the crew: \"Their energy and personality, you know, can't be beat. I'd certainly recommend this firm.\""
   ],
   "faqs": [
     {
       "q": "Do you handle small repairs along with painting?",
-      "a": "Yes. On Ed's home we did carpentry repairs, door adjustments and other detail work as part of the job."
+      "a": "Yes. On Ed's home in Del Webb we fixed doors with hinge problems and repaired a ceiling with gaps along with the painting."
+    },
+    {
+      "q": "Can you fix a ceiling with gaps before painting it?",
+      "a": "Yes. Ed's ceiling had gaps; Leo filled them and painted it so it looks professional."
     }
   ],
   "photos": [],
