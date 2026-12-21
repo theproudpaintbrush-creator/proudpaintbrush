@@ -3,7 +3,6 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Jeff Deurlein)",
-      "Video testimonial 3rIAxmF9ow0 'You Did Awesome!'",
       "QuickBooks invoices Oct 2024 + Oct 2025",
       "Neighborhood: Fort Bend CAD property record (subdivision)"
     ],
@@ -11,7 +10,8 @@
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Confirm the customer is OK being named by first name + neighborhood",
       "Confirm which rooms were rebuilt and how long it took",
-      "Plantation shutters: did we install them ourselves?"
+      "Plantation shutters: did we install them ourselves?",
+      "Video 3rIAxmF9ow0 ('You Did Awesome!', a Jeff who found us via BNI) is listed on the old testimonials page as Jeff in Sweetwater with a stucco exterior + interior drywall. Is that Jeff Durlein? If yes, add the quote 'It was a tough job, and you did a great job.'"
     ]
   },
   "slug": "jeff-sugar-land-interior-wall-reconstruction",
@@ -40,7 +40,7 @@
     "/interior-painting/finish-carpentry",
     "/interior-painting/ceiling-painting"
   ],
-  "summary": "Jeff's interior walls needed more than paint. We rebuilt them: new drywall, new baseboard and crown molding, plantation shutters, and then paint on the walls and ceilings. Jeff called it \"a tough job\" and said everything was left \"pristine, perfect\" and cleaned up well. Work like this typically runs $5,000–$7,000.",
+  "summary": "Jeff's interior walls needed more than paint. We rebuilt them: new drywall, new baseboard and crown molding, plantation shutters, and then paint on the walls and ceilings. Leo and the crew did the work, and Jeff called the result \"perfection.\" Work like this typically runs $5,000–$7,000.",
   "facts": [
     {
       "label": "Our scope",
@@ -55,29 +55,20 @@
       "value": "Leo and crew"
     },
     {
-      "label": "How Jeff found us",
-      "value": "Referral through BNI"
-    },
-    {
       "label": "Typical investment",
       "value": "$5,000–$7,000 for a project like this"
     }
   ],
   "narrative": [
-    "Jeff knew us through BNI, the business networking group we both belong to. When his walls needed rebuilding, he called us.",
+    "When Jeff's interior walls needed rebuilding, he called us.",
     "This wasn't a repaint. We added new drywall where it was needed, then installed new baseboard and crown molding and plantation shutters.",
     "Once the carpentry and drywall were done, we painted the walls and ceilings, including the dining room.",
-    "Leo and the crew worked through it carefully. Jeff described them as \"very respectful,\" and the work as done \"to perfection.\" Everything was cleaned up before we left.",
-    "In his video, Jeff said: \"It was a tough job, and you did a great job.\""
+    "Leo and the crew worked through it carefully. Jeff described them as \"very respectful\" and the work as done \"to perfection.\""
   ],
   "faqs": [
     {
       "q": "Do you do drywall and trim, or just painting?",
       "a": "Both. On Jeff's home we installed drywall, baseboard, crown molding and plantation shutters, then painted, so one crew handled the whole job."
-    },
-    {
-      "q": "Do you clean up after a big interior project?",
-      "a": "Yes. Jeff said everything was cleaned up very well when we finished."
     }
   ],
   "photos": [],
