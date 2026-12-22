@@ -6,7 +6,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 
 | # | Draft | Location | Specific questions |
 |---|---|---|---|
-| 1 | [Alex's Exterior Painting in Aliana, Richmond](#alex-aliana-richmond-exterior-painting) | Aliana, Richmond, TX | 6 |
+| 1 | [Alex's Exterior Painting in Aliana, Richmond](#alex-aliana-richmond-exterior-painting) | Aliana, Richmond, TX | 5 |
 | 2 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 1 |
 | 3 | [Daphne's Carpentry and Bedroom Painting in Katy](#daphne-katy-carpentry-interior-painting) | undefined, Katy, TX | 5 |
 | 4 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 0 |
@@ -23,10 +23,10 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 15 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
 | 16 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
 | 17 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
-| 18 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
+| 18 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
 | 19 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 20 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
-| 21 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
+| 21 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 5 |
 | 22 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
 | 23 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
 | 24 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
@@ -35,13 +35,12 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 ## alex-aliana-richmond-exterior-painting
 **Alex's Exterior Painting in Aliana, Richmond**
 
-Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20); Photos: Google Drive folder "[street withheld]" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred
+Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20); Photos: Google Drive folder "[street withheld]" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred; D:\TPP Job Photos\Exterior (Mar 16 2026 before photos)
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was painted: siding, trim, garage door, shutters? Full exterior or part of it?
 - [ ] Was any brick or stone painted, or only siding, trim and garage door?
 - [ ] Siding type, colors and products?
-- [ ] A before photo (all 6 Drive photos look like finished work)
 - [ ] The folder also has a short video (WhatsApp Video 2026-03-19 at 1.53.31 PM.mp4). Is it useful?
 - [ ] Did the customer leave a review or video?
 
@@ -75,7 +74,7 @@ Sources: Video testimonial sbTOOc-S7nE (Ed Hill; transcript from owner); QuickBo
 ## janiece-sienna-missouri-city-exterior-limewash-stone
 **The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City**
 
-Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\[street withheld], Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out
+Sources: QuickBooks invoice Apr 9, 2025: Exterior Painting $8,245, Remove and install lights $750, Limewash stone $3,375, Caulking $900, Additional Pressure Washing Services $280, Mildewcide Additive Treatment $70; total $10,245 (lines add up to $13,620, so a discount was applied); QuickBooks invoice Apr 2, 2026: Interior Painting Services $1,072; Neighborhood: Fort Bend CAD (Sienna Village of Bees Creek Sec 6); Video: Google Drive Jobsite Media/Testimonials/Edits/the Velardis.mp4 (edited testimonial, not transcribed; no YouTube ID for it found in lib/testimonialVideos.ts, lib/cities.ts or scrape/); Photos: D:\TPP Job Photos\Exterior\[street withheld], Missouri City (matches the address), May 8 + May 16, 2025; house-number plaque blurred; marked-up copies and the photo with the house number left out; D:\TPP Job Photos\Interior (Apr 1 2026)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Photos: 4 added from D:\TPP Job Photos (May 2025), but the limewash on the stone isn't clearly visible in them. Add a close-up of the limewashed stone if you have one.
@@ -207,6 +206,7 @@ Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme 
 Sources: Video testimonial AnJpFabDhOw 'Fantastic Job!' (Rebecca); Video testimonial 4K_j8zfo2zQ 'The Olsons' (not yet transcribed); QuickBooks invoice Jan 2025
 
 - [ ] Photos (2–6 before/after)
+- [ ] Only 1 after photo found on the D: drive (Feb 2025). Add before photos or more after photos if you have them
 - [ ] Confirm the colors and products used
 - [ ] Watch the 'The Olsons' video and add a quote if it is better
 
@@ -238,12 +238,11 @@ Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026,
 ## shawn-lake-house-katy-interior-repaint
 **Shawn's Interior Repaint in Lake House, Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)
+Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject); D:\TPP Job Photos\Interior (Mar 7 2026 before photos)
 
 - [ ] Photos (2–6 before/after)
 - [ ] Which rooms were painted? Walls only, or ceilings, trim and doors too?
 - [ ] Colors and products? (Invoice shows the base color plus 2 additional colors)
-- [ ] Before/after labels are a guess from photo dates: Apr 8 master bedroom = before, Apr 11 office and bedrooms = after. Please confirm, or swap in real before photos (the Apr 1-2 HEIC photos couldn't be converted here)
 - [ ] How long did the job take?
 - [ ] What does the extended warranty cover, and for how long?
 - [ ] Did the customer leave a review or video?

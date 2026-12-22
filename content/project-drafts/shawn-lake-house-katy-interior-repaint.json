@@ -5,12 +5,12 @@
       "QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied)",
       "Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493)",
       "Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026",
-      "Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)"
+      "Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)",
+      "D:\\TPP Job Photos\\Interior (Mar 7 2026 before photos)"
     ],
     "todo": [
       "Which rooms were painted? Walls only, or ceilings, trim and doors too?",
       "Colors and products? (Invoice shows the base color plus 2 additional colors)",
-      "Before/after labels are a guess from photo dates: Apr 8 master bedroom = before, Apr 11 office and bedrooms = after. Please confirm, or swap in real before photos (the Apr 1-2 HEIC photos couldn't be converted here)",
       "How long did the job take?",
       "What does the extended warranty cover, and for how long?",
       "Did the customer leave a review or video?"
@@ -75,9 +75,14 @@
   ],
   "photos": [
     {
+      "src": "/images/projects/shawn-lakehouse-katy-interior-before-master-bedroom.webp",
+      "alt": "Master bedroom with plain white walls and a tray ceiling before painting in Katy, TX",
+      "caption": "Before: the master bedroom with its original white walls"
+    },
+    {
       "src": "/images/projects/shawn-lakehouse-katy-interior-before-bedroom.webp",
-      "alt": "Master bedroom with gray walls, a white tray ceiling and small holes in the wall above the bed in Katy, TX",
-      "caption": "Before: the master bedroom, with picture holes still in the wall"
+      "alt": "Master bedroom with gray walls, a white tray ceiling and a dark wood bed in Katy, TX",
+      "caption": "After: the master bedroom in the new gray, under a white tray ceiling"
     },
     {
       "src": "/images/projects/shawn-lakehouse-katy-interior-after-office.webp",
