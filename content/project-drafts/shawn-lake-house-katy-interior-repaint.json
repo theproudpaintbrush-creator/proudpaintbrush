@@ -7,10 +7,10 @@
       "Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026",
       "Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)",
       "D:\\TPP Job Photos\\Interior (Mar 7 2026 before photos)",
-      "Owner, Dec 2026: entire house, walls, ceilings, trim, doors, windows"
+      "Owner, Dec 2026: entire house, walls, ceilings, trim, doors, windows",
+      "Owner: final paint color schedule"
     ],
     "todo": [
-      "Colors and products? (Invoice shows the base color plus 2 additional colors). Owner is getting them",
       "How long did the job take?",
       "What does the extended warranty cover, and for how long?",
       "Did the customer leave a review or video?"
@@ -18,7 +18,7 @@
   },
   "slug": "shawn-lake-house-katy-interior-repaint",
   "title": "Interior Repaint in Lake House, Katy | Proud Paintbrush",
-  "metaDescription": "Case study: Shawn's whole-house interior repaint in Lake House, Katy: walls, ceilings, trim, doors and windows, in three colors with our extended warranty.",
+  "metaDescription": "Case study: Shawn's whole-house interior repaint in Lake House, Katy: walls, ceilings, trim, doors and windows in seven Sherwin-Williams colors, with our extended warranty.",
   "h1": "Shawn's Interior Repaint in Lake House, Katy",
   "neighborhood": "Lake House",
   "city": "Katy, TX",
@@ -34,15 +34,23 @@
   "servicePaths": [
     "/interior-painting"
   ],
-  "summary": "Shawn hired us to repaint the entire interior of his home in Lake House, Katy: walls, ceilings, trim, doors and windows. The job used his main color plus two additional colors, and he added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
+  "summary": "Shawn hired us to repaint the entire interior of his home in Lake House, Katy: walls, ceilings, trim, doors and windows. Sherwin-Williams City Loft runs through the house, with Alpaca, Polished Concrete, Evergreen Fog and Livable Green as feature colors, Snowbound on the ceilings and Extra White on the trim. He added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
   "facts": [
     {
       "label": "Our scope",
       "value": "Entire house: walls, ceilings, trim, doors and windows"
     },
     {
-      "label": "Colors",
-      "value": "Main color plus 2 additional colors"
+      "label": "Main wall color",
+      "value": "Sherwin-Williams City Loft (SW 7631)"
+    },
+    {
+      "label": "Feature colors",
+      "value": "Alpaca (SW 7022), Polished Concrete (SW 9167), Evergreen Fog (SW 9130), Livable Green (SW 6176)"
+    },
+    {
+      "label": "Ceilings and trim",
+      "value": "Snowbound (SW 7004) flat ceilings; Extra White (SW 7006) trim, doors and windows"
     },
     {
       "label": "Warranty",
@@ -55,14 +63,20 @@
   ],
   "narrative": [
     "Shawn's home is in the Lake House community in Katy. He hired us to repaint the entire interior: walls, ceilings, trim, doors and windows.",
-    "On top of the main color, Shawn chose two additional colors for the job.",
+    "Most of the walls are Sherwin-Williams City Loft (SW 7631). Each main room got its own feature color: Alpaca (SW 7022) in the kitchen and master bath, Polished Concrete (SW 9167) in the office and master bedroom, and Evergreen Fog (SW 9130) in the back living room and on the dining room's window wall. The half bath is Livable Green (SW 6176).",
+    "The office, master bedroom and den have tray ceilings. We painted the angled tray faces in Livable Green using wall paint in an eggshell or satin sheen, not flat ceiling paint, so they read as an accent and wipe clean like the walls.",
+    "The ceilings are Snowbound (SW 7004) in a flat finish, except the master bedroom ceiling, which is Alpaca to match the master bath. All trim, doors and windows are Extra White (SW 7006). That is eight paint applications in all: five wall colors, two ceiling colors and one trim color, with wall and ceiling products kept completely separate.",
     "While we worked, the floors were covered with paper held down with blue tape.",
     "Shawn also added our extended warranty to the job."
   ],
   "faqs": [
     {
-      "q": "Can I use more than one color in an interior repaint?",
-      "a": "Yes. Shawn's repaint used a main color plus two additional colors. Each extra color is a small add-on to the price."
+      "q": "Can I use several colors in a whole-house repaint?",
+      "a": "Yes. Shawn's home uses one main wall color, four feature colors, a ceiling color, an accent ceiling and a trim color. We work from a written color schedule so every room gets the right color and sheen."
+    },
+    {
+      "q": "Should tray ceiling accents use ceiling paint or wall paint?",
+      "a": "Wall paint. On Shawn's tray ceilings we painted the vertical and angled faces with an eggshell or satin wall paint and kept the flat ceiling paint on the flat ceiling only."
     },
     {
       "q": "Do you offer an extended warranty on interior painting?",
@@ -100,5 +114,13 @@
       "caption": "After: another upstairs room"
     }
   ],
-  "products": []
+  "products": [
+    "Sherwin-Williams City Loft SW 7631",
+    "Sherwin-Williams Alpaca SW 7022",
+    "Sherwin-Williams Polished Concrete SW 9167",
+    "Sherwin-Williams Evergreen Fog SW 9130",
+    "Sherwin-Williams Livable Green SW 6176",
+    "Sherwin-Williams Snowbound SW 7004",
+    "Sherwin-Williams Extra White SW 7006"
+  ]
 }
