@@ -4,10 +4,11 @@
     "sources": [
       "Google review (Kyle Phillips)",
       "Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm",
-      "QuickBooks invoice Mar 2024"
+      "QuickBooks invoice Mar 2024",
+      "Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "After photos of the limewashed brick (have 2 before photos from the owner)",
       "Confirm the 'Mrs. Phillips' video is this job and add its quote",
       "Limewash product and color"
     ]
@@ -63,6 +64,17 @@
       "a": "Often, yes. On this project the crew added the garage trim, painted green, at the family's last-minute request."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/kyle-heights-houston-before-brick-front.webp",
+      "alt": "Two-story tan brick townhome with tall windows and sage green garage doors before limewashing in the Houston Heights",
+      "caption": "Before: the bare brick front, with a limewash test patch beside the garage"
+    },
+    {
+      "src": "/images/projects/kyle-heights-houston-before-brick-garage-test-patch.webp",
+      "alt": "Close view of tan brick above sage green garage doors with a lighter limewash test patch on one column in Houston, TX",
+      "caption": "Before: the original brick next to a limewash sample"
+    }
+  ],
   "products": []
 }

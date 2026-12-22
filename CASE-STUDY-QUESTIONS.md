@@ -15,7 +15,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 7 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
 | 8 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
 | 9 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
-| 10 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
+| 10 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 3 |
 | 11 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
 | 12 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 13 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
@@ -116,9 +116,10 @@ Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBoo
 ## kyle-heights-houston-brick-limewash
 **The Phillips Family's Brick Limewash in the Houston Heights**
 
-Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024
+Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024; Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out
 
 - [ ] Photos (2–6 before/after)
+- [ ] After photos of the limewashed brick (have 2 before photos from the owner)
 - [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
 - [ ] Limewash product and color
 
