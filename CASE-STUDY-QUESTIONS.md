@@ -6,43 +6,28 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 
 | # | Draft | Location | Specific questions |
 |---|---|---|---|
-| 1 | [Alex's Exterior Painting in Aliana, Richmond](#alex-aliana-richmond-exterior-painting) | Aliana, Richmond, TX | 5 |
-| 2 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 1 |
-| 3 | [Daphne's Carpentry and Bedroom Painting in Katy](#daphne-katy-carpentry-interior-painting) | undefined, Katy, TX | 5 |
-| 4 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 0 |
-| 5 | [The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City](#janiece-sienna-missouri-city-exterior-limewash-stone) | Sienna, Missouri City, TX | 7 |
-| 6 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 1 |
-| 7 | [Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence](#jon-sugar-land-fence-staining) | Sugar Land, TX | 4 |
-| 8 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 2 |
-| 9 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
-| 10 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
-| 11 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
-| 12 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
-| 13 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
-| 14 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
-| 15 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
-| 16 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
-| 17 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
-| 18 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
-| 19 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
-| 20 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
-| 21 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 3 |
-| 22 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
-| 23 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
-| 24 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
-| 25 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
-
-## alex-aliana-richmond-exterior-painting
-**Alex's Exterior Painting in Aliana, Richmond**
-
-Sources: QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325); Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20); Photos: Google Drive folder "[street withheld]" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred; D:\TPP Job Photos\Exterior (Mar 16 2026 before photos)
-
-- [ ] Photos (2–6 before/after)
-- [ ] What was painted: siding, trim, garage door, shutters? Full exterior or part of it?
-- [ ] Was any brick or stone painted, or only siding, trim and garage door?
-- [ ] Siding type, colors and products?
-- [ ] The folder also has a short video (WhatsApp Video 2026-03-19 at 1.53.31 PM.mp4). Is it useful?
-- [ ] Did the customer leave a review or video?
+| 1 | [Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land](#clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing) | Ashford Lakes, Sugar Land, TX | 1 |
+| 2 | [Daphne's Carpentry and Bedroom Painting in Katy](#daphne-katy-carpentry-interior-painting) | undefined, Katy, TX | 5 |
+| 3 | [Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond](#ed-del-webb-richmond-exterior-carpentry-repairs) | Del Webb, Richmond, TX | 0 |
+| 4 | [The Velardis' Exterior Repaint and Limewashed Stone in Sienna, Missouri City](#janiece-sienna-missouri-city-exterior-limewash-stone) | Sienna, Missouri City, TX | 7 |
+| 5 | [Joey's Exterior Repaint and Siding Repair in Rivers Edge, Richmond](#joey-rivers-edge-richmond-exterior-siding) | Rivers Edge, Richmond, TX | 1 |
+| 6 | [Jon's Fence Staining in Sugar Land: 303 Feet of 6-Foot Fence](#jon-sugar-land-fence-staining) | Sugar Land, TX | 4 |
+| 7 | [Judy's Interior Painting in Lake House, Katy](#judy-lake-house-katy-interior) | Lake House, Katy, TX | 2 |
+| 8 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
+| 9 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
+| 10 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
+| 11 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
+| 12 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
+| 13 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
+| 14 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
+| 15 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
+| 16 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
+| 17 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
+| 18 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
+| 19 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
+| 20 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
+| 21 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
+| 22 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
 ## clement-ashford-lakes-sugar-land-kitchen-cabinet-refinishing
 **Clement's Kitchen Cabinet Refinishing in Ashford Lakes, Sugar Land**
@@ -235,16 +220,6 @@ Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026,
 - [ ] What does Scotty do (builder, investor, flipper)? The page avoids saying.
 - [ ] Did Scotty leave a review?
 
-## shawn-lake-house-katy-interior-repaint
-**Shawn's Interior Repaint in Lake House, Katy**
-
-Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject); D:\TPP Job Photos\Interior (Mar 7 2026 before photos); Owner, Dec 2026: entire house, walls, ceilings, trim, doors, windows; Owner: final paint color schedule
-
-- [ ] Photos (2–6 before/after)
-- [ ] How long did the job take?
-- [ ] What does the extended warranty cover, and for how long?
-- [ ] Did the customer leave a review or video?
-
 ## sue-ellen-austin-park-sugar-land-interior
 **Sue Ellen's Interior Repaint in Austin Park, Sugar Land**
 
@@ -253,15 +228,6 @@ Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from
 - [ ] Photos (2–6 before/after)
 - [ ] Optional: what were the 'bits and bobs' her contractors messed up? (adds detail)
 - [ ] Colors (products found: Duration Home interior satin; a dark grey custom color in a bedroom)
-
-## travis-briarwood-crossing-rosenberg-interior
-**The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
-
-Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025; Photos: D:\TPP Job Photos\_incoming\Download\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered; Photos: CompanyCam project 85871166 (Jun 27, 2025), downstairs walkthrough before the job; project 85782020 (Jul 23, 2025) reviewed, upstairs rooms only, not used; Owner, Dec 2026: scope, Duration interior satin, 5-year workmanship warranty
-
-- [ ] Photos (2–6 before/after)
-- [ ] Upstairs rooms and colors (optional)
-- [ ] Photos: 2 before (CompanyCam) + 3 during. Neither CompanyCam project has finished after photos; add after photos of the living room or entry hall if you have them.
 
 ## vanessa-southwest-houston-interior-drywall
 **Vanessa's Interior Painting and Drywall Work in Southwest Houston**
