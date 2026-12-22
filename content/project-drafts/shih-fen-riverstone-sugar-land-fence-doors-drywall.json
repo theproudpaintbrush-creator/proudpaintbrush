@@ -5,12 +5,15 @@
       "Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript from owner)",
       "Old testimonials page (Shih Fen)",
       "QuickBooks invoice Nov 2024",
-      "Neighborhood: Fort Bend CAD (Riverstone North)"
+      "Neighborhood: Fort Bend CAD (Riverstone North)",
+      "Photos: D:\\TPP Job Photos\\Misc\\2024\\20241115_143154.jpg, Nov 15, 2024 (GPS in Riverstone); owner asked to keep the homeowner in the photo",
+      "Photos: CompanyCam project 73201758 (Nov 1, 2024)"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?",
-      "What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice"
+      "What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice",
+      "Check the homeowner is happy to have her photo on the website.",
+      "Photos: 2 fence before + 1 fence after. CompanyCam has no door or drywall photos; add one if you have it."
     ]
   },
   "slug": "shih-fen-riverstone-sugar-land-fence-doors-drywall",
@@ -67,7 +70,23 @@
       "a": "Often, yes. Shih Fen's builder never fixed a problem inside her house, so we repaired the drywall while we were there for her fence and doors."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/shih-fen-riverstone-sugar-land-fence-before.webp",
+      "alt": "Weathered gray wood privacy fence and gate beside the house, before staining, in Sugar Land, TX",
+      "caption": "Before: the same fence, weathered gray"
+    },
+    {
+      "src": "/images/projects/shih-fen-riverstone-sugar-land-backyard-fence-before.webp",
+      "alt": "Weathered wood privacy fence along the back of the yard behind shrubs, before staining, in Sugar Land, TX",
+      "caption": "Before: the back fence line"
+    },
+    {
+      "src": "/images/projects/shih-fen-riverstone-sugar-land-fence-after.webp",
+      "alt": "Homeowner holding a Proud Paintbrush sign in front of a stained wood privacy fence in Sugar Land, TX",
+      "caption": "After: the stained fence, with the homeowner"
+    }
+  ],
   "products": [],
   "videos": [
     {

@@ -5,12 +5,13 @@
       "Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript)",
       "Old testimonials page (Morris, exterior painting and carpentry)",
       "QuickBooks invoice Aug 2024 (carpentry repairs only)",
-      "Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)"
+      "Neighborhood: Fort Bend CAD (Mustang Crossing at Lake Olympia)",
+      "Photos: CompanyCam project 69147031 (Aug 16, 2024)"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "QuickBooks only shows $689 of carpentry repairs. When was the exterior painting, and roughly what did it cost?",
-      "What carpentry was repaired?"
+      "What carpentry was repaired?",
+      "CompanyCam only has before photos (Aug 16, 2024): rotted wood at a patio cover corner and a damaged patio beam. Any after photos of the repaired and painted patio cover?"
     ]
   },
   "slug": "morris-lake-olympia-missouri-city-exterior-carpentry",
@@ -55,7 +56,18 @@
       "a": "Yes. Morris said we told him what day and time we'd arrive, and let him know when we were minutes away."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/morris-lake-olympia-missouri-city-before-rotted-fascia.webp",
+      "alt": "Weathered fascia board on a covered patio roof with rotted, exposed wood at the corner, in Missouri City, TX",
+      "caption": "Before: rotted wood at the corner of the patio cover"
+    },
+    {
+      "src": "/images/projects/morris-lake-olympia-missouri-city-before-patio-beam.webp",
+      "alt": "Underside of a covered patio beam with damaged, peeling wood above a support post, in Missouri City, TX",
+      "caption": "Before: damaged wood on the patio cover beam"
+    }
+  ],
   "products": [],
   "videos": [
     {

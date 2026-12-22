@@ -5,12 +5,14 @@
       "Google review (Dr. Jamie Russell Sr.)",
       "Video testimonial (Pastor Jayme Russell, old testimonials page)",
       "Not found in QuickBooks under the church's name",
-      "Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053"
+      "Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053",
+      "YouTube XHhGMUESFL8 \"2 thumbs up and 5 stars!\" (Scriptivox transcript, Dec 2026): Pastor Russell says we did \"our church\", \"our roof\" and \"all the work around the outside of the building\"; daily walkthroughs; \"Leo and Chris ... were A1 in their customer service\"; \"two thumbs up or five stars\""
     ],
     "todo": [
       "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?",
-      "What interior work was done?"
+      "What interior work was done?",
+      "In the video the pastor says \"they did our roof\". What did we do on the roof (paint, repairs, fascia/soffit)?"
     ]
   },
   "slug": "nehemiah-community-church-sugar-land-exterior",
@@ -63,5 +65,12 @@
     }
   ],
   "photos": [],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "XHhGMUESFL8",
+      "title": "Pastor Russell on the church project",
+      "caption": "Pastor Russell: \"Leo and Chris were A1 in their customer service.\""
+    }
+  ]
 }

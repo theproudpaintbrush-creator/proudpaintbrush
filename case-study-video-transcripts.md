@@ -97,3 +97,20 @@ Recommend: "I will tell them if they need somebody to do the job... calling you.
 
 ## 6P4_4GHaYP8: Mr. & Mrs. Gomez, The Orchard (transcript from owner)
 Found us: Google. Did everything promised: "Yes, you did. And more." Recommend: "Most definitely. Yes, we would."
+
+## XHhGMUESFL8: Pastor Russell, Nehemiah Community Church (Scriptivox, Dec 21, 2026)
+- Job: the church building: "they did our church, they did our roof, they did all the work around the outside of the building."
+- Crew: Leo and Chris, "A1 in their customer service." Daily walkthroughs asking "did you meet all your expectations?"
+- Best quote: "If there's anyone out there looking to get their house painted, their church painted, their business painted, I definitely recommend this particular crew... two thumbs up or five stars for the Proud Paintbrush."
+- Draft: nehemiah-community-church-sugar-land-exterior.json (video added, new todo about the roof).
+
+## dzUzGhht6F8: Courtney (Scriptivox, Dec 21, 2026; video titled January 23, 2026)
+- Job: per the old testimonials page, painting at her liquor store in Houston. QuickBooks: Courtney Addison, Dec 6, 2025, Interior Painting Services $2,800, billed to Spring, TX 77379.
+- How she found us: referred by her neighbor R.C. Simon (restaurant owner, BNI) via a general contractor; "word of mouth."
+- Best quote: "Everything I asked for, you did. Communication was there." Would recommend: "Eleven out of 10."
+- Draft: none. Commercial job, billed outside the service area; not drafted. Owner can say if the store is in our area.
+
+## gN2iVF5ig_8: unidentified couple (Scriptivox, Dec 21, 2026; video titled May 28, 2025)
+- Names: none said on camera. Heard about us "from our neighbor, Sir Mick" (likely a neighbor's name, unclear).
+- Best quote: "You did a great job. Everything looks wonderful." Did we do what we said? "Yes... went above and beyond." Recommend: "10 out of 10. Anybody that asks."
+- Site labels it a Richmond (Aliana) customer in lib/cities.ts; no QuickBooks invoice in Richmond around May 28, 2025. Closest invoice: Amber Edwards, May 27, 2025, two guest bedrooms, Sugar Land. Not confirmed, so no draft yet.

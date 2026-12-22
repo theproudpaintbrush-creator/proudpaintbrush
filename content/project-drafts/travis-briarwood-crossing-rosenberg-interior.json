@@ -3,12 +3,14 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Travis Phillips)",
-      "QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025"
+      "QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025",
+      "Photos: D:\\TPP Job Photos\\_incoming\\Download\\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered",
+      "Photos: CompanyCam project 85871166 (Jun 27, 2025), downstairs walkthrough before the job; project 85782020 (Jul 23, 2025) reviewed, upstairs rooms only, not used"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
       "Which rooms downstairs and upstairs? Colors and products",
-      "What is the '5 year warranty/paint upgrade'? Confirm wording for the page"
+      "What is the '5 year warranty/paint upgrade'? Confirm wording for the page",
+      "Photos: 2 before (CompanyCam) + 3 during. Neither CompanyCam project has finished after photos; add after photos of the living room or entry hall if you have them."
     ]
   },
   "slug": "travis-briarwood-crossing-rosenberg-interior",
@@ -65,6 +67,32 @@
       "a": "Yes. The Phillips family was home throughout, and the crew walked them through each step."
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/travis-rosenberg-interior-before-tall-walls.webp",
+      "alt": "Two-story living room ceiling with a ceiling fan and three upper windows, before painting, in Rosenberg, TX",
+      "caption": "Before: the two-story walls and ceiling"
+    },
+    {
+      "src": "/images/projects/travis-rosenberg-interior-before-entry-hall.webp",
+      "alt": "Entry hall with arched doorways, a round mirror over a console table and the front door, before painting, in Rosenberg, TX",
+      "caption": "Before: the entry hall"
+    },
+    {
+      "src": "/images/projects/travis-rosenberg-interior-during-scaffold.webp",
+      "alt": "Rolling scaffold set up beside a tall wall, with furniture covered in plastic, in Rosenberg, TX",
+      "caption": "During: scaffolding for the tall walls"
+    },
+    {
+      "src": "/images/projects/travis-rosenberg-interior-during-living-room.webp",
+      "alt": "Two-story living room with tall walls, upper windows and a corner fireplace in Rosenberg, TX",
+      "caption": "During: the two-story living room"
+    },
+    {
+      "src": "/images/projects/travis-rosenberg-interior-during-hallway.webp",
+      "alt": "Hallway with the floor covered in paper, next to the living room and staircase, in Rosenberg, TX",
+      "caption": "During: hallway floors covered while painting"
+    }
+  ],
   "products": []
 }
