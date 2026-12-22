@@ -1,0 +1,92 @@
+{
+  "slug": "daphne-katy-carpentry-interior-painting",
+  "title": "Carpentry, Kitchen Cabinet and Bedroom Painting in Katy | Proud Paintbrush",
+  "metaDescription": "Case study: carpentry work, painted kitchen cabinets and a sky blue bedroom for Daphne's home in Katy.",
+  "h1": "Daphne's Carpentry, Kitchen Cabinets and Bedroom Painting in Katy",
+  "city": "Katy, TX",
+  "completed": "March 2026",
+  "date": "2026-03-27",
+  "services": [
+    "Carpentry",
+    "Cabinet Painting",
+    "Interior Painting"
+  ],
+  "kind": "interior",
+  "cities": [
+    "katy"
+  ],
+  "servicePaths": [
+    "/interior-painting",
+    "/cabinet-painting",
+    "/interior-painting/bedroom-painting",
+    "/interior-painting/finish-carpentry"
+  ],
+  "summary": "Daphne hired us for carpentry and painting at her home in Katy. Carpentry was the bigger part of the job. On the painting side we painted her kitchen cabinets and a bedroom in a bright sky blue. A job like this typically runs $4,000–$5,000.",
+  "facts": [
+    {
+      "label": "Our scope",
+      "value": "Carpentry, kitchen cabinet painting and a bedroom"
+    },
+    {
+      "label": "Biggest part",
+      "value": "Carpentry, about 27 hours of work"
+    },
+    {
+      "label": "Painting",
+      "value": "Kitchen cabinets, plus bedroom walls in sky blue"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$4,000–$5,000 for a job like this"
+    }
+  ],
+  "narrative": [
+    "Daphne's home is in Katy. She hired us for carpentry work and painting.",
+    "Carpentry was most of the job, about 27 hours of work.",
+    "On the painting side, we painted her kitchen cabinets, the long run of uppers and lowers along the main wall, finished in a clean white.",
+    "We also painted a bedroom in a bright sky blue, with the white doors and baseboards kept crisp against it.",
+    "When we were done, Daphne posed in her kitchen with our 100% satisfied sign."
+  ],
+  "faqs": [
+    {
+      "q": "Do you do carpentry as well as painting?",
+      "a": "Yes. Daphne's job was mostly carpentry, about 27 hours of it, plus painting her kitchen cabinets and a bedroom."
+    },
+    {
+      "q": "Can you paint kitchen cabinets as part of a bigger job?",
+      "a": "Yes. We painted Daphne's kitchen cabinets alongside her carpentry work and a bedroom repaint."
+    },
+    {
+      "q": "Can you paint a single bedroom?",
+      "a": "Yes, as part of a larger job. Very small jobs fall under our $1,950 project minimum."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/daphne-katy-bedroom-before-white-walls.webp",
+      "alt": "Bedroom with plain white walls, a wood sleigh bed and a tall window before painting in Katy, TX",
+      "caption": "Before: the bedroom with its original white walls"
+    },
+    {
+      "src": "/images/projects/daphne-katy-before-kitchen.webp",
+      "alt": "Kitchen with white shaker cabinets, white walls and a hallway leading to the front door before painting in Katy, TX",
+      "caption": "Before: the kitchen cabinets and the hallway to the front door"
+    },
+    {
+      "src": "/images/projects/daphne-katy-bedroom-after-blue-walls.webp",
+      "alt": "Bedroom with sky blue walls, white double doors and a wood sleigh bed in Katy, TX",
+      "caption": "After: sky blue walls with the white doors and baseboards kept clean"
+    },
+    {
+      "src": "/images/projects/daphne-katy-bedroom-after-windows.webp",
+      "alt": "Bedroom with sky blue walls, two bright windows and wood furniture in Katy, TX",
+      "caption": "After: the window wall in the same blue"
+    },
+    {
+      "src": "/images/projects/daphne-katy-after-kitchen-satisfied-sign.webp",
+      "alt": "Homeowner holding a 100% Satisfied with The Proud Paintbrush sign in her white kitchen in Katy, TX",
+      "caption": "After: Daphne with her painted kitchen cabinets and our 100% satisfied sign"
+    }
+  ],
+  "products": []
+}
