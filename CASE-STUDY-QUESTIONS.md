@@ -27,7 +27,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 19 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 20 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
 | 21 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
-| 22 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 2 |
+| 22 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
 | 23 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
 | 24 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 25 | [Satrice's Exterior Repaint and Siding Repair in Houston](#satrice-houston-exterior-siding-repair) | Houston, TX | 2 |
@@ -254,11 +254,12 @@ Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Ol
 ## nehemiah-community-church-sugar-land-exterior
 **Nehemiah Community Church: Exterior Painting in Sugar Land**
 
-Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053
+Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053; YouTube XHhGMUESFL8 "2 thumbs up and 5 stars!" (Scriptivox transcript, Dec 2026): Pastor Russell says we did "our church", "our roof" and "all the work around the outside of the building"; daily walkthroughs; "Leo and Chris ... were A1 in their customer service"; "two thumbs up or five stars"
 
 - [ ] Photos (2–6 before/after)
 - [ ] Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?
 - [ ] What interior work was done?
+- [ ] In the video the pastor says "they did our roof". What did we do on the roof (paint, repairs, fascia/soffit)?
 
 ## olson-sienna-missouri-city-whole-home-interior
 **The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City**
