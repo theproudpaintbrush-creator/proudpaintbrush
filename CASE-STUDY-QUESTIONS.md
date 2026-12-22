@@ -116,12 +116,12 @@ Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBoo
 ## kyle-heights-houston-brick-limewash
 **The Phillips Family's Brick Limewash in the Houston Heights**
 
-Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024; Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out
+Sources: Google review (Kyle Phillips); Video E_GicxQ676A 'Mrs. Phillips' (owner confirmed it is Kyle's job); QuickBooks invoice Mar 2024; Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out
 
 - [ ] Photos (2–6 before/after)
 - [ ] After photos of the limewashed brick (have 2 before photos from the owner)
-- [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
 - [ ] Limewash product and color
+- [ ] Quote from the Mrs. Phillips video (E_GicxQ676A), optional
 
 ## mei-sugar-land-exterior-repaint
 **Mei's Exterior Repaint in Sugar Land**

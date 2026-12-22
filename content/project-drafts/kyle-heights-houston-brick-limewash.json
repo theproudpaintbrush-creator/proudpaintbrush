@@ -3,14 +3,14 @@
     "status": "draft - not published",
     "sources": [
       "Google review (Kyle Phillips)",
-      "Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm",
+      "Video E_GicxQ676A 'Mrs. Phillips' (owner confirmed it is Kyle's job)",
       "QuickBooks invoice Mar 2024",
       "Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out"
     ],
     "todo": [
       "After photos of the limewashed brick (have 2 before photos from the owner)",
-      "Confirm the 'Mrs. Phillips' video is this job and add its quote",
-      "Limewash product and color"
+      "Limewash product and color",
+      "Quote from the Mrs. Phillips video (E_GicxQ676A), optional"
     ]
   },
   "slug": "kyle-heights-houston-brick-limewash",
@@ -76,5 +76,12 @@
       "caption": "Before: the original brick next to a limewash sample"
     }
   ],
-  "products": []
+  "products": [],
+  "videos": [
+    {
+      "youtubeId": "E_GicxQ676A",
+      "title": "Mrs. Phillips on the Heights limewash",
+      "caption": "Mrs. Phillips talks about the limewash on their Heights home."
+    }
+  ]
 }
