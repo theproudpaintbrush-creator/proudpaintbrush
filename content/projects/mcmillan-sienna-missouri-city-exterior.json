@@ -1,18 +1,4 @@
 {
-  "_draft": {
-    "status": "draft - not published",
-    "sources": [
-      "Video testimonial (Mrs. McMillan, old testimonials page)",
-      "QuickBooks invoice Mar 2026",
-      "Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing)",
-      "Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026",
-      "Photos: CompanyCam project 97607136 (Jan 21, 2026)"
-    ],
-    "todo": [
-      "Siding type, colors, repairs",
-      "Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)"
-    ]
-  },
   "slug": "mcmillan-sienna-missouri-city-exterior",
   "title": "Exterior Repaint in Sienna, Missouri City | Proud Paintbrush",
   "metaDescription": "Case study: Mrs. McMillan's exterior repaint in Sienna, Missouri City. A BNI referral, and in her words, everything promised \"and more.\"",
@@ -22,7 +8,9 @@
   "completed": "March 2026",
   "date": "2026-03-09",
   "services": [
-    "Exterior Painting"
+    "Exterior Painting",
+    "Siding Repair",
+    "Wood Rot Repair"
   ],
   "kind": "exterior",
   "cities": [
@@ -31,11 +19,19 @@
   "servicePaths": [
     "/exterior-painting"
   ],
-  "summary": "Mrs. McMillan found us through BNI and hired us to repaint the exterior of her home in Sienna's Village of Shipmans Landing. She said the house looked fantastic and that we did everything we said we would, \"and more.\" An exterior like this typically runs $5,500–$6,500.",
+  "summary": "Mrs. McMillan found us through BNI and hired us to repaint the exterior of her home in Sienna's Village of Shipmans Landing. We repaired damaged Hardie board siding and rotted wood, then repainted in a color match of her existing colors. She said the house looked fantastic and that we did everything we said we would, \"and more.\" An exterior like this typically runs $5,500–$6,500.",
   "facts": [
     {
       "label": "Our scope",
-      "value": "Full exterior repaint"
+      "value": "Hardie board and wood rot repairs, then a full exterior repaint"
+    },
+    {
+      "label": "Siding",
+      "value": "Hardie board (fiber cement) lap siding with brick"
+    },
+    {
+      "label": "Colors",
+      "value": "Color matched to the home's existing colors"
     },
     {
       "label": "How she found us",
@@ -48,13 +44,23 @@
   ],
   "narrative": [
     "Mrs. McMillan's home is in the Village of Shipmans Landing in Sienna, Missouri City. She found us through BNI, the business networking group we belong to.",
-    "We repainted the exterior of her home.",
-    "At the end of the job she told us: \"Absolutely. And more. Looking really good.\" She also promised to pass our name along: \"To anybody and everybody. We will absolutely get your name and number out.\""
+    "The house is brick with Hardie board lap siding. Years of Gulf Coast weather had left mildew along the lower boards, some damaged siding, and rotted wood around the side door.",
+    "We repaired the damaged Hardie board and replaced the rotted wood first, so the new paint would go on a sound surface. Then we repainted the siding, trim, eaves, gutters and doors.",
+    "She was happy with her existing colors, so we color matched them. The house looks the same as she loved it, just fresh and clean again.",
+    "At the end of the job we asked if we did everything we said we would. Her answer: \"Absolutely. And more. Looking really good.\" She also promised to pass our name along: \"To anybody and everybody. We will absolutely get your name and number out.\""
   ],
   "faqs": [
     {
       "q": "Do you paint exteriors in Sienna?",
       "a": "Yes. Mrs. McMillan's home in Sienna's Village of Shipmans Landing is one of several Sienna exteriors we've painted."
+    },
+    {
+      "q": "Can you repair Hardie board siding before painting?",
+      "a": "Yes. On this home we repaired damaged Hardie board and replaced rotted wood before any paint went on."
+    },
+    {
+      "q": "Can you match my existing exterior colors?",
+      "a": "Yes. We color matched Mrs. McMillan's existing colors, so the house kept its look with a fresh, clean finish."
     }
   ],
   "photos": [

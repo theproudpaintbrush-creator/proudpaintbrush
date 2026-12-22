@@ -22,23 +22,21 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 14 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 3 |
 | 15 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
 | 16 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
-| 17 | [Mrs. McMillan's Exterior Repaint in Sienna, Missouri City](#mcmillan-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
-| 18 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
-| 19 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
-| 20 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
-| 21 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
-| 22 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
-| 23 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
-| 24 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
-| 25 | [Satrice's Exterior Repaint and Siding Repair in Houston](#satrice-houston-exterior-siding-repair) | Houston, TX | 2 |
-| 26 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
-| 27 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
-| 28 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 4 |
-| 29 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 4 |
-| 30 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
-| 31 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
-| 32 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
-| 33 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
+| 17 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
+| 18 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
+| 19 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
+| 20 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
+| 21 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
+| 22 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 2 |
+| 23 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
+| 24 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
+| 25 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
+| 26 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 4 |
+| 27 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 4 |
+| 28 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
+| 29 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
+| 30 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
+| 31 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
 ## alex-aliana-richmond-exterior-painting
 **Alex's Exterior Painting in Aliana, Richmond**
@@ -84,12 +82,12 @@ Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; In
 ## derrick-friendswood-exterior-limewash-stone
 **The McCain Family's Exterior Repaint and Limewashed Stone in Friendswood**
 
-Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:\TPP Job Photos\Exterior\[street withheld], Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew; Photos: CompanyCam project 78912102 (Mar 6, 2025); same house as the existing photos (lion statues, covered garage porch, white truck); 2 before photos added; finger smudge cropped out of one
+Sources: Google review (Derrick McCain); QuickBooks invoice Mar 2025; Photos: D:\TPP Job Photos\Exterior\[street withheld], Friendswood (matches the address), Mar 31 + Apr 3, 2025; plate, house-number plaque and a person in the garage blurred; during photo cropped to leave out the crew; Photos: CompanyCam project 78912102 (Mar 6, 2025); same house as the existing photos (lion statues, covered garage porch, white truck); 2 before photos added; finger smudge cropped out of one; Owner: limewash color was Bianco White
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the 'Additional Painting' line?
-- [ ] Limewash product and colors
 - [ ] Outside the service area: publish this one anyway, or drop it?
+- [ ] Limewash product (brand) for the Bianco White, if you know it
 
 ## donald-hunters-green-missouri-city-interior-painting
 **Donald's Interior Repaint in Hunters Green, Missouri City**
@@ -205,15 +203,6 @@ Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillip
 - [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
 - [ ] Limewash product and color
 
-## mcmillan-sienna-missouri-city-exterior
-**Mrs. McMillan's Exterior Repaint in Sienna, Missouri City**
-
-Sources: Video testimonial (Mrs. McMillan, old testimonials page); QuickBooks invoice Mar 2026; Neighborhood: Fort Bend CAD (Sienna Village of Shipmans Landing); Photos: Google Drive Jobsite Media/Portfolio/Exterior/[street withheld] (matches the QuickBooks address), Mar 18, 2026; Photos: CompanyCam project 97607136 (Jan 21, 2026)
-
-- [ ] Photos (2–6 before/after)
-- [ ] Siding type, colors, repairs
-- [ ] Which YouTube video is Mrs. McMillan's? (Drive has a clip filmed Mar 18, 2026: Testimonials/20260318_153201.mp4)
-
 ## mei-sugar-land-exterior-repaint
 **Mei's Exterior Repaint in Sugar Land**
 
@@ -279,15 +268,6 @@ Sources: Video testimonial (Rebecca & Brandon, old testimonials page); Not found
 - [ ] Not in QuickBooks: when was the job, and roughly what did it cost (for the date and price range)?
 - [ ] Last name? (to tell this Rebecca apart from Rebecca Olson, also in Sienna)
 - [ ] Siding, colors and repairs
-
-## satrice-houston-exterior-siding-repair
-**Satrice's Exterior Repaint and Siding Repair in Houston**
-
-Sources: Google review (Satrice Morris); QuickBooks invoices Jun 2025 + Jul 2026; Photos: D:\TPP Job Photos\Exterior\2025-07-19 Houston (J117), Jul 19, 2025; owner confirmed it is Satrice's house; after photos only; house-number plaques blurred; photos with the customer and a second house in the same folder left out; Photos: CompanyCam project 84996105 (Jun 13, 2025); before photos of the same house (same tree, porch columns, AC unit and windows as the after photos); 2 added; car plate blurred; customer cropped out of the siding photo
-
-- [ ] Photos (2–6 before/after)
-- [ ] Jul 2026 invoice: was this a second phase or a separate job?
-- [ ] Outside the service area: publish this one anyway, or drop it?
 
 ## scotty-west-houston-repeat-client-interior-repaint
 **Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint**
