@@ -20,7 +20,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 12 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 13 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
 | 14 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
-| 15 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
+| 15 | [Nehemiah Community Church: Exterior, Roof and Interior Painting in Houston](#nehemiah-community-church-houston-church-painting) | Third Ward, Houston, TX | 2 |
 | 16 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
 | 17 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 18 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
@@ -159,15 +159,14 @@ Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Ol
 - [ ] What carpentry was repaired?
 - [ ] CompanyCam only has before photos (Aug 16, 2024): rotted wood at a patio cover corner and a damaged patio beam. Any after photos of the repaired and painted patio cover?
 
-## nehemiah-community-church-sugar-land-exterior
-**Nehemiah Community Church: Exterior Painting in Sugar Land**
+## nehemiah-community-church-houston-church-painting
+**Nehemiah Community Church: Exterior, Roof and Interior Painting in Houston**
 
-Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053; YouTube XHhGMUESFL8 "2 thumbs up and 5 stars!" (Scriptivox transcript, Dec 2026): Pastor Russell says we did "our church", "our roof" and "all the work around the outside of the building"; daily walkthroughs; "Leo and Chris ... were A1 in their customer service"; "two thumbs up or five stars"
+Sources: DripJobs proposal 1475981 (signed Aug 18, 2025): exterior painting + interior repairs; change orders 68678 (restroom stalls, Sep 9 2025) and 69550 (metal roof, Sep 15 2025); QuickBooks invoice 305706, $10,610 (Exterior Painting, Add ons, Paint metal roof, Interior Painting); Photos: D:\TPP Job Photos\Exterior (Sep 19 and Sep 26, 2025); Google review (Dr. Jamie Russell Sr.); YouTube XHhGMUESFL8 (Pastor Russell); The Sep 2025 'Jaime Russel' invoice ($3,800, Houston 77053) is a separate house job, not the church
 
 - [ ] Photos (2–6 before/after)
-- [ ] Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?
-- [ ] What interior work was done?
-- [ ] In the video the pastor says "they did our roof". What did we do on the roof (paint, repairs, fascia/soffit)?
+- [ ] Before photos of the building or roof (optional)
+- [ ] Exterior color (optional)
 
 ## olson-sienna-missouri-city-whole-home-interior
 **The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City**
