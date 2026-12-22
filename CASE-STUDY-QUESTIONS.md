@@ -38,14 +38,14 @@ Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJob
 ## daphne-katy-carpentry-interior-painting
 **Daphne's Carpentry and Bedroom Painting in Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped
+Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped; Photos: 2 before photos from owner (Dec 2026); person cropped out, paperwork and a name blurred
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the carpentry? (27 hours on the invoice: trim, baseboards, doors, repairs?)
 - [ ] Was the painting just the blue bedroom, or other rooms too? Color and product?
 - [ ] Neighborhood / subdivision name? (not in Fort Bend CAD)
-- [ ] Photos: only 2 after photos of the bedroom, no before photos and nothing of the carpentry. Add before and carpentry photos if you have them
 - [ ] Did the customer leave a review or video?
+- [ ] Photos: have before (bedroom, kitchen) and after (bedroom). Any after photos of the kitchen or the carpentry?
 
 ## ed-del-webb-richmond-exterior-carpentry-repairs
 **Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
