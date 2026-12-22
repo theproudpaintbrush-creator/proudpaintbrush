@@ -1,20 +1,4 @@
 {
-  "_draft": {
-    "status": "draft - not published",
-    "sources": [
-      "QuickBooks invoice Mar 5, 2026 (Interior Painting Services $3,502, less $200 discount = $3,302)",
-      "Neighborhood: Fort Bend CAD property record (subdivision Hunters Green)",
-      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), 5 jpgs uploaded Mar 13, 2026",
-      "Photos: CompanyCam project 99620027 (Feb 25, 2026)"
-    ],
-    "todo": [
-      "Which rooms were painted? The photos show the open living/dining room, the fireplace wall and the stair and upstairs balcony.",
-      "Were the walls, trim, crown molding, mantel and stair balusters all part of the scope, or walls only?",
-      "Colors and products?",
-      "Before photos: CompanyCam has a sharp before of the stairwell and balcony (added). Its living-room/fireplace before is too blurry to use, so a usable before of the living room, fireplace wall or dining room is still missing.",
-      "Did the customer leave a review or video?"
-    ]
-  },
   "slug": "donald-hunters-green-missouri-city-interior-painting",
   "title": "Interior Painting in Hunters Green, Missouri City | Proud Paintbrush",
   "metaDescription": "Case study: an interior repaint for Donald's home in Hunters Green, Missouri City, covering the open living and dining room and the stairwell.",
@@ -34,15 +18,19 @@
     "/interior-painting",
     "/interior-painting/wall-painting"
   ],
-  "summary": "We painted the interior of Donald's two-story home in Hunters Green, Missouri City. The photos show the long open living and dining room, the brick fireplace wall and the stairwell up to the balcony. An interior job like this typically runs $3,000–$3,600.",
+  "summary": "We painted the living room, dining room and staircase in Donald's two-story home in Hunters Green, Missouri City: walls, ceilings, trim, crown molding, the fireplace mantel and the stair railings, all in Sherwin-Williams Balanced Beige. An interior job like this typically runs $3,000–$3,600.",
   "facts": [
     {
-      "label": "Our scope",
-      "value": "Interior painting"
+      "label": "Rooms",
+      "value": "Living room, dining room and staircase"
     },
     {
-      "label": "Areas shown",
-      "value": "Open living and dining room, fireplace wall, stairwell and balcony"
+      "label": "Our scope",
+      "value": "Walls, ceilings, trim, crown molding, fireplace mantel and stair railings"
+    },
+    {
+      "label": "Color",
+      "value": "Sherwin-Williams Balanced Beige (SW 7037)"
     },
     {
       "label": "Typical investment",
@@ -50,10 +38,11 @@
     }
   ],
   "narrative": [
-    "Donald's home is in Hunters Green, a neighborhood in Missouri City. He hired us to paint the interior.",
+    "Donald's home is in Hunters Green, a neighborhood in Missouri City. He hired us to paint the living room, dining room and staircase.",
     "The main room is long and open, with the living area and fireplace at one end and the dining table at the other. Big windows run along the back wall, so the walls get a lot of daylight.",
-    "Furniture was pulled to the center of the room and the dining chairs went up on the table, which kept the walls clear to work.",
-    "The photos also show the stairwell and the upstairs balcony, with white balusters and trim against the walls."
+    "This was a full repaint of those spaces, not just the walls: we painted the walls, ceilings, trim and crown molding, the fireplace mantel, and the stair railings up to the balcony.",
+    "The wall color is Sherwin-Williams Balanced Beige, one step darker than the popular Accessible Beige on the same color strip. It's a warm neutral that holds up well in a room with this much daylight.",
+    "Furniture was pulled to the center of the room and the dining chairs went up on the table, which kept the walls clear to work."
   ],
   "faqs": [
     {
@@ -92,5 +81,7 @@
       "caption": "After: the stairwell and balcony"
     }
   ],
-  "products": []
+  "products": [
+    "Sherwin-Williams Balanced Beige (SW 7037)"
+  ]
 }
