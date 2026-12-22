@@ -1,0 +1,117 @@
+{
+  "_draft": {
+    "status": "draft - not published",
+    "sources": [
+      "DripJobs proposal 1475981 (signed Aug 18, 2025): exterior painting + interior repairs; change orders 68678 (restroom stalls, Sep 9 2025) and 69550 (metal roof, Sep 15 2025)",
+      "QuickBooks invoice 305706, $10,610 (Exterior Painting, Add ons, Paint metal roof, Interior Painting)",
+      "Photos: D:\\TPP Job Photos\\Exterior (Sep 19 and Sep 26, 2025)",
+      "Google review (Dr. Jamie Russell Sr.)",
+      "YouTube XHhGMUESFL8 (Pastor Russell)",
+      "The Sep 2025 'Jaime Russel' invoice ($3,800, Houston 77053) is a separate house job, not the church"
+    ],
+    "todo": [
+      "Before photos of the building or roof (optional)",
+      "Exterior color (optional)"
+    ]
+  },
+  "slug": "nehemiah-community-church-houston-church-painting",
+  "title": "Church Painting, Metal Roof and Repairs in Houston | Proud Paintbrush",
+  "metaDescription": "Case study: Nehemiah Community Church in Houston's Third Ward: exterior repaint, painted metal roof, restroom wood replacement, drywall repairs and ceiling painting.",
+  "h1": "Nehemiah Community Church: Exterior, Roof and Interior Painting in Houston",
+  "neighborhood": "Third Ward",
+  "city": "Houston, TX",
+  "completed": "September 2025",
+  "date": "2025-09-26",
+  "services": [
+    "Church Painting",
+    "Exterior Painting",
+    "Metal Roof Painting",
+    "Interior Painting",
+    "Drywall Repair",
+    "Wood Replacement",
+    "Pressure Washing"
+  ],
+  "kind": "exterior",
+  "cities": [],
+  "servicePaths": [
+    "/exterior-painting",
+    "/exterior-painting/pressure-washing",
+    "/interior-painting",
+    "/interior-painting/drywall-repair",
+    "/interior-painting/ceiling-painting",
+    "/interior-painting/bathroom-painting"
+  ],
+  "summary": "Nehemiah Community Church in Houston's Third Ward hired us to repaint the building's exterior and make repairs inside. Along the way the church added two more jobs: repainting the women's restroom stalls and painting the metal roof. We walked the job with Pastor Jayme Russell every day. His recommendation: \"If anyone is looking to get their house painted, church painted, or business painted, I definitely recommend this crew.\" A project like this typically runs $10,000–$11,500.",
+  "facts": [
+    {
+      "label": "Exterior",
+      "value": "Body walls, accents and trim, and side and back doors, in Sherwin-Williams satin"
+    },
+    {
+      "label": "Roof",
+      "value": "Metal roof cleaned, rust treated, primed and given two coats of metal roof paint"
+    },
+    {
+      "label": "Interior",
+      "value": "Women's restroom wood replacement and stalls repainted; drywall repairs in the office and common room; common room ceiling painted"
+    },
+    {
+      "label": "Communication",
+      "value": "Daily walkthroughs with the pastor"
+    },
+    {
+      "label": "Crew",
+      "value": "Chris and Leo"
+    },
+    {
+      "label": "Typical investment",
+      "value": "$10,000–$11,500 for a project like this"
+    }
+  ],
+  "narrative": [
+    "Nehemiah Community Church is in Houston's Third Ward. The church signed on with us in August 2025 for two things: a full exterior repaint and a set of repairs inside the building.",
+    "Outside, we pressure washed the building, scraped and sanded loose paint, caulked cracks in the wood trim, spot primed bare spots and re-caulked the windows. Then we repainted all the body walls, accents and trim, and the side and back doors, in Sherwin-Williams paint with a satin sheen.",
+    "Inside, a damaged piece of wood in the women's restroom had to be replaced. We fitted a new piece, stripped the peeling paint around it, sealed it with two coats of oil-based primer and finished it with two coats of paint. In the office and common room we patched the damaged drywall along the walls and gave the common room ceiling two coats of ceiling paint.",
+    "During the job the church added two more pieces of work. First, repainting the stalls in the women's restroom. Then the metal roof: we pressure washed it, treated the rusted areas and primed any bare metal, tightened and sealed the fasteners and seams, and applied two coats of metal roof paint. That is the roof Pastor Russell mentions in his video.",
+    "A church is used every week, so the work had to fit around services and activities. We walked the job with Pastor Jayme Russell every day so he always knew what was done and what was next. Chris and Leo led the work; the pastor said they \"did everything necessary to ensure that we were satisfied customers.\"",
+    "His recommendation: \"If anyone is looking to get their house painted, church painted, or business painted, I definitely recommend this crew.\""
+  ],
+  "faqs": [
+    {
+      "q": "Do you paint churches?",
+      "a": "Yes. At Nehemiah Community Church in Houston we repainted the exterior, painted the metal roof and made repairs inside, working around the church's schedule."
+    },
+    {
+      "q": "Can you paint a metal roof?",
+      "a": "Yes. We pressure wash it, treat any rust, prime bare metal, seal the fasteners and seams, then apply two coats of metal roof paint, as we did on Nehemiah Community Church's roof."
+    },
+    {
+      "q": "Can I add work once the job has started?",
+      "a": "Yes. The church added the restroom stalls and the metal roof partway through, each with its own signed change order."
+    }
+  ],
+  "photos": [
+    {
+      "src": "/images/projects/nehemiah-church-houston-after-exterior-wall-trim.webp",
+      "alt": "Church exterior with freshly painted light concrete walls, dark trim, gutter and downspout beside tall windows in Houston, TX",
+      "caption": "After: the repainted walls and dark trim"
+    },
+    {
+      "src": "/images/projects/nehemiah-church-houston-after-womens-restroom-stalls.webp",
+      "alt": "Women's restroom with freshly painted lavender stalls and ceiling and light walls in a Houston church",
+      "caption": "After: the women's restroom with the stalls repainted"
+    }
+  ],
+  "products": [
+    "Sherwin-Williams exterior paint, Satin",
+    "Oil-based primer (restroom wood)",
+    "Metal roof primer and metal roof paint"
+  ],
+  "videos": [
+    {
+      "youtubeId": "XHhGMUESFL8",
+      "title": "Pastor Russell on the church project",
+      "caption": "Pastor Russell: \"Leo and Chris were A1 in their customer service.\""
+    }
+  ]
+}

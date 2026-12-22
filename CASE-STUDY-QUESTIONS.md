@@ -15,12 +15,12 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 7 | [Karen's Kitchen Cabinet Painting in Sienna, Missouri City](#karen-sienna-missouri-city-kitchen-cabinet-painting) | Sienna, Missouri City, TX | 4 |
 | 8 | [Karmyn's Interior Painting and Accent Wall in Colony Lakes, Missouri City](#karmyn-colony-lakes-missouri-city-interior-accent-wall) | Colony Lakes, Missouri City, TX | 2 |
 | 9 | [Kerry's Full Interior Repaint in Sugar Land](#kerry-sugar-land-full-interior) | TODO, Sugar Land, TX | 4 |
-| 10 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 2 |
+| 10 | [The Phillips Family's Brick Limewash in the Houston Heights](#kyle-heights-houston-brick-limewash) | The Heights, Houston, TX | 3 |
 | 11 | [Mei's Exterior Repaint in Sugar Land](#mei-sugar-land-exterior-repaint) | Chimneystone, Sugar Land, TX | 2 |
 | 12 | [Michael's Exterior Repaint in Sienna, Missouri City](#michael-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 2 |
 | 13 | [Morgan's Bedroom Ceiling Repair After a Leak in Katy](#morgan-katy-ceiling-leak-repair) | Kelliwood Pointe, Katy, TX | 2 |
 | 14 | [Morris's Exterior Painting and Carpentry Repairs in Lake Olympia, Missouri City](#morris-lake-olympia-missouri-city-exterior-carpentry) | Lake Olympia, Missouri City, TX | 3 |
-| 15 | [Nehemiah Community Church: Exterior Painting in Sugar Land](#nehemiah-community-church-sugar-land-exterior) | Sugar Land, TX | 3 |
+| 15 | [Nehemiah Community Church: Exterior, Roof and Interior Painting in Houston](#nehemiah-community-church-houston-church-painting) | Third Ward, Houston, TX | 2 |
 | 16 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
 | 17 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 18 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
@@ -38,14 +38,14 @@ Sources: Video testimonial bzbgrgyHxow (Clement; transcript from owner); DripJob
 ## daphne-katy-carpentry-interior-painting
 **Daphne's Carpentry and Bedroom Painting in Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped
+Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; Interior Painting Services $648); Neighborhood: not found in Fort Bend CAD (Katy 77493, likely Harris County); city only; Photos: Google Drive '[street withheld]' folder (matches the QuickBooks address); 2 jpgs of a blue bedroom. File names say 'sugar-land' (SEO names, ignored); 2 MOV videos skipped; Photos: 2 before photos from owner (Dec 2026); person cropped out, paperwork and a name blurred
 
 - [ ] Photos (2–6 before/after)
 - [ ] What was the carpentry? (27 hours on the invoice: trim, baseboards, doors, repairs?)
 - [ ] Was the painting just the blue bedroom, or other rooms too? Color and product?
 - [ ] Neighborhood / subdivision name? (not in Fort Bend CAD)
-- [ ] Photos: only 2 after photos of the bedroom, no before photos and nothing of the carpentry. Add before and carpentry photos if you have them
 - [ ] Did the customer leave a review or video?
+- [ ] Photos: have before (bedroom, kitchen) and after (bedroom, kitchen). Any photos of the carpentry?
 
 ## ed-del-webb-richmond-exterior-carpentry-repairs
 **Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
@@ -116,11 +116,12 @@ Sources: Video testimonial (Kerry, old testimonials page); Not found in QuickBoo
 ## kyle-heights-houston-brick-limewash
 **The Phillips Family's Brick Limewash in the Houston Heights**
 
-Sources: Google review (Kyle Phillips); Probably video E_GicxQ676A 'Mrs. Phillips' (Heights limewash) - confirm; QuickBooks invoice Mar 2024
+Sources: Google review (Kyle Phillips); Video E_GicxQ676A 'Mrs. Phillips' (owner confirmed it is Kyle's job); QuickBooks invoice Mar 2024; Photos: 2 before photos from owner (Dec 2026); plate and house number blurred, homeowner cropped out
 
 - [ ] Photos (2–6 before/after)
-- [ ] Confirm the 'Mrs. Phillips' video is this job and add its quote
+- [ ] After photos of the limewashed brick (have 2 before photos from the owner)
 - [ ] Limewash product and color
+- [ ] Quote from the Mrs. Phillips video (E_GicxQ676A), optional
 
 ## mei-sugar-land-exterior-repaint
 **Mei's Exterior Repaint in Sugar Land**
@@ -159,15 +160,14 @@ Sources: Video testimonial 5rhZR2sQC2g 'It Was Fantastic!' (full transcript); Ol
 - [ ] What carpentry was repaired?
 - [ ] CompanyCam only has before photos (Aug 16, 2024): rotted wood at a patio cover corner and a damaged patio beam. Any after photos of the repaired and painted patio cover?
 
-## nehemiah-community-church-sugar-land-exterior
-**Nehemiah Community Church: Exterior Painting in Sugar Land**
+## nehemiah-community-church-houston-church-painting
+**Nehemiah Community Church: Exterior, Roof and Interior Painting in Houston**
 
-Sources: Google review (Dr. Jamie Russell Sr.); Video testimonial (Pastor Jayme Russell, old testimonials page); Not found in QuickBooks under the church's name; Possible QuickBooks match: 'Jaime Russel', Sep 2025, exterior painting + carpentry service, $3,800, billed to an address in Houston 77053; YouTube XHhGMUESFL8 "2 thumbs up and 5 stars!" (Scriptivox transcript, Dec 2026): Pastor Russell says we did "our church", "our roof" and "all the work around the outside of the building"; daily walkthroughs; "Leo and Chris ... were A1 in their customer service"; "two thumbs up or five stars"
+Sources: DripJobs proposal 1475981 (signed Aug 18, 2025): exterior painting + interior repairs; change orders 68678 (restroom stalls, Sep 9 2025) and 69550 (metal roof, Sep 15 2025); QuickBooks invoice 305706, $10,610 (Exterior Painting, Add ons, Paint metal roof, Interior Painting); Photos: D:\TPP Job Photos\Exterior (Sep 19 and Sep 26, 2025); Google review (Dr. Jamie Russell Sr.); YouTube XHhGMUESFL8 (Pastor Russell); The Sep 2025 'Jaime Russel' invoice ($3,800, Houston 77053) is a separate house job, not the church
 
 - [ ] Photos (2–6 before/after)
-- [ ] Is the Sep 2025 'Jaime Russel' invoice (exterior painting + carpentry, $3,800, Houston 77053) the church job? If yes, I'll set the date to September 2025 and the range to about $3,500–$4,000. Is the church itself in Sugar Land?
-- [ ] What interior work was done?
-- [ ] In the video the pastor says "they did our roof". What did we do on the roof (paint, repairs, fascia/soffit)?
+- [ ] Before photos of the building or roof (optional)
+- [ ] Exterior color (optional)
 
 ## olson-sienna-missouri-city-whole-home-interior
 **The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City**
