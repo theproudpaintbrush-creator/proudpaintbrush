@@ -7,7 +7,7 @@
       "QuickBooks invoice Jan 2025"
     ],
     "todo": [
-      "Add 2–6 before/after photos to /public/images/projects/ and list them in photos",
+      "Only 1 after photo found on the D: drive (Feb 2025). Add before photos or more after photos if you have them",
       "Confirm the colors and products used",
       "Watch the 'The Olsons' video and add a quote if it is better"
     ]
@@ -76,7 +76,13 @@
       "a": "We adjust. Rebecca said the team was \"fantastic with all of my pickiness and pivoting when necessary.\""
     }
   ],
-  "photos": [],
+  "photos": [
+    {
+      "src": "/images/projects/olson-sienna-missouri-city-after-bedroom.webp",
+      "alt": "Bedroom with freshly painted light gray walls, a vaulted ceiling and two windows in Missouri City, TX",
+      "caption": "After: a bedroom with a vaulted ceiling"
+    }
+  ],
   "products": [],
   "videos": [
     {

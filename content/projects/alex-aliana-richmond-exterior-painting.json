@@ -1,20 +1,4 @@
 {
-  "_draft": {
-    "status": "draft - not published",
-    "sources": [
-      "QuickBooks invoice Mar 18, 2026 (Exterior Painting Services $2,325)",
-      "Neighborhood: Fort Bend CAD property record (subdivision Aliana Sec 20)",
-      "Photos: Google Drive folder \"[street withheld]\" (matches the QuickBooks address), WhatsApp images from Mar 19, 2026; house-number plaque blurred"
-    ],
-    "todo": [
-      "What was painted: siding, trim, garage door, shutters? Full exterior or part of it?",
-      "Was any brick or stone painted, or only siding, trim and garage door?",
-      "Siding type, colors and products?",
-      "A before photo (all 6 Drive photos look like finished work)",
-      "The folder also has a short video (WhatsApp Video 2026-03-19 at 1.53.31 PM.mp4). Is it useful?",
-      "Did the customer leave a review or video?"
-    ]
-  },
   "slug": "alex-aliana-richmond-exterior-painting",
   "title": "Exterior Painting in Aliana, Richmond | Proud Paintbrush",
   "metaDescription": "Case study: exterior painting for Alex's brick and stone home in Aliana, Richmond, with dark siding, light trim and a carriage-style garage door.",
@@ -64,6 +48,16 @@
     }
   ],
   "photos": [
+    {
+      "src": "/images/projects/alex-aliana-exterior-before-front.webp",
+      "alt": "Two-story brick and stone home with faded, weathered lap siding and tan trim before painting in Richmond, TX",
+      "caption": "Before: faded, weathered siding above the garage"
+    },
+    {
+      "src": "/images/projects/alex-aliana-exterior-before-garage-door.webp",
+      "alt": "Gray carriage-style garage door with blotchy, faded paint before painting in Richmond, TX",
+      "caption": "Before: the faded garage door"
+    },
     {
       "src": "/images/projects/alex-aliana-exterior-front-garage.webp",
       "alt": "Two-story brick and stone home with dark lap siding, light trim and a dark carriage-style garage door in Richmond, TX",

@@ -1,21 +1,7 @@
 {
-  "_draft": {
-    "status": "draft - not published",
-    "sources": [
-      "Google review (Travis Phillips)",
-      "QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025",
-      "Photos: D:\\TPP Job Photos\\_incoming\\Download\\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered",
-      "Photos: CompanyCam project 85871166 (Jun 27, 2025), downstairs walkthrough before the job; project 85782020 (Jul 23, 2025) reviewed, upstairs rooms only, not used"
-    ],
-    "todo": [
-      "Which rooms downstairs and upstairs? Colors and products",
-      "What is the '5 year warranty/paint upgrade'? Confirm wording for the page",
-      "Photos: 2 before (CompanyCam) + 3 during. Neither CompanyCam project has finished after photos; add after photos of the living room or entry hall if you have them."
-    ]
-  },
   "slug": "travis-briarwood-crossing-rosenberg-interior",
   "title": "Whole-Home Interior Repaint, Rosenberg | Proud Paintbrush",
-  "metaDescription": "Case study: the Phillips family's interior repainted downstairs and up in Briarwood Crossing, Rosenberg, with a paint upgrade and 5-year warranty.",
+  "metaDescription": "Case study: the Phillips family's whole downstairs repainted in Sherwin-Williams Duration interior satin in Briarwood Crossing, Rosenberg, with a 5-year workmanship warranty.",
   "h1": "The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg",
   "neighborhood": "Briarwood Crossing",
   "city": "Rosenberg, TX",
@@ -32,15 +18,19 @@
     "/interior-painting",
     "/interior-painting/wall-painting"
   ],
-  "summary": "Travis and his family hired us to repaint the inside of their home in Briarwood Crossing, Rosenberg. We started downstairs, then added the upstairs, with a paint upgrade and a 5-year warranty. Travis said the crew was \"nothing short of amazing.\" A project like this typically runs $8,500–$9,500.",
+  "summary": "Travis and his family hired us to repaint the inside of their home in Briarwood Crossing, Rosenberg. We painted the entire downstairs (kitchen, living room, master bedroom, dining room, entryway, pantry and stairway) in Sherwin-Williams Duration interior satin, then added the upstairs. The job came with our 5-year warranty on workmanship. Travis said the crew was \"nothing short of amazing.\" A project like this typically runs $8,500–$9,500.",
   "facts": [
     {
       "label": "Our scope",
-      "value": "Interior repaint downstairs, then upstairs"
+      "value": "Entire downstairs: kitchen, living room, master bedroom, dining room, entryway, pantry and stairway, then the upstairs"
     },
     {
       "label": "Paint",
-      "value": "Upgraded paint with a 5-year warranty"
+      "value": "Sherwin-Williams Duration, interior satin"
+    },
+    {
+      "label": "Warranty",
+      "value": "5 years, covering all workmanship issues"
     },
     {
       "label": "Crew",
@@ -53,14 +43,19 @@
   ],
   "narrative": [
     "Travis Phillips and his family live in Briarwood Crossing in Rosenberg. They hired us to repaint the inside of their home.",
-    "They chose a paint upgrade that comes with a 5-year warranty. We started with the main interior, and later that month we added the upstairs.",
+    "We painted the entire downstairs: the kitchen, living room, master bedroom, dining room, entryway, pantry and stairway. The two-story living room walls called for rolling scaffolding. Later that month the family added the upstairs.",
+    "They upgraded to Sherwin-Williams Duration in an interior satin finish. The job is backed by our 5-year warranty, which covers all workmanship issues.",
     "The family was home during the work. Travis said the crew, led by Chris with his assistant Alex, were \"incredibly hospitable to me and my family, always respectful, kind, and patient,\" and took the time to walk them through every step.",
     "His verdict: \"We couldn't be happier with the results.\""
   ],
   "faqs": [
     {
       "q": "Do you offer a warranty on interior painting?",
-      "a": "Yes. The Phillips family chose a paint upgrade with a 5-year warranty."
+      "a": "Yes. The Phillips family's repaint is covered by our 5-year warranty, which covers all workmanship issues."
+    },
+    {
+      "q": "What paint did you use?",
+      "a": "Sherwin-Williams Duration in an interior satin finish. Satin holds up well to cleaning in busy rooms like the kitchen, entryway and stairway."
     },
     {
       "q": "Can you paint while we're living in the house?",
@@ -94,5 +89,7 @@
       "caption": "During: hallway floors covered while painting"
     }
   ],
-  "products": []
+  "products": [
+    "Sherwin-Williams Duration, Interior Satin"
+  ]
 }
