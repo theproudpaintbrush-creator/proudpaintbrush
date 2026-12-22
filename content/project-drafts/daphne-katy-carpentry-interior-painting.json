@@ -12,7 +12,7 @@
       "Was the painting just the blue bedroom, or other rooms too? Color and product?",
       "Neighborhood / subdivision name? (not in Fort Bend CAD)",
       "Did the customer leave a review or video?",
-      "Photos: have before (bedroom, kitchen) and after (bedroom). Any after photos of the kitchen or the carpentry?"
+      "Photos: have before (bedroom, kitchen) and after (bedroom, kitchen). Any photos of the carpentry?"
     ]
   },
   "slug": "daphne-katy-carpentry-interior-painting",
@@ -88,6 +88,11 @@
       "src": "/images/projects/daphne-katy-bedroom-after-windows.webp",
       "alt": "Bedroom with sky blue walls, two bright windows and wood furniture in Katy, TX",
       "caption": "After: the window wall in the same blue"
+    },
+    {
+      "src": "/images/projects/daphne-katy-after-kitchen-satisfied-sign.webp",
+      "alt": "Homeowner holding a 100% Satisfied with The Proud Paintbrush sign in her white kitchen in Katy, TX",
+      "caption": "After: Daphne in her finished kitchen with our 100% satisfied sign"
     }
   ],
   "products": []

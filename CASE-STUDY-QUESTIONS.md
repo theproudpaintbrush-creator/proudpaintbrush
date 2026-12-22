@@ -45,7 +45,7 @@ Sources: QuickBooks invoice Mar 2026 (Carpentry Services $3,780 for 27 hours; In
 - [ ] Was the painting just the blue bedroom, or other rooms too? Color and product?
 - [ ] Neighborhood / subdivision name? (not in Fort Bend CAD)
 - [ ] Did the customer leave a review or video?
-- [ ] Photos: have before (bedroom, kitchen) and after (bedroom). Any after photos of the kitchen or the carpentry?
+- [ ] Photos: have before (bedroom, kitchen) and after (bedroom, kitchen). Any photos of the carpentry?
 
 ## ed-del-webb-richmond-exterior-carpentry-repairs
 **Ed's Exterior Painting and Carpentry Repairs in Del Webb, Richmond**
