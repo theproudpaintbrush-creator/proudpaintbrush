@@ -26,9 +26,9 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 18 | [The Olsons' Whole-Home Interior Repaint Before Move-In in Sienna, Missouri City](#olson-sienna-missouri-city-whole-home-interior) | Sienna, Missouri City, TX | 3 |
 | 19 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 20 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
-| 21 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 5 |
+| 21 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 4 |
 | 22 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 2 |
-| 23 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
+| 23 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 2 |
 | 24 | [Vanessa's Interior Painting and Drywall Work in Southwest Houston](#vanessa-southwest-houston-interior-drywall) | Southwest Houston, Houston, TX | 3 |
 | 25 | [Mr. and Mrs. Williams's Whole-House Interior Repaint in New Territory, Sugar Land](#williams-new-territory-sugar-land-whole-house-interior) | New Territory, Sugar Land, TX | 2 |
 
@@ -238,11 +238,10 @@ Sources: QuickBooks: 12 invoices for Scotty Roper, Jul 14, 2025 to Nov 11, 2026,
 ## shawn-lake-house-katy-interior-repaint
 **Shawn's Interior Repaint in Lake House, Katy**
 
-Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject); D:\TPP Job Photos\Interior (Mar 7 2026 before photos)
+Sources: QuickBooks invoice Mar 2026 (Interior Painting Services, 2 additional colors, Extended Warranty; discount applied); Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493); Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026; Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject); D:\TPP Job Photos\Interior (Mar 7 2026 before photos); Owner, Dec 2026: entire house, walls, ceilings, trim, doors, windows
 
 - [ ] Photos (2–6 before/after)
-- [ ] Which rooms were painted? Walls only, or ceilings, trim and doors too?
-- [ ] Colors and products? (Invoice shows the base color plus 2 additional colors)
+- [ ] Colors and products? (Invoice shows the base color plus 2 additional colors). Owner is getting them
 - [ ] How long did the job take?
 - [ ] What does the extended warranty cover, and for how long?
 - [ ] Did the customer leave a review or video?
@@ -259,11 +258,10 @@ Sources: Video testimonial yrbeE2EwCcA 'She Wants To Adopt Us!' (transcript from
 ## travis-briarwood-crossing-rosenberg-interior
 **The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg**
 
-Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025; Photos: D:\TPP Job Photos\_incoming\Download\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered; Photos: CompanyCam project 85871166 (Jun 27, 2025), downstairs walkthrough before the job; project 85782020 (Jul 23, 2025) reviewed, upstairs rooms only, not used
+Sources: Google review (Travis Phillips); QuickBooks invoices Jul 2025 (interior, upstairs) + Dec 2025; Photos: D:\TPP Job Photos\_incoming\Download\IMG_0052, 0053, 0056, 0060 (no GPS or date in the files; owner confirmed it is Travis's house); captioned During because the hall floor is still papered; Photos: CompanyCam project 85871166 (Jun 27, 2025), downstairs walkthrough before the job; project 85782020 (Jul 23, 2025) reviewed, upstairs rooms only, not used; Owner, Dec 2026: scope, Duration interior satin, 5-year workmanship warranty
 
 - [ ] Photos (2–6 before/after)
-- [ ] Which rooms downstairs and upstairs? Colors and products
-- [ ] What is the '5 year warranty/paint upgrade'? Confirm wording for the page
+- [ ] Upstairs rooms and colors (optional)
 - [ ] Photos: 2 before (CompanyCam) + 3 during. Neither CompanyCam project has finished after photos; add after photos of the living room or entry hall if you have them.
 
 ## vanessa-southwest-houston-interior-drywall

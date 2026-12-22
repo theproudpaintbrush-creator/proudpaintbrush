@@ -6,11 +6,11 @@
       "Neighborhood: not found in Fort Bend CAD; 'Lake House' (the gated Lake House community; street is [street withheld]) ([street withheld], Katy 77493)",
       "Photos: Google Drive '[street withheld], Katy' folder (matches the QuickBooks address), Apr 8 and Apr 11, 2026",
       "Floor protection: Apr 7, 2026 jobsite photo in the same folder (not used on the page; a crew member's face is the main subject)",
-      "D:\\TPP Job Photos\\Interior (Mar 7 2026 before photos)"
+      "D:\\TPP Job Photos\\Interior (Mar 7 2026 before photos)",
+      "Owner, Dec 2026: entire house, walls, ceilings, trim, doors, windows"
     ],
     "todo": [
-      "Which rooms were painted? Walls only, or ceilings, trim and doors too?",
-      "Colors and products? (Invoice shows the base color plus 2 additional colors)",
+      "Colors and products? (Invoice shows the base color plus 2 additional colors). Owner is getting them",
       "How long did the job take?",
       "What does the extended warranty cover, and for how long?",
       "Did the customer leave a review or video?"
@@ -18,7 +18,7 @@
   },
   "slug": "shawn-lake-house-katy-interior-repaint",
   "title": "Interior Repaint in Lake House, Katy | Proud Paintbrush",
-  "metaDescription": "Case study: Shawn's interior repaint in Lake House, Katy, with three wall colors and our extended warranty.",
+  "metaDescription": "Case study: Shawn's whole-house interior repaint in Lake House, Katy: walls, ceilings, trim, doors and windows, in three colors with our extended warranty.",
   "h1": "Shawn's Interior Repaint in Lake House, Katy",
   "neighborhood": "Lake House",
   "city": "Katy, TX",
@@ -34,11 +34,11 @@
   "servicePaths": [
     "/interior-painting"
   ],
-  "summary": "Shawn hired us to repaint the interior of his home in Lake House, Katy. The job used his main color plus two additional colors, and he added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
+  "summary": "Shawn hired us to repaint the entire interior of his home in Lake House, Katy: walls, ceilings, trim, doors and windows. The job used his main color plus two additional colors, and he added our extended warranty. A repaint like this typically runs $20,000–$23,000.",
   "facts": [
     {
       "label": "Our scope",
-      "value": "Interior repaint"
+      "value": "Entire house: walls, ceilings, trim, doors and windows"
     },
     {
       "label": "Colors",
@@ -54,7 +54,7 @@
     }
   ],
   "narrative": [
-    "Shawn's home is in the Lake House community in Katy. He hired us to repaint the interior.",
+    "Shawn's home is in the Lake House community in Katy. He hired us to repaint the entire interior: walls, ceilings, trim, doors and windows.",
     "On top of the main color, Shawn chose two additional colors for the job.",
     "While we worked, the floors were covered with paper held down with blue tape.",
     "Shawn also added our extended warranty to the job."
@@ -69,7 +69,7 @@
       "a": "Yes. Shawn added our extended warranty to his interior repaint."
     },
     {
-      "q": "How much does a whole interior repaint cost in Katy?",
+      "q": "How much does a whole-house interior repaint cost in Katy?",
       "a": "It depends on the size of the home and the scope. Shawn's interior repaint falls in the $20,000–$23,000 range."
     }
   ],
