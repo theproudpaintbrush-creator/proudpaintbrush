@@ -29,7 +29,7 @@ Every draft also needs **2–6 before/after photos**. All customers have consent
 | 21 | [Rebecca and Brandon's Exterior Repaint in Sienna, Missouri City](#rebecca-brandon-sienna-missouri-city-exterior) | Sienna, Missouri City, TX | 3 |
 | 22 | [Scotty, a Repeat Client Since July 2025: A West Houston Interior Repaint](#scotty-west-houston-repeat-client-interior-repaint) | West Houston, Houston, TX | 8 |
 | 23 | [Shawn's Interior Repaint in Lake House, Katy](#shawn-lake-house-katy-interior-repaint) | Lake House, Katy, TX | 6 |
-| 24 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 4 |
+| 24 | [Shih Fen's Fence, Doors and Drywall Repair in Riverstone, Sugar Land](#shih-fen-riverstone-sugar-land-fence-doors-drywall) | Riverstone, Sugar Land, TX | 3 |
 | 25 | [Steve's Interior Repaint and Cabinet Refinishing in Riverway Estates, Sugar Land](#steve-riverway-estates-sugar-land-interior-cabinets) | Riverway Estates, Sugar Land, TX | 4 |
 | 26 | [Sue Ellen's Interior Repaint in Austin Park, Sugar Land](#sue-ellen-austin-park-sugar-land-interior) | Austin Park, Sugar Land, TX | 3 |
 | 27 | [The Phillips Family's Interior Repaint in Briarwood Crossing, Rosenberg](#travis-briarwood-crossing-rosenberg-interior) | Briarwood Crossing, Rosenberg, TX | 3 |
@@ -285,7 +285,6 @@ Sources: Video testimonial SItjnyqD0o8 'She gave us a 20 out of 10!' (transcript
 - [ ] Photos (2–6 before/after)
 - [ ] The old testimonials page says Avalon; county record says Riverstone North. Which name do customers use?
 - [ ] What was the inside fix the builder never made (drywall)? Confirm it was the drywall repair + change order on the invoice
-- [ ] Check the homeowner is happy to have her photo on the website.
 - [ ] Photos: 2 fence before + 1 fence after. CompanyCam has no door or drywall photos; add one if you have it.
 
 ## steve-riverway-estates-sugar-land-interior-cabinets
