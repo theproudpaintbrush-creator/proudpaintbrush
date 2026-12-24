@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useState, useEffect, useRef } from "react";
 
 const allTestimonialPhotos = [
+  { src: "/images/exterior-painting-happy-customer-missouri-city-tx.jpg", alt: "Happy customer holding a 100% Satisfied sign after exterior painting in Missouri City, TX" },
   { src: "/images/interior-painting-happy-customer-sugar-land-tx.jpg", alt: "Happy customer — interior painting in Sugar Land, TX" },
   { src: "/images/interior-painting-project-happy-customer-sugar-land-tx.jpg", alt: "Happy customer after interior painting project in Sugar Land, TX" },
   { src: "/images/commercial-interior-painting-happy-customer-sugar-land-tx.jpg", alt: "Happy customer — commercial interior painting in Sugar Land, TX" },
