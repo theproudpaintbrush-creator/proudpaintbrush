@@ -48,8 +48,8 @@ export type PageServiceSchema = {
   areaServed?: string[];
 };
 
-// Optional YouTube video shown inside the body, where bodyHtml has a
-// `<!--video-->` marker (the marker must sit between top-level elements).
+// Optional YouTube videos shown inside the body. Each `<!--video-->` marker in
+// bodyHtml takes the next video (markers must sit between top-level elements).
 export type PageVideo = {
   youtubeId: string;
   title: string;
@@ -67,7 +67,7 @@ export type PageContent = {
   bodyHtml: string;
   faqs: PageFaq[];
   gallery?: { src: string; alt: string }[];
-  video?: PageVideo;
+  videos?: PageVideo[];
   // optional rich blocks (service-areas pages opt in)
   trustRow?: boolean;
   priceSummary?: { heading?: string };

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import type { PageContent } from "@/lib/pages";
 import { getReviewsForPage } from "@/lib/reviews";
@@ -33,8 +34,8 @@ export default function ContentPage({ page }: { page: PageContent }) {
   const segs = page.key.split("/");
   const crumbs = segs.map((s, i) => ({ label: titleCase(s), href: "/" + segs.slice(0, i + 1).join("/") }));
   const reviewList = getReviewsForPage(page.reviews);
-  // The video, when there is one, goes where the body has a <!--video--> marker.
-  const [bodyStart, bodyEnd] = page.video ? page.bodyHtml.split("<!--video-->") : [page.bodyHtml];
+  // Each <!--video--> marker in the body is replaced by the next video.
+  const bodyParts = page.videos ? page.bodyHtml.split("<!--video-->") : [page.bodyHtml];
 
   return (
     <>
@@ -105,18 +106,24 @@ export default function ContentPage({ page }: { page: PageContent }) {
       {/* BODY */}
       <article className="py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className={PROSE} dangerouslySetInnerHTML={{ __html: bodyStart }} />
-          {page.video && (
-            <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-black my-6">
-              <LiteYouTube
-                id={page.video.youtubeId}
-                label={page.video.title}
-                poster={page.video.poster}
-                sizes="(max-width: 896px) 100vw, 832px"
-              />
-            </div>
-          )}
-          {bodyEnd && <div className={PROSE} dangerouslySetInnerHTML={{ __html: bodyEnd }} />}
+          {bodyParts.map((html, i) => {
+            const video = i > 0 ? page.videos?.[i - 1] : undefined;
+            return (
+              <Fragment key={i}>
+                {video && (
+                  <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-black my-6">
+                    <LiteYouTube
+                      id={video.youtubeId}
+                      label={video.title}
+                      poster={video.poster}
+                      sizes="(max-width: 896px) 100vw, 832px"
+                    />
+                  </div>
+                )}
+                <div className={PROSE} dangerouslySetInnerHTML={{ __html: html }} />
+              </Fragment>
+            );
+          })}
         </div>
       </article>
 
