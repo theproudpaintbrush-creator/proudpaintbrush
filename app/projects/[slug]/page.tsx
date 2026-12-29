@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getProject, getProjectSlugs } from "@/lib/projects";
 import { SITE_URL, BOOKING_URL } from "@/lib/site";
+import { getProjectLinks } from "@/lib/projectLinks";
 import LiteYouTube from "@/components/LiteYouTube";
 
 type RouteParams = { slug: string };
@@ -39,6 +40,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
   if (!project) notFound();
 
   const url = `${SITE_URL}/projects/${project.slug}`;
+  const related = getProjectLinks(project);
 
   // CreativeWork describes the project; associatedMedia carries an ImageObject
   // for every photo so each image is a first-class entity for search.
@@ -199,6 +201,22 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
                   </div>
                 ))}
               </div>
+            </section>
+          )}
+
+          {/* RELATED: the city page and services this project belongs to */}
+          {related.links.length > 0 && (
+            <section className="mb-12">
+              <h2 className="text-2xl font-bold text-[#1a2e44] mb-4">{related.heading}</h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
+                {related.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="font-semibold text-[#3A6A96] hover:text-[#1a2e44] underline underline-offset-4">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
 
