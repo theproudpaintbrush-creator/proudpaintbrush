@@ -9,7 +9,7 @@ import Image from "next/image";
  * the real iframe. This lets us show many testimonial videos on one page
  * without loading dozens of YouTube players up front (protects Core Web Vitals).
  */
-export default function LiteYouTube({ id, label }: { id: string; label: string }) {
+export default function LiteYouTube({ id, label, poster, sizes }: { id: string; label: string; poster?: string; sizes?: string }) {
   const [active, setActive] = useState(false);
 
   if (active) {
@@ -33,10 +33,10 @@ export default function LiteYouTube({ id, label }: { id: string; label: string }
       className="group absolute inset-0 w-full h-full cursor-pointer"
     >
       <Image
-        src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+        src={poster ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
         alt={label}
         fill
-        sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+        sizes={sizes ?? "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"}
         className="object-cover"
       />
       <span className="absolute inset-0 flex items-center justify-center bg-black/25 transition-colors group-hover:bg-black/40">

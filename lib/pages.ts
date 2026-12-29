@@ -48,6 +48,17 @@ export type PageServiceSchema = {
   areaServed?: string[];
 };
 
+// Optional YouTube video shown inside the body, where bodyHtml has a
+// `<!--video-->` marker (the marker must sit between top-level elements).
+export type PageVideo = {
+  youtubeId: string;
+  title: string;
+  description: string;
+  uploadDate: string; // ISO 8601 with timezone
+  duration?: string; // ISO 8601, e.g. "PT3M42S"
+  poster?: string;
+};
+
 export type PageContent = {
   key: string; // URL path without leading slash, e.g. "pricing/interior-prices"
   title: string;
@@ -56,6 +67,7 @@ export type PageContent = {
   bodyHtml: string;
   faqs: PageFaq[];
   gallery?: { src: string; alt: string }[];
+  video?: PageVideo;
   // optional rich blocks (service-areas pages opt in)
   trustRow?: boolean;
   priceSummary?: { heading?: string };

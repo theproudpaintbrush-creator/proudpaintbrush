@@ -9,9 +9,21 @@ import PriceSummary from "@/components/PriceSummary";
 import MechanismSection from "@/components/MechanismSection";
 import FaqSection from "@/components/FaqSection";
 import RelatedProjects from "@/components/RelatedProjects";
+import LiteYouTube from "@/components/LiteYouTube";
 import { BOOKING_URL, RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
 const PHONE = "(832) 605-0493";
 const PHONE_TEL = "+18326050493";
+
+const PROSE = `prose prose-lg max-w-none text-gray-700
+              [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-[#1a2e44] [&_h2]:mt-8 [&_h2]:mb-4
+              [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-[#1a2e44] [&_h3]:mt-6 [&_h3]:mb-3
+              [&_p]:leading-relaxed [&_p]:mb-4
+              [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-4 [&_ul_li]:mb-1
+              [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-4 [&_ol_li]:mb-1
+              [&_strong]:text-[#1a2e44] [&_strong]:font-semibold
+              [&_a]:text-[#3A6A96] [&_a]:font-medium [&_a:hover]:underline
+              [&_img]:rounded-xl [&_img]:my-6 [&_img]:w-full [&_img]:h-auto [&_img]:shadow-sm
+              [&_table]:w-full [&_table]:my-6 [&_table]:text-sm [&_th]:bg-gray-100 [&_th]:p-2 [&_th]:text-left [&_td]:border [&_td]:border-gray-200 [&_td]:p-2 [&_th]:border [&_th]:border-gray-200`;
 
 function titleCase(seg: string) {
   return seg.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
@@ -21,6 +33,8 @@ export default function ContentPage({ page }: { page: PageContent }) {
   const segs = page.key.split("/");
   const crumbs = segs.map((s, i) => ({ label: titleCase(s), href: "/" + segs.slice(0, i + 1).join("/") }));
   const reviewList = getReviewsForPage(page.reviews);
+  // The video, when there is one, goes where the body has a <!--video--> marker.
+  const [bodyStart, bodyEnd] = page.video ? page.bodyHtml.split("<!--video-->") : [page.bodyHtml];
 
   return (
     <>
@@ -91,19 +105,18 @@ export default function ContentPage({ page }: { page: PageContent }) {
       {/* BODY */}
       <article className="py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            className="prose prose-lg max-w-none text-gray-700
-              [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:text-[#1a2e44] [&_h2]:mt-8 [&_h2]:mb-4
-              [&_h3]:text-xl [&_h3]:font-bold [&_h3]:text-[#1a2e44] [&_h3]:mt-6 [&_h3]:mb-3
-              [&_p]:leading-relaxed [&_p]:mb-4
-              [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:mb-4 [&_ul_li]:mb-1
-              [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:mb-4 [&_ol_li]:mb-1
-              [&_strong]:text-[#1a2e44] [&_strong]:font-semibold
-              [&_a]:text-[#3A6A96] [&_a]:font-medium [&_a:hover]:underline
-              [&_img]:rounded-xl [&_img]:my-6 [&_img]:w-full [&_img]:h-auto [&_img]:shadow-sm
-              [&_table]:w-full [&_table]:my-6 [&_table]:text-sm [&_th]:bg-gray-100 [&_th]:p-2 [&_th]:text-left [&_td]:border [&_td]:border-gray-200 [&_td]:p-2 [&_th]:border [&_th]:border-gray-200"
-            dangerouslySetInnerHTML={{ __html: page.bodyHtml }}
-          />
+          <div className={PROSE} dangerouslySetInnerHTML={{ __html: bodyStart }} />
+          {page.video && (
+            <div className="relative aspect-video w-full overflow-hidden rounded-xl bg-black my-6">
+              <LiteYouTube
+                id={page.video.youtubeId}
+                label={page.video.title}
+                poster={page.video.poster}
+                sizes="(max-width: 896px) 100vw, 832px"
+              />
+            </div>
+          )}
+          {bodyEnd && <div className={PROSE} dangerouslySetInnerHTML={{ __html: bodyEnd }} />}
         </div>
       </article>
 
