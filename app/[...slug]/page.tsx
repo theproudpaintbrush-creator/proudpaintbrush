@@ -107,6 +107,19 @@ export default async function CatchAllContentPage({ params }: { params: Promise<
         // '<parent_node>'"). The rating lives on the LocalBusiness node in layout.tsx.
       }
     : null;
+  const videoSchema = page.video
+    ? {
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: page.video.title,
+        description: page.video.description,
+        thumbnailUrl: [absolute(page.video.poster ?? `https://i.ytimg.com/vi/${page.video.youtubeId}/hqdefault.jpg`)],
+        uploadDate: page.video.uploadDate,
+        ...(page.video.duration ? { duration: page.video.duration } : {}),
+        embedUrl: `https://www.youtube.com/embed/${page.video.youtubeId}`,
+        publisher: { "@id": `${BASE_URL}/#business` },
+      }
+    : null;
 
   return (
     <>
@@ -114,6 +127,7 @@ export default async function CatchAllContentPage({ params }: { params: Promise<
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {serviceSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />}
+      {videoSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />}
       {reviewSchema.map((s, i) => (
         <script key={`rev-${i}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
       ))}
