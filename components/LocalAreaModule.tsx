@@ -4,15 +4,12 @@ import Link from "next/link";
 // of the site's blog traffic but almost none of its conversions (readers are
 // largely outside Texas). Goal is internal link equity to real service pages,
 // not converting these particular readers — so it stays brief and honest.
-//
-// Deliberately excludes /service-areas/fulshear: that page is a controlled
-// Sprint 2 pilot, and adding inbound links from the 9 highest-traffic posts
-// on the site would confound its measurement.
 const CITY_LINKS = [
   { label: "Katy", href: "/service-areas/katy" },
   { label: "Richmond", href: "/service-areas/richmond" },
   { label: "Missouri City", href: "/service-areas/missouri-city" },
   { label: "Sugar Land", href: "/service-areas/sugar-land" },
+  { label: "Fulshear", href: "/service-areas/fulshear" },
 ];
 
 const SERVICE_LINKS = [

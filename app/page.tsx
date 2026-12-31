@@ -130,15 +130,12 @@ const secondaryServices = [
   { title: "Front Door & Fence Add-Ons for Exterior Repaints", href: "/exterior-painting#add-ons" },
 ];
 
-// Fulshear intentionally stays a plain (non-linked) badge here — it's a
-// controlled Sprint 2 pilot page and new inbound links from the highest-
-// traffic page on the site would confound its measurement.
 const serviceAreas = [
   { name: "Sugar Land", slug: "sugar-land" },
   { name: "Richmond", slug: "richmond" },
   { name: "Katy", slug: "katy" },
   { name: "Missouri City", slug: "missouri-city" },
-  { name: "Fulshear", slug: null },
+  { name: "Fulshear", slug: "fulshear" },
   { name: "Rosenberg", slug: "rosenberg" },
   { name: "West Houston", slug: "west-houston" },
   { name: "Southwest Houston", slug: "southwest-houston" },
@@ -467,21 +464,15 @@ export default function HomePage() {
             />
           </div>
           <div className="flex flex-wrap justify-center gap-3">
-            {serviceAreas.map((area) =>
-              area.slug ? (
-                <Link
-                  key={area.name}
-                  href={`/service-areas/${area.slug}`}
-                  className="bg-gray-100 hover:bg-[#3A6A96] text-[#111111] hover:text-white text-sm font-medium px-5 py-2 rounded-full transition-colors"
-                >
-                  {area.name}
-                </Link>
-              ) : (
-                <span key={area.name} className="bg-gray-100 text-[#111111] text-sm font-medium px-5 py-2 rounded-full">
-                  {area.name}
-                </span>
-              )
-            )}
+            {serviceAreas.map((area) => (
+              <Link
+                key={area.name}
+                href={`/service-areas/${area.slug}`}
+                className="bg-gray-100 hover:bg-[#3A6A96] text-[#111111] hover:text-white text-sm font-medium px-5 py-2 rounded-full transition-colors"
+              >
+                {area.name}
+              </Link>
+            ))}
           </div>
           <div className="text-center mt-6">
             <Link href="/service-areas" className="text-[#3A6A96] font-semibold hover:underline">
