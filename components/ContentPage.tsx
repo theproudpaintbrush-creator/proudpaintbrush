@@ -98,7 +98,7 @@ export default function ContentPage({ page }: { page: PageContent }) {
             <span className="hidden sm:inline text-gray-300" aria-hidden>·</span>
             <span>Fully Insured</span>
             <span className="hidden sm:inline text-gray-300" aria-hidden>·</span>
-            <span>Locally Owned Since 2020</span>
+            <span>Locally Owned Since 2021</span>
           </div>
         </div>
       )}

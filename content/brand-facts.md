@@ -5,7 +5,7 @@ of structured data must conform to them. When copy conflicts with this file, thi
 file wins.
 
 - **Business name:** The Proud Paintbrush LLC
-- **Founded:** 2020, Sugar Land, TX (locally owned since 2020)
+- **Founded:** 2021, Sugar Land, TX (locally owned since 2021)
 - **Owner:** Chris Petkau (originally from Vancouver, Canada; moved to the US in 2007)
 - **Phone:** (832) 605-0493
 - **Email:** sales@theproudpaintbrush.com

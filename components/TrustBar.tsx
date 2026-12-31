@@ -6,7 +6,7 @@ const BADGES = [
   "2 & 5-Year Written Warranty",
   "Sherwin-Williams Pro",
   `${RATING_VALUE}★ · ${REVIEW_COUNT} Google Reviews`,
-  "Locally Owned Since 2020",
+  "Locally Owned Since 2021",
 ];
 
 export default function TrustBar() {

@@ -108,7 +108,7 @@ export default function Footer() {
             </p>
             <p className="text-sm text-gray-400 leading-relaxed">
               Professional residential and commercial painting serving Fort Bend
-              County and West Houston since 2020.
+              County and West Houston since 2021.
             </p>
             <div className="flex gap-3 pt-2">
               {socials.map((s) => (

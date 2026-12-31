@@ -60,7 +60,7 @@ const HOMEPAGE_FAQS = [
   },
   {
     q: "Are you insured, and how long have you been in business?",
-    a: "Yes. We're Fully Insured · $1M Liability. The Proud Paintbrush was founded in Sugar Land in 2020 and is still owned and run by Chris Petkau from 77498.",
+    a: "Yes. We're Fully Insured · $1M Liability. The Proud Paintbrush was founded in Sugar Land in 2021 and is still owned and run by Chris Petkau from 77498.",
   },
 ];
 
@@ -75,7 +75,7 @@ const homepageFaqSchema = {
 };
 
 const META_TITLE = "House Painters in Sugar Land, TX | The Proud Paintbrush";
-const META_DESCRIPTION = `Owner-run Sugar Land painters since 2020: interior, exterior & cabinet painting and drywall repair. ${RATING_VALUE}★ on Google, 2 & 5-Year Written Warranty.`;
+const META_DESCRIPTION = `Owner-run Sugar Land painters since 2021: interior, exterior & cabinet painting and drywall repair. ${RATING_VALUE}★ on Google, 2 & 5-Year Written Warranty.`;
 
 export const metadata: Metadata = {
   title: META_TITLE,
@@ -171,7 +171,7 @@ export default function HomePage() {
             House Painters in Sugar Land &amp; Fort Bend County
           </h1>
           <p className="text-lg sm:text-xl text-white/90 drop-shadow">
-            Interior, exterior and cabinet painting and drywall repair. Owner-run from Sugar Land since 2020,
+            Interior, exterior and cabinet painting and drywall repair. Owner-run from Sugar Land since 2021,
             backed by a 2 &amp; 5-Year Written Warranty.
           </p>
           <p className="mt-3 text-sm sm:text-base text-white/85 drop-shadow">

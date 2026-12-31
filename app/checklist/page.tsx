@@ -117,7 +117,7 @@ const credentials = [
     desc: "The people in your home are vetted, trained, and respectful of your space. You'll never wonder who's in your house.",
   },
   {
-    title: "Locally Owned Since 2020",
+    title: "Locally Owned Since 2021",
     desc: "Based in Sugar Land, not a national franchise. Our reputation is built one Fort Bend County neighbor at a time.",
     href: "/our-story",
   },
@@ -366,7 +366,7 @@ export default function ChecklistPage() {
             <SectionEyebrow>Who You&apos;re Working With</SectionEyebrow>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#111111] mb-5">A Local, Owner-Led Company</h2>
             <p className="text-gray-600 leading-relaxed mb-4">
-              The Proud Paintbrush was founded in 2020 by Chris Petkau, right here in Sugar Land. Chris
+              The Proud Paintbrush was founded in 2021 by Chris Petkau, right here in Sugar Land. Chris
               grew up in Vancouver, Canada, learning the value of hard work in his father&apos;s
               concrete business, and moved to the United States in 2007.
             </p>

@@ -93,7 +93,7 @@ export default function ServiceHub({
             <span className="text-white/40" aria-hidden>•</span>
             <span>Fully Insured</span>
             <span className="text-white/40" aria-hidden>•</span>
-            <span>Locally Owned Since 2020</span>
+            <span>Locally Owned Since 2021</span>
           </div>
         </div>
       </section>

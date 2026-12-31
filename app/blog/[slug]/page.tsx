@@ -27,7 +27,7 @@ interface PageProps {
 const AUTHOR_BIOS: Record<string, { initials: string; bio: string }> = {
   "Chris Petkau": {
     initials: "CP",
-    bio: "Chris Petkau is the founder of The Proud Paintbrush, a locally owned painting company serving Sugar Land and Fort Bend County since 2020. He writes about prep-first workmanship, durable finishes, and getting a paint job that actually lasts.",
+    bio: "Chris Petkau is the founder of The Proud Paintbrush, a locally owned painting company serving Sugar Land and Fort Bend County since 2021. He writes about prep-first workmanship, durable finishes, and getting a paint job that actually lasts.",
   },
   "Aliza Momin": {
     initials: "AM",
