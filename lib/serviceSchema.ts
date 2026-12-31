@@ -19,6 +19,110 @@ const PARENT_PATH: Record<ServiceParent, string> = {
   cabinet: "/cabinet-painting",
 };
 
+// Every community the business serves. The LocalBusiness node in app/layout.tsx
+// and any service page that isn't about one city use this list.
+export const SERVICE_AREAS = [
+  "Sugar Land",
+  "Richmond",
+  "Katy",
+  "Missouri City",
+  "Fulshear",
+  "Rosenberg",
+  "West Houston",
+  "Southwest Houston",
+];
+
+// Most areas are cities. Counties and parts of Houston are not, so they get the
+// schema.org type that actually describes them.
+export function areaServedNode(name: string) {
+  const address = { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" };
+  if (/ County$/.test(name)) return { "@type": "AdministrativeArea", name, address };
+  if (/^(West|Southwest) Houston$/.test(name)) {
+    return { "@type": "Place", name, address, containedInPlace: { "@type": "City", name: "Houston" } };
+  }
+  return { "@type": "City", name, address: { ...address, addressLocality: name } };
+}
+
+const absoluteUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${BASE_URL}${src}`);
+
+// The @id of the Service described on a page, e.g. ".../interior-painting/katy#service".
+export const serviceId = (path: string) => `${BASE_URL}${path}#service`;
+
+// The one place a Service node is built. The provider is always the single
+// #business entity: city pages describe a service area, not a branch office, so
+// they must not declare a LocalBusiness of their own.
+export function buildServiceNode(opts: {
+  path: string;
+  name: string;
+  serviceType: string;
+  description: string;
+  areas: string[];
+  image?: string;
+  // Services this page links to, listed as an OfferCatalog.
+  offers?: { name: string; path: string }[];
+}) {
+  const areas = opts.areas.map(areaServedNode);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": serviceId(opts.path),
+    name: opts.name,
+    serviceType: opts.serviceType,
+    provider: { "@id": BUSINESS_ID },
+    url: `${BASE_URL}${opts.path}`,
+    ...(opts.image ? { image: absoluteUrl(opts.image) } : {}),
+    areaServed: areas.length === 1 ? areas[0] : areas,
+    description: opts.description,
+    ...(opts.offers?.length
+      ? {
+          hasOfferCatalog: {
+            "@type": "OfferCatalog",
+            name: opts.name,
+            itemListElement: opts.offers.map((o) => ({
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                "@id": serviceId(o.path),
+                name: o.name,
+                url: `${BASE_URL}${o.path}`,
+              },
+            })),
+          },
+        }
+      : {}),
+  };
+}
+
+// Service node for the content pages that cover several services at once:
+// /services, /service-areas and /service-areas/<city>. Returns null for others.
+export function buildOverviewServiceNode(opts: {
+  key: string;
+  cityName?: string;
+  description: string;
+  image?: string;
+}) {
+  const { key, cityName, description, image } = opts;
+  const isCity = key.startsWith("service-areas/") && Boolean(cityName);
+  if (!isCity && key !== "services" && key !== "service-areas") return null;
+  const citySlug = isCity ? key.split("/")[1] : "";
+  return buildServiceNode({
+    path: `/${key}`,
+    name: isCity ? `House Painting in ${cityName}` : key === "services" ? "Painting Services" : "House Painting",
+    serviceType: key === "services" ? "Painting" : "House Painting",
+    description,
+    image,
+    areas: isCity && cityName ? [cityName] : SERVICE_AREAS,
+    offers: [
+      ...(["interior", "exterior", "cabinet"] as const).map((parent) =>
+        isCity
+          ? { name: `${PARENT_LABEL[parent]} in ${cityName}`, path: `${PARENT_PATH[parent]}/${citySlug}` }
+          : { name: PARENT_LABEL[parent], path: PARENT_PATH[parent] }
+      ),
+      { name: "Drywall Repair", path: "/interior-painting/drywall-repair" },
+    ],
+  });
+}
+
 // Builds the JSON-LD graph for a service detail page:
 // Service, optional FAQPage, BreadcrumbList. (The business-wide rating lives on
 // the LocalBusiness node in layout.tsx — never attach it to a Service node.)
@@ -31,23 +135,17 @@ export function buildServiceSchemas(
   const parentPath = PARENT_PATH[service.parent];
   const parentLabel = PARENT_LABEL[service.parent];
   const url = `${BASE_URL}${parentPath}/${service.slug}`;
-  const areaCities = opts?.areaServedCity ? [opts.areaServedCity] : service.areaServed?.length ? service.areaServed : ["Sugar Land"];
-  const areaServed = areaCities.map((name) => ({
-    "@type": "City",
-    name,
-    address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" },
-  }));
+  const city = opts?.areaServedCity;
 
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: service.name,
+  const serviceSchema = buildServiceNode({
+    path: `${parentPath}/${service.slug}`,
+    // Cabinet city pages are named after the city alone ("Katy").
+    name: city ? `${parentLabel} in ${city}` : service.name,
     serviceType: parentLabel,
-    provider: { "@id": BUSINESS_ID },
-    url,
-    areaServed: areaServed.length === 1 ? areaServed[0] : areaServed,
     description: service.metaDescription,
-  };
+    image: service.ogImage,
+    areas: city ? [city] : service.areaServed?.length ? service.areaServed : SERVICE_AREAS,
+  });
 
   const faqSchema = service.faqs.length
     ? {
@@ -81,21 +179,21 @@ export function buildHubSchemas(
   title: string,
   metaDescription: string,
   faqs: { q: string; a: string }[],
-  subServices: { slug: string; name: string }[]
+  subServices: { slug: string; name: string }[],
+  image?: string
 ) {
   const parentLabel = PARENT_LABEL[parent];
   const parentPath = PARENT_PATH[parent];
   const url = `${BASE_URL}${parentPath}`;
 
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
+  const serviceSchema = buildServiceNode({
+    path: parentPath,
     name: parentLabel,
     serviceType: parentLabel,
-    provider: { "@id": BUSINESS_ID },
-    areaServed: { "@type": "City", name: "Sugar Land", address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" } },
     description: metaDescription,
-  };
+    image,
+    areas: SERVICE_AREAS,
+  });
   const itemList = subServices.length
     ? {
         "@context": "https://schema.org",

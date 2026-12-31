@@ -38,7 +38,7 @@ export default function CabinetPaintingHub() {
   const topical = allPosts.filter((p) => TOPIC.test(`${p.title} ${p.slug}`) && !FEATURED_POSTS.includes(p.slug));
   const relatedPosts = [...featured, ...topical].slice(0, 6).map((p) => ({ slug: p.slug, title: p.title }));
   const reviews = getReviewsForService("cabinet");
-  const schemas = [...buildHubSchemas("cabinet", hub.title, hub.metaDescription, hub.faqs, []), ...buildReviewSchema(reviews)];
+  const schemas = [...buildHubSchemas("cabinet", hub.title, hub.metaDescription, hub.faqs, [], hub.heroImage), ...buildReviewSchema(reviews)];
 
   return (
     <>
