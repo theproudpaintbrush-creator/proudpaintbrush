@@ -21,7 +21,20 @@ export type Project = {
   summary?: string; // one-paragraph answer shown above the story
   facts?: { label: string; value: string }[]; // "At a glance": timeline, price range, colors…
   faqs?: { q: string; a: string }[]; // rendered on the page and as FAQPage schema
-  videos?: { youtubeId: string; title: string; caption?: string }[]; // process or testimonial videos, shown after the story
+  videos?: { youtubeId: string; title: string; caption?: string; poster?: string }[]; // process or testimonial videos, shown after the story
+  // Long-form case studies: titled sections shown after the narrative.
+  // Paragraphs and bullets may contain inline HTML (links, bold). `photos`
+  // lists indexes into the project's photos; the rest stay in the bottom grid.
+  sections?: { heading: string; paragraphs?: string[]; bullets?: string[]; closing?: string; photos?: number[] }[];
+  quote?: { text: string; name: string; role: string }; // pull quote, shown above the videos
+  donated?: boolean; // unpaid community work, so no price range
+  // Publishes the page as a schema.org Article about a local landmark.
+  article?: {
+    published: string; // ISO date the page goes live
+    modified?: string;
+    landmark: { name: string; description: string; streetAddress: string; locality: string; postalCode: string };
+    partner: { name: string; url: string };
+  };
   // Optional cross-linking: which service and city pages list this case study.
   kind?: "interior" | "exterior" | "cabinet";
   cities?: string[]; // city slugs, e.g. "sugar-land"

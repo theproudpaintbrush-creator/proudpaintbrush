@@ -29,6 +29,7 @@ export default function RelatedProjects({
   // Hand-picked lists keep the order they were given in.
   if (slugs) projects.sort((a, b) => slugs.indexOf(a.slug) - slugs.indexOf(b.slug));
   if (projects.length === 0) return null;
+  const shown = projects.slice(0, 4);
 
   return (
     <section className="bg-[#eef1f5] py-16 px-4">
@@ -37,10 +38,12 @@ export default function RelatedProjects({
           {cityName ? `${heading} in ${cityName}` : heading}
         </h2>
         <p className="text-gray-600 text-center mb-10">
-          Real jobs, with the colors, products, timeline and price range for each.
+          {shown.some((p) => p.donated)
+            ? "Real jobs, including work we donated, with the story and photos behind each."
+            : "Real jobs, with the colors, products, timeline and price range for each."}
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          {projects.slice(0, 4).map((p) => {
+          {shown.map((p) => {
             const photo = p.photos[p.photos.length - 1] ?? p.photos[0];
             return (
               <Link

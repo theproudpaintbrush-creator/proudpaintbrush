@@ -2,12 +2,31 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import { getProject, getProjectSlugs } from "@/lib/projects";
+import { getProject, getProjectSlugs, type ProjectPhoto } from "@/lib/projects";
 import { SITE_URL, BOOKING_URL } from "@/lib/site";
 import { getProjectLinks } from "@/lib/projectLinks";
+import { serviceId } from "@/lib/serviceSchema";
 import LiteYouTube from "@/components/LiteYouTube";
 
 type RouteParams = { slug: string };
+
+function PhotoFigure({ photo, wide }: { photo: ProjectPhoto; wide?: boolean }) {
+  return (
+    <figure className="m-0">
+      <div className={`relative w-full overflow-hidden rounded-lg ${wide ? "aspect-video" : "h-64"}`}>
+        <Image
+          src={photo.src}
+          alt={photo.alt}
+          fill
+          sizes={wide ? "(max-width: 896px) 100vw, 864px" : "(max-width: 640px) 100vw, 50vw"}
+          className="object-cover object-center"
+          loading="lazy"
+        />
+      </div>
+      {photo.caption && <figcaption className="text-sm text-gray-500 mt-2">{photo.caption}</figcaption>}
+    </figure>
+  );
+}
 
 export function generateStaticParams(): RouteParams[] {
   return getProjectSlugs().map((slug) => ({ slug }));
@@ -41,19 +60,56 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
 
   const url = `${SITE_URL}/projects/${project.slug}`;
   const related = getProjectLinks(project);
+  const { article } = project;
+  const sectionPhotos = new Set((project.sections ?? []).flatMap((s) => s.photos ?? []));
+  const gridPhotos = project.photos.filter((_, i) => !sectionPhotos.has(i));
 
   // CreativeWork describes the project; associatedMedia carries an ImageObject
   // for every photo so each image is a first-class entity for search.
   const projectSchema = {
     "@context": "https://schema.org",
-    "@type": "CreativeWork",
+    "@type": article ? "Article" : "CreativeWork",
     name: project.h1,
     description: project.metaDescription,
     url,
     dateCreated: project.date,
     creator: { "@id": `${SITE_URL}/#business` },
     locationCreated: { "@type": "Place", name: project.city },
-    about: project.services,
+    about: article
+      ? {
+          "@type": "LandmarksOrHistoricalBuildings",
+          name: article.landmark.name,
+          description: article.landmark.description,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: article.landmark.streetAddress,
+            addressLocality: article.landmark.locality,
+            addressRegion: "TX",
+            postalCode: article.landmark.postalCode,
+            addressCountry: "US",
+          },
+        }
+      : project.services,
+    // Long-form case studies are Articles (a CreativeWork subtype). They point
+    // at the sitewide business entity and the city's existing Service node.
+    ...(article
+      ? {
+          headline: project.h1,
+          image: [`${SITE_URL}${project.photos[project.photos.length - 1].src}`],
+          author: { "@id": `${SITE_URL}/#business` },
+          publisher: { "@id": `${SITE_URL}/#business` },
+          datePublished: article.published,
+          dateModified: article.modified ?? article.published,
+          mainEntityOfPage: { "@type": "WebPage", "@id": url },
+          keywords: project.services,
+          mentions: [
+            { "@type": "Organization", name: article.partner.name, url: article.partner.url },
+            ...(project.kind && project.cities?.[0]
+              ? [{ "@type": "Service", "@id": serviceId(`/${project.kind}-painting/${project.cities[0]}`) }]
+              : []),
+          ],
+        }
+      : {}),
     material: project.products.length > 0 ? project.products : undefined,
     associatedMedia: project.photos.map((ph) => ({
       "@type": "ImageObject",
@@ -156,13 +212,49 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
             ))}
           </div>
 
+          {/* SECTIONS (optional, long-form case studies) */}
+          {project.sections?.map((s) => (
+            <section key={s.heading} className="mb-12">
+              <h2 className="text-2xl font-bold text-[#1a2e44] mb-4">{s.heading}</h2>
+              <div className="text-gray-700 leading-relaxed text-lg [&_a]:text-[#3A6A96] [&_a]:font-medium [&_a]:underline [&_a]:underline-offset-4 [&_strong]:text-[#1a2e44]">
+                {s.paragraphs?.map((p) => <p key={p} className="mb-5" dangerouslySetInnerHTML={{ __html: p }} />)}
+                {s.bullets && (
+                  <ul className="list-disc pl-6 mb-5 space-y-2">
+                    {s.bullets.map((b) => <li key={b} dangerouslySetInnerHTML={{ __html: b }} />)}
+                  </ul>
+                )}
+                {s.closing && <p className="mb-5" dangerouslySetInnerHTML={{ __html: s.closing }} />}
+              </div>
+              {s.photos && s.photos.length > 0 && (
+                <div className={`grid grid-cols-1 gap-5 mt-6 ${s.photos.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {s.photos.map((i) => (
+                    <PhotoFigure key={project.photos[i].src} photo={project.photos[i]} wide={s.photos!.length === 1} />
+                  ))}
+                </div>
+              )}
+            </section>
+          ))}
+
+          {/* PULL QUOTE (optional) */}
+          {project.quote && (
+            <figure className="bg-[#1a2e44] text-white rounded-xl px-6 py-10 sm:px-12 mb-12">
+              <blockquote className="text-2xl sm:text-3xl font-semibold leading-snug">
+                &ldquo;{project.quote.text}&rdquo;
+              </blockquote>
+              <figcaption className="mt-6">
+                <span className="block font-bold">{project.quote.name}</span>
+                <span className="block text-white/70">{project.quote.role}</span>
+              </figcaption>
+            </figure>
+          )}
+
           {/* VIDEOS (optional) */}
           {project.videos && project.videos.length > 0 && (
             <div className="grid grid-cols-1 gap-6 mb-12">
               {project.videos.map((v) => (
                 <figure key={v.youtubeId} className="m-0">
                   <div className="relative aspect-video w-full overflow-hidden rounded-lg bg-black">
-                    <LiteYouTube id={v.youtubeId} label={v.title} />
+                    <LiteYouTube id={v.youtubeId} label={v.title} poster={v.poster} />
                   </div>
                   {v.caption && <figcaption className="text-sm text-gray-500 mt-2">{v.caption}</figcaption>}
                 </figure>
@@ -171,23 +263,11 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Ro
           )}
 
           {/* PHOTOS */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">
-            {project.photos.map((ph) => (
-              <figure key={ph.src} className="m-0">
-                <div className="relative w-full h-64 overflow-hidden rounded-lg">
-                  <Image
-                    src={ph.src}
-                    alt={ph.alt}
-                    fill
-                    sizes="(max-width: 640px) 100vw, 50vw"
-                    className="object-cover object-center"
-                    loading="lazy"
-                  />
-                </div>
-                {ph.caption && <figcaption className="text-sm text-gray-500 mt-2">{ph.caption}</figcaption>}
-              </figure>
-            ))}
-          </div>
+          {gridPhotos.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">
+              {gridPhotos.map((ph) => <PhotoFigure key={ph.src} photo={ph} />)}
+            </div>
+          )}
 
           {/* FAQ (optional) */}
           {project.faqs && project.faqs.length > 0 && (
