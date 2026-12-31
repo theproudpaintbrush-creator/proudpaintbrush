@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getPage, getAllPageKeys } from "@/lib/pages";
+import { getPage, getAllPageKeys, type PageContent } from "@/lib/pages";
+import { getCityBySlug } from "@/lib/cities";
+import { SERVICE_AREAS, buildOverviewServiceNode, buildServiceNode } from "@/lib/serviceSchema";
 import { getReviewsForPage, buildReviewSchema } from "@/lib/reviews";
 import ContentPage from "@/components/ContentPage";
 
 const BASE_URL = "https://www.theproudpaintbrush.com";
 
 type RouteParams = { slug: string[] };
+
+// First photo on the page, used for social previews and the Service schema.
+const pageImage = (page: PageContent) =>
+  (page.bodyHtml.match(/<img src="([^"]+)"/) || [])[1] || page.gallery?.[0]?.src || "/images/hero-stucco-richmond.webp";
 
 export function generateStaticParams(): RouteParams[] {
   return getAllPageKeys().map((key) => ({ slug: key.split("/") }));
@@ -17,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
   const page = getPage(slug.join("/"));
   if (!page) return {};
   const url = `${BASE_URL}/${page.key}`;
-  const ogPath = (page.bodyHtml.match(/<img src="([^"]+)"/) || [])[1] || page.gallery?.[0]?.src || "/images/hero-stucco-richmond.webp";
+  const ogPath = pageImage(page);
   // Guard against already-absolute image URLs (e.g. squarespace-cdn) so we don't
   // produce a malformed "https://site.com/https://..." OG image URL.
   const ogImage = /^https?:\/\//.test(ogPath) ? ogPath : `${BASE_URL}${ogPath}`;
@@ -89,24 +95,23 @@ export default async function CatchAllContentPage({ params }: { params: Promise<
     : null;
   // Real customer reviews tied to the global business entity (opt-in via page.reviews)
   const reviewSchema = page.reviews ? buildReviewSchema(getReviewsForPage(page.reviews)) : [];
-  // Service structured data (opt-in via page.serviceSchema) so service-style
-  // pages rank as a Service with provider, areaServed, and rating.
+  // Service structured data: opt-in via page.serviceSchema, automatic for
+  // /services and the service-area pages.
   const serviceSchema = page.serviceSchema
-    ? {
-        "@context": "https://schema.org",
-        "@type": "Service",
+    ? buildServiceNode({
+        path: `/${page.key}`,
         name: page.serviceSchema.name,
-        ...(page.serviceSchema.serviceType ? { serviceType: page.serviceSchema.serviceType } : {}),
-        provider: { "@id": `${BASE_URL}/#business` },
-        url,
-        ...(page.serviceSchema.areaServed?.length
-          ? { areaServed: page.serviceSchema.areaServed.map((name) => ({ "@type": "City", name })) }
-          : {}),
-        // No aggregateRating here: schema.org/Service is not a Google-supported
-        // review-snippet type (it triggers "Invalid object type for field
-        // '<parent_node>'"). The rating lives on the LocalBusiness node in layout.tsx.
-      }
-    : null;
+        serviceType: page.serviceSchema.serviceType ?? page.serviceSchema.name,
+        description: page.metaDescription,
+        image: pageImage(page),
+        areas: page.serviceSchema.areaServed?.length ? page.serviceSchema.areaServed : SERVICE_AREAS,
+      })
+    : buildOverviewServiceNode({
+        key: page.key,
+        cityName: slug[0] === "service-areas" && slug[1] ? getCityBySlug(slug[1])?.name : undefined,
+        description: page.metaDescription,
+        image: pageImage(page),
+      });
   const videoSchemas = (page.videos ?? []).map((v) => ({
     "@context": "https://schema.org",
     "@type": "VideoObject",

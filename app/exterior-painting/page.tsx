@@ -43,7 +43,7 @@ export default function ExteriorPaintingHub() {
   const topical = allPosts.filter((p) => TOPIC.test(`${p.title} ${p.slug}`) && !FEATURED_POSTS.includes(p.slug));
   const relatedPosts = [...featured, ...topical].slice(0, 6).map((p) => ({ slug: p.slug, title: p.title }));
   const reviews = getReviewsForService("exterior");
-  const schemas = [...buildHubSchemas("exterior", hub.title, hub.metaDescription, hub.faqs, subServices), ...buildReviewSchema(reviews)];
+  const schemas = [...buildHubSchemas("exterior", hub.title, hub.metaDescription, hub.faqs, subServices, hub.heroImage), ...buildReviewSchema(reviews)];
 
   return (
     <>

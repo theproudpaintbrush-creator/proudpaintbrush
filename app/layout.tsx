@@ -9,6 +9,7 @@ import ChatWidget from "@/components/ChatWidget";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import AnalyticsEvents from "@/components/AnalyticsEvents";
 import { SITE_URL, RATING_VALUE, REVIEW_COUNT } from "@/lib/site";
+import { SERVICE_AREAS, areaServedNode, serviceId } from "@/lib/serviceSchema";
 
 // Stable @id for the founder Person entity. Defined in full on /our-story and
 // referenced from the business node and blog author attributions so search
@@ -64,20 +65,7 @@ const localBusinessSchema = {
     latitude: 29.6196,
     longitude: -95.6349,
   },
-  areaServed: [
-    "Sugar Land",
-    "Richmond",
-    "Katy",
-    "Missouri City",
-    "Fulshear",
-    "Rosenberg",
-    "West Houston",
-    "Southwest Houston",
-  ].map((name) => ({
-    "@type": "City",
-    name,
-    address: { "@type": "PostalAddress", addressRegion: "TX", addressCountry: "US" },
-  })),
+  areaServed: SERVICE_AREAS.map(areaServedNode),
   // Core services only. Front door refinishing and fence staining are add-ons
   // to an exterior repaint, not standalone services, so they are not listed.
   hasOfferCatalog: {
@@ -91,7 +79,7 @@ const localBusinessSchema = {
       ["Commercial Painting", "/commercial-painting"],
     ].map(([name, path]) => ({
       "@type": "Offer",
-      itemOffered: { "@type": "Service", name, url: `https://www.theproudpaintbrush.com${path}` },
+      itemOffered: { "@type": "Service", "@id": serviceId(path), name, url: `https://www.theproudpaintbrush.com${path}` },
     })),
   },
   priceRange: "$$",

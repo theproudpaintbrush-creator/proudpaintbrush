@@ -9,7 +9,7 @@ import CustomerPhotoGrid, { BeforeAfterGrid } from "@/components/CustomerPhotoGr
 import ServiceDetail from "@/components/ServiceDetail";
 import ReviewCards from "@/components/ReviewCards";
 import RelatedProjects from "@/components/RelatedProjects";
-import { buildServiceSchemas } from "@/lib/serviceSchema";
+import { buildServiceNode, buildServiceSchemas } from "@/lib/serviceSchema";
 import { getReviewsForService, buildReviewSchema } from "@/lib/reviews";
 import { getReviewsForCity } from "@/lib/cityReviewAuthors";
 import { BOOKING_URL } from "@/lib/site";
@@ -145,27 +145,14 @@ export default async function InteriorCityPage({
   const cityReviews = city.slug === "fulshear" ? [] : getReviewsForCity(city.slug);
   const cityReviewSchema = buildReviewSchema(cityReviews);
 
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
+  const serviceSchema = buildServiceNode({
+    path: `/interior-painting/${city.slug}`,
     name: `Interior Painting in ${city.name}`,
     serviceType: "Interior Painting",
-    provider: { "@id": `${BASE_URL}/#business` },
-    areaServed: {
-      "@type": "City",
-      name: city.name,
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: city.name,
-        addressRegion: "TX",
-        addressCountry: "US",
-      },
-    },
     description: content.description,
-    // No aggregateRating here: schema.org/Service is not a Google-supported
-    // review-snippet type (it triggers "Invalid object type for field
-    // '<parent_node>'"). The rating lives on the LocalBusiness node in layout.tsx.
-  };
+    image: ogImage,
+    areas: [city.name],
+  });
 
   const faqSchema = {
     "@context": "https://schema.org",
