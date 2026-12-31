@@ -141,7 +141,8 @@ export default async function InteriorCityPage({
   const content = city.interior;
   const hero = content.hero ?? city.hero;
   const ogImage = content.ogImage ?? city.ogImage;
-  // Fulshear is a controlled Sprint 2 pilot page — never add new content/schema to it.
+  // Fulshear stays without reviews here: /service-areas/fulshear is the page meant
+  // to rank for "painters in Fulshear", and this one was competing with it.
   const cityReviews = city.slug === "fulshear" ? [] : getReviewsForCity(city.slug);
   const cityReviewSchema = buildReviewSchema(cityReviews);
 
@@ -242,6 +243,17 @@ export default async function InteriorCityPage({
               {p}
             </p>
           ))}
+          {content.introLinks && (
+            <p className="text-gray-700 leading-relaxed text-lg">
+              {content.introLinks.lead}{" "}
+              {content.introLinks.links.map((l, i) => (
+                <span key={l.href}>
+                  {i > 0 && " · "}
+                  <Link href={l.href} className="text-[#3A6A96] font-semibold underline hover:text-[#111111]">{l.label}</Link>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
       </section>
 
@@ -264,6 +276,61 @@ export default async function InteriorCityPage({
         </div>
       </section>
       <WaveUp from="bg-[#111111]" to="#ffffff" />
+
+      {/* PROJECT STORY */}
+      {content.projectStory && (
+        <section className="bg-white pt-20">
+          <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+            <div className="relative w-full aspect-[4/3] overflow-hidden rounded-xl">
+              <Image
+                src={content.projectStory.image.src}
+                alt={content.projectStory.image.alt}
+                fill
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+            </div>
+            <div>
+              <h2 className="text-3xl font-bold text-[#111111] mb-5">{content.projectStory.heading}</h2>
+              {content.projectStory.paragraphs.map((p) => (
+                <p key={p} className="text-gray-700 leading-relaxed mb-4">{p}</p>
+              ))}
+              <Link href={content.projectStory.href} className="text-[#3A6A96] font-semibold underline hover:text-[#111111]">
+                {content.projectStory.linkLabel}
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* PRICES */}
+      {content.priceTable && (
+        <section className="bg-white pt-20">
+          <div className="max-w-3xl mx-auto px-4">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#111111] text-center mb-6">{content.priceTable.heading}</h2>
+            <p className="text-gray-700 leading-relaxed text-lg text-center mb-8">{content.priceTable.intro}</p>
+            <table className="w-full border border-gray-200 text-left">
+              <tbody>
+                {content.priceTable.rows.map((r) => (
+                  <tr key={r.label} className="border-b border-gray-200 last:border-b-0">
+                    <th scope="row" className="px-4 sm:px-6 py-4 font-semibold text-[#111111]">{r.label}</th>
+                    <td className="px-4 sm:px-6 py-4 text-right font-bold text-[#3A6A96]">{r.price}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="text-gray-700 leading-relaxed text-center mt-6">
+              {content.priceTable.note}{" "}
+              {content.priceTable.links.map((l, i) => (
+                <span key={l.href}>
+                  {i > 0 && " · "}
+                  <Link href={l.href} className="text-[#3A6A96] font-semibold underline hover:text-[#111111]">{l.label}</Link>
+                </span>
+              ))}
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* CLIMATE / WHY DIFFERENT */}
       <section className="bg-white py-20">

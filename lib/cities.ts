@@ -29,6 +29,10 @@ export type CityServiceContent = {
   // to the city-level hero/ogImage; interior sets them to interior job photos.
   hero?: CityImage;
   ogImage?: string;
+  // Optional interior-page blocks (see app/interior-painting/[city]/page.tsx).
+  introLinks?: { lead: string; links: { href: string; label: string }[] };
+  projectStory?: { heading: string; paragraphs: string[]; image: CityImage; href: string; linkLabel: string };
+  priceTable?: { heading: string; intro: string; rows: { label: string; price: string }[]; note: string; links: { href: string; label: string }[] };
 };
 
 export type City = {
@@ -502,8 +506,41 @@ export const CITIES: City[] = [
       introParagraphs: [
         "Amy's Cinco Ranch home is the Katy project we point people to first. The house was more than fifteen years old, the kitchen finish was chipping, and the downstairs felt dated. In seven days we refinished her cabinets and repainted the walls, ceilings and every door downstairs. Afterward she told us, \"I had no idea something as small as paint could be so big.\" Her video is on our homepage.",
         "A lot of the Katy interiors we're called into started with thin builder-grade paint that scuffs and shows touch-ups within a couple of years. A real repaint means a better product, the right sheen for each room, and prep that lets the walls wipe clean. We do that work across Cinco Ranch, Cane Island, Falcon Point and the rest of Katy.",
-        "Our blog has the full story of Amy's project, Cabinet & Interior Refresh in Cinco Ranch, Katy, including the colors, the schedule and what she told us when the crew packed up.",
       ],
+      introLinks: {
+        lead: "Read more:",
+        links: [
+          { href: "/blog/cabinet-trim-refresh-cinco-ranch-katy-case-study", label: "Amy's Cinco Ranch project, start to finish" },
+          { href: "/service-areas/katy", label: "All our house painting in Katy" },
+        ],
+      },
+      projectStory: {
+        heading: "Whole-House Interior Repaint: Shawn's Home in Lake House, Katy",
+        paragraphs: [
+          "Shawn hired us to repaint the entire inside of his home in the Lake House community: walls, ceilings, trim, doors and windows. Sherwin-Williams City Loft runs through most of the house, and the main rooms get their own color. The kitchen and master bath are Alpaca, the office and master bedroom are Polished Concrete, and the back living room is Evergreen Fog.",
+          "The office, master bedroom and den have tray ceilings. We painted the angled faces in Livable Green using wall paint, not flat ceiling paint, so they wipe clean like the walls. All of the trim, doors and windows are Extra White. We covered the floors with paper while we worked, and Shawn added our extended warranty. A repaint like his typically runs $20,000 to $23,000.",
+        ],
+        image: {
+          src: "/images/projects/shawn-lakehouse-katy-interior-after-office.webp",
+          alt: "Home office with gray walls, a white tray ceiling and white French doors in Katy, TX",
+        },
+        href: "/projects/shawn-lake-house-katy-interior-repaint",
+        linkLabel: "See the photos and full color list",
+      },
+      priceTable: {
+        heading: "What Interior Painting Costs in Katy",
+        intro: "These are the ranges most Katy homeowners see. Ceiling height, trim, the number of colors and wall repairs decide where your home lands.",
+        rows: [
+          { label: "One room", price: "$500 – $1,500" },
+          { label: "Several rooms", price: "$1,500 – $5,000" },
+          { label: "Full interior", price: "$3,000 – $20,000+" },
+        ],
+        note: "Your price is itemized in writing after a free in-home estimate.",
+        links: [
+          { href: "/blog/interior-painting-cost-katy", label: "What changes the price in Katy" },
+          { href: "/pricing/interior-prices", label: "Interior painting rates" },
+        ],
+      },
       climateSection: {
         heading: "How Katy Sun and Humidity Affect Interior Paint",
         body: "Katy's strong afternoon sun comes through big south- and west-facing windows, and colors that aren't lightfast can shift on those walls within a few years. Humidity pushes moisture into bathrooms and laundry rooms. We prime wet rooms with a sealing primer, finish them in a scrubbable satin or semi-gloss, and use durable low-sheen paint in the living areas. Rooms over the garage or under the attic can run hot in the afternoon, so we paint them in the cooler part of the day to let the paint level out and cure evenly.",
@@ -524,6 +561,10 @@ export const CITIES: City[] = [
         {
           q: "How much does interior painting cost in Katy?",
           a: "Most Katy rooms run $500 to $1,500 each. Several rooms run $1,500 to $5,000, and a full interior runs $3,000 to $20,000+. Larger Cinco Ranch and Cane Island floor plans, tall ceilings and extra colors push toward the high end.",
+        },
+        {
+          q: "Do you repair drywall before painting a Katy interior?",
+          a: "Yes. The same crew fixes nail pops, cracks and holes, matches the wall texture, and primes the repairs before painting. In Amy's kitchen we also hung new sheetrock where the old backsplash came out.",
         },
         {
           q: "How long does a kitchen and downstairs repaint take?",
@@ -983,6 +1024,10 @@ export const CITIES: City[] = [
         "Cross Creek Ranch homes in Fulshear are beautifully designed, and the interiors deserve the same level of care as the exteriors. We work with Fulshear homeowners on everything from full interior repaints to accent walls, trim refreshes, and cabinet painting. Newer homes often have builder-grade finishes that show scuffs and wear faster than premium paint — we upgrade that standard and make it last.",
         "Because so much of Fulshear is newer construction, most interior projects here start from builder-grade paint — applied quickly and thinly to hit a build budget, and prone to showing scuffs, marks, and touch-up flashing within a year or two. Upgrading that to a properly prepped, quality finish is the single biggest difference you can make inside a newer Cross Creek Ranch home, and it is the work we do most in Fulshear.",
       ],
+      introLinks: {
+        lead: "Planning more than interior work?",
+        links: [{ href: "/service-areas/fulshear", label: "See everything our house painters do in Fulshear" }],
+      },
       climateSection: {
         heading: "How Fulshear's Climate Affects Interior Paint",
         body: "Fulshear sits in the same humid stretch of west Fort Bend that Cross Creek Ranch's exteriors contend with, and the newer, tightly built homes here hold indoor moisture efficiently. That makes the bathrooms, laundry rooms, and exterior-wall closets the first places thin builder paint fails. We prime those rooms with a moisture-resistant sealer and finish them in a scrubbable satin, and we run a durable low-sheen acrylic through the living spaces so the bright natural light these homes are designed around does not wash out or fade the color. The result holds up to a young, active household far better than the original coat. Fulshear's newest sections are still filling in, which means a lot of homes here are hitting the five-to-eight-year mark where the original builder paint starts looking tired all at once — chalky in the high-traffic halls, scuffed around switch plates, and uneven where the builder's sprayer thinned out. That is the moment a quality repaint pays off most, and it is the bulk of what we are called in for across Cross Creek Ranch.",
