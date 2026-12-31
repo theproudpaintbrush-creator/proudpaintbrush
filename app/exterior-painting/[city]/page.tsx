@@ -238,6 +238,17 @@ export default async function ExteriorCityPage({
               {p}
             </p>
           ))}
+          {ext.introLinks && (
+            <p className="text-gray-700 leading-relaxed text-lg">
+              {ext.introLinks.lead}{" "}
+              {ext.introLinks.links.map((l, i) => (
+                <span key={l.href}>
+                  {i > 0 && " · "}
+                  <Link href={l.href} className="text-[#3A6A96] font-semibold underline hover:text-[#111111]">{l.label}</Link>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
       </section>
 

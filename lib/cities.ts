@@ -29,7 +29,8 @@ export type CityServiceContent = {
   // to the city-level hero/ogImage; interior sets them to interior job photos.
   hero?: CityImage;
   ogImage?: string;
-  // Optional interior-page blocks (see app/interior-painting/[city]/page.tsx).
+  // Optional blocks. introLinks shows on interior and exterior pages; the rest are
+  // interior only (see app/interior-painting/[city]/page.tsx).
   introLinks?: { lead: string; links: { href: string; label: string }[] };
   projectStory?: { heading: string; paragraphs: string[]; image: CityImage; href: string; linkLabel: string };
   priceTable?: { heading: string; intro: string; rows: { label: string; price: string }[]; note: string; links: { href: string; label: string }[] };
@@ -426,6 +427,13 @@ export const CITIES: City[] = [
         "One of our favorite Katy exteriors is Nick's home in Lake House Landing. Nick has been a client since 2021, and we've painted the inside of his home too. Outside, we painted all of the brick in Sherwin-Williams Antique White, the front accent section in Tricorn Black and the trim in Urbane Bronze. It took 5 days, and the case study is linked below.",
         "Before we quote a Katy exterior, we walk the whole house with you. Your written scope spells out what needs repair, which product goes on brick, siding and stucco, the colors and the timeline.",
       ],
+      introLinks: {
+        lead: "Planning a budget?",
+        links: [
+          { href: "/blog/exterior-house-painting-cost-katy", label: "Exterior painting costs in Katy" },
+          { href: "/pricing/exterior-prices", label: "Exterior painting rates" },
+        ],
+      },
       climateSection: {
         heading: "What Katy Weather Does to Brick, Hardie and Stucco",
         body: "Katy gets full afternoon sun, so south- and west-facing walls fade first, and humidity pushes mildew into shaded brick and trim. Each surface needs its own prep and product. Hardie siding has long runs of board edges to cut in, and its factory primer often fails at field cuts and fasteners, so we spot-prime those areas before the topcoats. Brick holds and releases moisture, so it needs a masonry coating. On Nick's house we used Sherwin-Williams Loxon in satin and worked it into the brick face and mortar joints so no bare spots showed through. Stucco needs its cracks and corners repaired first, because paint over an open crack traps moisture.",
