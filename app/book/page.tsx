@@ -8,7 +8,7 @@ const BASE_URL = "https://www.theproudpaintbrush.com";
 export const metadata: Metadata = {
   title: "Book a Free Estimate | The Proud Paintbrush",
   description:
-    "Schedule your free painting estimate with The Proud Paintbrush online in minutes — Sugar Land & Fort Bend County, fully insured, locally owned since 2020.",
+    "Schedule your free painting estimate with The Proud Paintbrush online in minutes — Sugar Land & Fort Bend County, fully insured, locally owned since 2021.",
   alternates: { canonical: `${BASE_URL}/book` },
   openGraph: {
     title: "Book a Free Estimate | The Proud Paintbrush",
@@ -36,7 +36,7 @@ export default function BookPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4">Book Your Free Estimate</h1>
           <p className="text-white/85 text-lg max-w-2xl mx-auto">
-            Pick a time below — fully insured and locally owned since 2020. Every estimate is honest, detailed, and
+            Pick a time below — fully insured and locally owned since 2021. Every estimate is honest, detailed, and
             no-pressure. Prefer to talk first?{" "}
             <a href={`tel:${PHONE_TEL}`} className="underline hover:text-white">
               Call {PHONE_DISPLAY}

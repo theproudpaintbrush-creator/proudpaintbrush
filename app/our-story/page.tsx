@@ -39,7 +39,7 @@ const personSchema = {
   birthPlace: { "@type": "Place", name: "Vancouver, Canada" },
   url: `${BASE_URL}/our-story`,
   description:
-    "Chris Petkau is the founder and owner of The Proud Paintbrush, a locally owned painting company serving Sugar Land and Fort Bend County since 2020.",
+    "Chris Petkau is the founder and owner of The Proud Paintbrush, a locally owned painting company serving Sugar Land and Fort Bend County since 2021.",
 };
 
 function WaveDown({ from, to }: { from: string; to: string }) {
@@ -86,7 +86,7 @@ const faqs = [
   {
     question: "Who owns The Proud Paintbrush?",
     answer:
-      "Chris Petkau, who founded the company in Sugar Land in 2020. Chris grew up on his dad's construction job sites and worked every position in a restaurant, from dishwasher to manager, before building The Proud Paintbrush with his wife, Sarah.",
+      "Chris Petkau, who founded the company in Sugar Land in 2021. Chris grew up on his dad's construction job sites and worked every position in a restaurant, from dishwasher to manager, before building The Proud Paintbrush with his wife, Sarah.",
   },
   {
     question: "What makes your painting company different?",

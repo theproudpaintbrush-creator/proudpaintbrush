@@ -423,7 +423,7 @@ export const CITIES: City[] = [
         "Exterior painting in Katy, TX: painted brick, Hardie siding and stucco in Cinco Ranch, Cane Island and Lake House Landing. HOA help and free estimates.",
       h1: "Exterior Painting in Katy, Texas",
       introParagraphs: [
-        "Katy homes are mostly brick and Hardie fiber-cement siding, with full-stucco elevations common in Cane Island. We've painted Katy homes since 2020, from Cinco Ranch and Cane Island to Falcon Point, Firethorne, Tamarron and Cross Creek Ranch.",
+        "Katy homes are mostly brick and Hardie fiber-cement siding, with full-stucco elevations common in Cane Island. We've painted Katy homes since 2021, from Cinco Ranch and Cane Island to Falcon Point, Firethorne, Tamarron and Cross Creek Ranch.",
         "One of our favorite Katy exteriors is Nick's home in Lake House Landing. Nick has been a client since 2021, and we've painted the inside of his home too. Outside, we painted all of the brick in Sherwin-Williams Antique White, the front accent section in Tricorn Black and the trim in Urbane Bronze. It took 5 days, and the case study is linked below.",
         "Before we quote a Katy exterior, we walk the whole house with you. Your written scope spells out what needs repair, which product goes on brick, siding and stucco, the colors and the timeline.",
       ],

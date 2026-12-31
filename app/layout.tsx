@@ -83,7 +83,7 @@ const localBusinessSchema = {
     })),
   },
   priceRange: "$$",
-  foundingDate: "2020",
+  foundingDate: "2021",
   founder: { "@type": "Person", "@id": FOUNDER_ID, name: "Chris Petkau" },
   aggregateRating: { "@type": "AggregateRating", ratingValue: RATING_VALUE, reviewCount: REVIEW_COUNT },
   // Office hours — must match the Google Business Profile. (The AI assistant
